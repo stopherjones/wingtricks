@@ -17,7 +17,7 @@ export type Rank =
   | 'K'
   | 'A';
 
-export type Tier = 1 | 2 | 3;
+export type Tier = 1 | 2 | 3 | 4 | 5;
 
 export type PlayerId = 'player' | 'computer';
 

@@ -13,6 +13,7 @@ import type {
   PlayerId,
   PowerChip,
   PublicGameView,
+  RestrictionDef,
   RuleSet,
   RunState,
   Suit,
@@ -110,7 +111,8 @@ export function dealHand(
   ruleSet: RuleSet,
   handNumber = 1,
   hasChips = false,
-  rng: () => number = Math.random
+  rng: () => number = Math.random,
+  fixedRestriction?: RestrictionDef | null
 ): HandState {
   const shuffled = shuffle(ruleSet.createDeck(), rng);
   const computerCards: Card[] = [];
@@ -130,9 +132,11 @@ export function dealHand(
 
   const restrictionTier = getRestrictionTierForHand(handNumber);
   const restriction =
-    restrictionTier === null
-      ? null
-      : pickRandomRestrictionForHand(restrictionTier, undefined, rng);
+    fixedRestriction !== undefined
+      ? fixedRestriction
+      : restrictionTier === null
+        ? null
+        : pickRandomRestrictionForHand(restrictionTier, undefined, rng);
 
   const initialPhase =
     restriction === null
@@ -484,15 +488,21 @@ export function proceedAfterHand(
   if (run.runOver) {
     return createInitialRun(ruleSet, rng);
   }
-  const nextHandNumber = run.hand.result?.playerWon
-    ? run.handNumber + 1
-    : run.handNumber;
+  const wonPrevious = Boolean(run.hand.result?.playerWon);
+  const nextHandNumber = wonPrevious ? run.handNumber + 1 : run.handNumber;
+  const fixedRestriction = wonPrevious ? undefined : run.hand.restriction;
 
   return {
     ...run,
     handNumber: nextHandNumber,
     lastEarnedChip: null,
-    hand: dealHand(ruleSet, nextHandNumber, run.chips.length > 0, rng),
+    hand: dealHand(
+      ruleSet,
+      nextHandNumber,
+      run.chips.length > 0,
+      rng,
+      fixedRestriction
+    ),
   };
 }
 

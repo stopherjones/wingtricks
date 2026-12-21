@@ -1,0 +1,1028 @@
+{
+  "powers": [
+    {
+      "id": "lose-to-lead",
+      "name": "Lose to Lead",
+      "category": "control",
+      "level": 1,
+      "description": "If you lose the next trick, you lead the trick after."
+    },
+    {
+      "id": "player-leads-next",
+      "name": "Take the Lead",
+      "category": "control",
+      "level": 1,
+      "description": "You lead the next trick."
+    },
+    {
+      "id": "computer-leads-next",
+      "name": "Yield the Lead",
+      "category": "control",
+      "level": 1,
+      "description": "The computer must lead the next trick."
+    },
+    {
+      "id": "redraw-high-1",
+      "name": "Cycle Highest",
+      "category": "deck",
+      "level": 1,
+      "description": "Discard your highest card and draw 1 replacement."
+    },
+    {
+      "id": "redraw-low-1",
+      "name": "Cycle Lowest",
+      "category": "deck",
+      "level": 1,
+      "description": "Discard your lowest card and draw 1 replacement."
+    },
+    {
+      "id": "draw-discard-1",
+      "name": "Draw 1, Discard 1",
+      "category": "deck",
+      "level": 1,
+      "description": "Draw 1 card, then discard 1 from your hand."
+    },
+    {
+      "id": "peek-1",
+      "name": "Glimpse One",
+      "category": "deck",
+      "level": 1,
+      "description": "Reveal 1 hidden card in the computer hand for this hand."
+    },
+    {
+      "id": "redraw-suit-hearts",
+      "name": "Redraw Chicks",
+      "category": "deck",
+      "level": 1,
+      "description": "Discard all Chicks in your hand and draw that many replacements."
+    },
+    {
+      "id": "redraw-suit-diamonds",
+      "name": "Redraw Eggs",
+      "category": "deck",
+      "level": 1,
+      "description": "Discard all Eggs in your hand and draw that many replacements."
+    },
+    {
+      "id": "redraw-suit-spades",
+      "name": "Redraw Feathers",
+      "category": "deck",
+      "level": 1,
+      "description": "Discard all Feathers in your hand and draw that many replacements."
+    },
+    {
+      "id": "redraw-suit-clubs",
+      "name": "Redraw Nests",
+      "category": "deck",
+      "level": 1,
+      "description": "Discard all Nests in your hand and draw that many replacements."
+    },
+    {
+      "id": "swap-lowest-deck",
+      "name": "Swap Lowest",
+      "category": "deck",
+      "level": 1,
+      "description": "Swap your lowest card with the top card under the trump card."
+    },
+    {
+      "id": "boost-lowest-2",
+      "name": "Sharpen Lowest +2",
+      "category": "hand",
+      "level": 1,
+      "description": "Raise your lowest card by 2 ranks (up to Ace)."
+    },
+    {
+      "id": "next-mult-2",
+      "name": "Double Stakes",
+      "category": "multiplier",
+      "level": 1,
+      "description": "If you win the next trick, it counts for 2 points."
+    },
+    {
+      "id": "flip-new-trump",
+      "name": "Cut for Trump",
+      "category": "trump",
+      "level": 1,
+      "description": "Turn over a fresh card from the deck to set a new trump."
+    },
+    {
+      "id": "rotate-trump",
+      "name": "Rotate Trump",
+      "category": "trump",
+      "level": 1,
+      "description": "Rotate trumps to the next suit (Nests → Eggs → Chicks → Feathers)."
+    },
+    {
+      "id": "reverse-ranks-next",
+      "name": "Lowball Trick",
+      "category": "control",
+      "level": 2,
+      "description": "Reverse rank order (2 high, Ace low) for the next trick."
+    },
+    {
+      "id": "trump-lock-next",
+      "name": "Trump Lock",
+      "category": "control",
+      "level": 2,
+      "description": "Neither player may lead or cut with trump on the next trick if able."
+    },
+    {
+      "id": "redraw-high-2",
+      "name": "Cycle Highest 2",
+      "category": "deck",
+      "level": 2,
+      "description": "Discard your 2 highest cards and draw 2 replacements."
+    },
+    {
+      "id": "redraw-low-2",
+      "name": "Cycle Lowest 2",
+      "category": "deck",
+      "level": 2,
+      "description": "Discard your 2 lowest cards and draw 2 replacements."
+    },
+    {
+      "id": "draw-discard-2",
+      "name": "Draw 2, Discard 2",
+      "category": "deck",
+      "level": 2,
+      "description": "Draw 2 cards, then discard 2 from your hand."
+    },
+    {
+      "id": "peek-2",
+      "name": "Glimpse Two",
+      "category": "deck",
+      "level": 2,
+      "description": "Reveal 2 hidden cards in the computer hand for this hand."
+    },
+    {
+      "id": "redraw-color-brown",
+      "name": "Redraw Brown",
+      "category": "deck",
+      "level": 2,
+      "description": "Discard all Brown cards in your hand and draw that many replacements."
+    },
+    {
+      "id": "redraw-color-orange",
+      "name": "Redraw Orange",
+      "category": "deck",
+      "level": 2,
+      "description": "Discard all Orange cards in your hand and draw that many replacements."
+    },
+    {
+      "id": "boost-chosen-2",
+      "name": "Rank Up +2",
+      "category": "hand",
+      "level": 2,
+      "description": "Choose a card in your hand and raise it by 2 ranks."
+    },
+    {
+      "id": "mult-suit-hearts-2",
+      "name": "Chicks ×2",
+      "category": "multiplier",
+      "level": 2,
+      "description": "Tricks won with your Chicks cards count double this hand."
+    },
+    {
+      "id": "mult-suit-diamonds-2",
+      "name": "Eggs ×2",
+      "category": "multiplier",
+      "level": 2,
+      "description": "Tricks won with your Eggs cards count double this hand."
+    },
+    {
+      "id": "mult-suit-spades-2",
+      "name": "Feathers ×2",
+      "category": "multiplier",
+      "level": 2,
+      "description": "Tricks won with your Feathers cards count double this hand."
+    },
+    {
+      "id": "mult-suit-clubs-2",
+      "name": "Nests ×2",
+      "category": "multiplier",
+      "level": 2,
+      "description": "Tricks won with your Nests cards count double this hand."
+    },
+    {
+      "id": "next-mult-0",
+      "name": "Null Trick",
+      "category": "multiplier",
+      "level": 2,
+      "description": "If you win the next trick, it counts for 0 points."
+    },
+    {
+      "id": "set-trump-hearts",
+      "name": "Trumps: Chicks",
+      "category": "trump",
+      "level": 2,
+      "description": "Change the trump suit to Chicks for the rest of this hand."
+    },
+    {
+      "id": "set-trump-diamonds",
+      "name": "Trumps: Eggs",
+      "category": "trump",
+      "level": 2,
+      "description": "Change the trump suit to Eggs for the rest of this hand."
+    },
+    {
+      "id": "set-trump-spades",
+      "name": "Trumps: Feathers",
+      "category": "trump",
+      "level": 2,
+      "description": "Change the trump suit to Feathers for the rest of this hand."
+    },
+    {
+      "id": "set-trump-clubs",
+      "name": "Trumps: Nests",
+      "category": "trump",
+      "level": 2,
+      "description": "Change the trump suit to Nests for the rest of this hand."
+    },
+    {
+      "id": "suit-break-next",
+      "name": "Free Play",
+      "category": "control",
+      "level": 3,
+      "description": "Ignore the follow-suit rule on the next trick."
+    },
+    {
+      "id": "draw-discard-3",
+      "name": "Draw 3, Discard 3",
+      "category": "deck",
+      "level": 3,
+      "description": "Draw 3 cards, then discard 3 from your hand."
+    },
+    {
+      "id": "drop-highest-2",
+      "name": "Humble Highest",
+      "category": "hand",
+      "level": 3,
+      "description": "Lower your highest card all the way down to a 2."
+    },
+    {
+      "id": "boost-chosen-4",
+      "name": "Rank Up +4",
+      "category": "hand",
+      "level": 3,
+      "description": "Choose a card in your hand and raise it by 4 ranks."
+    },
+    {
+      "id": "boost-lowest-4",
+      "name": "Sharpen Lowest +4",
+      "category": "hand",
+      "level": 3,
+      "description": "Raise your lowest card by 4 ranks (up to Ace)."
+    },
+    {
+      "id": "mult-color-brown-2",
+      "name": "Brown ×2",
+      "category": "multiplier",
+      "level": 3,
+      "description": "Tricks won with your Brown cards count double this hand."
+    },
+    {
+      "id": "mult-suit-hearts-0",
+      "name": "Chicks ×0",
+      "category": "multiplier",
+      "level": 3,
+      "description": "Tricks won with your Chicks cards count for 0 points this hand."
+    },
+    {
+      "id": "face-mult-2",
+      "name": "Court Bonus",
+      "category": "multiplier",
+      "level": 3,
+      "description": "Tricks won with a J, Q, K, or A count double this hand."
+    },
+    {
+      "id": "trump-mult-2",
+      "name": "Double Trump",
+      "category": "multiplier",
+      "level": 3,
+      "description": "Tricks won with a trump card count double this hand."
+    },
+    {
+      "id": "mult-suit-diamonds-0",
+      "name": "Eggs ×0",
+      "category": "multiplier",
+      "level": 3,
+      "description": "Tricks won with your Eggs cards count for 0 points this hand."
+    },
+    {
+      "id": "mult-suit-spades-0",
+      "name": "Feathers ×0",
+      "category": "multiplier",
+      "level": 3,
+      "description": "Tricks won with your Feathers cards count for 0 points this hand."
+    },
+    {
+      "id": "trump-mult-0",
+      "name": "Hollow Trump",
+      "category": "multiplier",
+      "level": 3,
+      "description": "Tricks won with a trump card count for 0 points this hand."
+    },
+    {
+      "id": "mult-suit-clubs-0",
+      "name": "Nests ×0",
+      "category": "multiplier",
+      "level": 3,
+      "description": "Tricks won with your Nests cards count for 0 points this hand."
+    },
+    {
+      "id": "mult-color-orange-2",
+      "name": "Orange ×2",
+      "category": "multiplier",
+      "level": 3,
+      "description": "Tricks won with your Orange cards count double this hand."
+    },
+    {
+      "id": "next-mult-3",
+      "name": "Triple Stakes",
+      "category": "multiplier",
+      "level": 3,
+      "description": "If you win the next trick, it counts for 3 points."
+    },
+    {
+      "id": "swap-with-trump",
+      "name": "Claim Trump Card",
+      "category": "trump",
+      "level": 3,
+      "description": "Swap one card from your hand with the face-up trump card."
+    },
+    {
+      "id": "no-trumps",
+      "name": "No Trumps",
+      "category": "trump",
+      "level": 3,
+      "description": "Cancel trumps for the rest of this hand."
+    },
+    {
+      "id": "force-lose-next",
+      "name": "Throw Next Trick",
+      "category": "control",
+      "level": 4,
+      "description": "You automatically lose the next trick regardless of cards played."
+    },
+    {
+      "id": "draw-discard-4",
+      "name": "Draw 4, Discard 4",
+      "category": "deck",
+      "level": 4,
+      "description": "Draw 4 cards, then discard 4 from your hand."
+    },
+    {
+      "id": "boost-lowest-6",
+      "name": "Surge Lowest +6",
+      "category": "hand",
+      "level": 4,
+      "description": "Raise your lowest card by 6 ranks (up to Ace)."
+    },
+    {
+      "id": "resuit-common",
+      "name": "Unify Suit",
+      "category": "hand",
+      "level": 4,
+      "description": "Choose a card and convert it to your most common suit."
+    },
+    {
+      "id": "mult-color-brown-0",
+      "name": "Brown ×0",
+      "category": "multiplier",
+      "level": 4,
+      "description": "Tricks won with your Brown cards count for 0 points this hand."
+    },
+    {
+      "id": "mult-suit-hearts-3",
+      "name": "Chicks ×3",
+      "category": "multiplier",
+      "level": 4,
+      "description": "Tricks won with your Chicks cards count triple this hand."
+    },
+    {
+      "id": "mult-suit-diamonds-3",
+      "name": "Eggs ×3",
+      "category": "multiplier",
+      "level": 4,
+      "description": "Tricks won with your Eggs cards count triple this hand."
+    },
+    {
+      "id": "mult-suit-spades-3",
+      "name": "Feathers ×3",
+      "category": "multiplier",
+      "level": 4,
+      "description": "Tricks won with your Feathers cards count triple this hand."
+    },
+    {
+      "id": "mult-suit-clubs-3",
+      "name": "Nests ×3",
+      "category": "multiplier",
+      "level": 4,
+      "description": "Tricks won with your Nests cards count triple this hand."
+    },
+    {
+      "id": "mult-color-orange-0",
+      "name": "Orange ×0",
+      "category": "multiplier",
+      "level": 4,
+      "description": "Tricks won with your Orange cards count for 0 points this hand."
+    },
+    {
+      "id": "choose-trump",
+      "name": "Wild Trump",
+      "category": "trump",
+      "level": 4,
+      "description": "Choose any suit to become trump for the rest of this hand."
+    },
+    {
+      "id": "force-win-next",
+      "name": "Claim Next Trick",
+      "category": "control",
+      "level": 5,
+      "description": "You automatically win the next trick regardless of cards played."
+    },
+    {
+      "id": "peek-all",
+      "name": "Open Hand",
+      "category": "deck",
+      "level": 5,
+      "description": "Reveal all remaining cards in the computer hand for this hand."
+    },
+    {
+      "id": "promote-to-ace",
+      "name": "Crown an Ace",
+      "category": "hand",
+      "level": 5,
+      "description": "Choose a card in your hand and promote it to an Ace."
+    },
+    {
+      "id": "resuit-trump",
+      "name": "Forge Trump",
+      "category": "hand",
+      "level": 5,
+      "description": "Choose a card in your hand and convert it to the trump suit."
+    },
+    {
+      "id": "restore-life",
+      "name": "Second Wind",
+      "category": "hand",
+      "level": 5,
+      "description": "Restore 1 lost life (up to a maximum of 3 lives)."
+    },
+    {
+      "id": "mult-color-brown-3",
+      "name": "Brown ×3",
+      "category": "multiplier",
+      "level": 5,
+      "description": "Tricks won with your Brown cards count triple this hand."
+    },
+    {
+      "id": "mult-color-orange-3",
+      "name": "Orange ×3",
+      "category": "multiplier",
+      "level": 5,
+      "description": "Tricks won with your Orange cards count triple this hand."
+    },
+    {
+      "id": "trump-mult-3",
+      "name": "Royal Trump",
+      "category": "multiplier",
+      "level": 5,
+      "description": "Tricks won with a trump card count triple this hand."
+    }
+  ],
+  "restrictions": [
+    {
+      "id": "no-suit-hearts",
+      "name": "No Chicks wins",
+      "category": "card",
+      "level": 1,
+      "description": "Do not win any trick using a Chicks card."
+    },
+    {
+      "id": "no-suit-diamonds",
+      "name": "No Eggs wins",
+      "category": "card",
+      "level": 1,
+      "description": "Do not win any trick using a Eggs card."
+    },
+    {
+      "id": "no-suit-spades",
+      "name": "No Feathers wins",
+      "category": "card",
+      "level": 1,
+      "description": "Do not win any trick using a Feathers card."
+    },
+    {
+      "id": "no-suit-clubs",
+      "name": "No Nests wins",
+      "category": "card",
+      "level": 1,
+      "description": "Do not win any trick using a Nests card."
+    },
+    {
+      "id": "win-with-face",
+      "name": "Royal win",
+      "category": "card",
+      "level": 1,
+      "description": "Win at least 1 trick with a J, Q, K, or A."
+    },
+    {
+      "id": "win-with-color-brown",
+      "name": "Win with Brown",
+      "category": "card",
+      "level": 1,
+      "description": "Win at least 1 trick with a Brown card."
+    },
+    {
+      "id": "win-with-color-orange",
+      "name": "Win with Orange",
+      "category": "card",
+      "level": 1,
+      "description": "Win at least 1 trick with a Orange card."
+    },
+    {
+      "id": "win-with-trump",
+      "name": "Win with trump",
+      "category": "card",
+      "level": 1,
+      "description": "Win at least 1 trick with a trump card."
+    },
+    {
+      "id": "parity-even",
+      "name": "Even tricks",
+      "category": "count",
+      "level": 1,
+      "description": "Win an even number of tricks (0, 2, or 4)."
+    },
+    {
+      "id": "parity-odd",
+      "name": "Odd tricks",
+      "category": "count",
+      "level": 1,
+      "description": "Win an odd number of tricks (1, 3, or 5)."
+    },
+    {
+      "id": "beat-computer",
+      "name": "Outscore computer",
+      "category": "count",
+      "level": 1,
+      "description": "Win more tricks than the computer (3 or more)."
+    },
+    {
+      "id": "trail-computer",
+      "name": "Stay behind",
+      "category": "count",
+      "level": 1,
+      "description": "Win fewer tricks than the computer (2 or fewer)."
+    },
+    {
+      "id": "range-1-2",
+      "name": "Win 1 or 2 tricks",
+      "category": "count",
+      "level": 1,
+      "description": "Win between 1 and 2 tricks."
+    },
+    {
+      "id": "range-2-3",
+      "name": "Win 2 or 3 tricks",
+      "category": "count",
+      "level": 1,
+      "description": "Win between 2 and 3 tricks."
+    },
+    {
+      "id": "at-least-2",
+      "name": "Win 2+ tricks",
+      "category": "count",
+      "level": 1,
+      "description": "Win at least 2 tricks."
+    },
+    {
+      "id": "at-most-2",
+      "name": "Win at most 2",
+      "category": "count",
+      "level": 1,
+      "description": "Win at most 2 tricks."
+    },
+    {
+      "id": "score-at-least-2",
+      "name": "Score 2+ points",
+      "category": "score",
+      "level": 1,
+      "description": "Reach at least 2 points (multipliers count)."
+    },
+    {
+      "id": "win-while-leading",
+      "name": "Win a lead",
+      "category": "slot",
+      "level": 1,
+      "description": "Win at least 1 trick that you led."
+    },
+    {
+      "id": "win-while-following",
+      "name": "Win from behind",
+      "category": "slot",
+      "level": 1,
+      "description": "Win at least 1 trick that the computer led."
+    },
+    {
+      "id": "win-with-suit-hearts",
+      "name": "Win with Chicks",
+      "category": "card",
+      "level": 2,
+      "description": "Win at least 1 trick with a Chicks card."
+    },
+    {
+      "id": "win-with-suit-diamonds",
+      "name": "Win with Eggs",
+      "category": "card",
+      "level": 2,
+      "description": "Win at least 1 trick with a Eggs card."
+    },
+    {
+      "id": "win-with-suit-spades",
+      "name": "Win with Feathers",
+      "category": "card",
+      "level": 2,
+      "description": "Win at least 1 trick with a Feathers card."
+    },
+    {
+      "id": "win-with-suit-clubs",
+      "name": "Win with Nests",
+      "category": "card",
+      "level": 2,
+      "description": "Win at least 1 trick with a Nests card."
+    },
+    {
+      "id": "exact-1",
+      "name": "Win 1 trick",
+      "category": "count",
+      "level": 2,
+      "description": "Win exactly 1 trick."
+    },
+    {
+      "id": "exact-2",
+      "name": "Win 2 tricks",
+      "category": "count",
+      "level": 2,
+      "description": "Win exactly 2 tricks."
+    },
+    {
+      "id": "range-3-4",
+      "name": "Win 3 or 4 tricks",
+      "category": "count",
+      "level": 2,
+      "description": "Win between 3 and 4 tricks."
+    },
+    {
+      "id": "exact-3",
+      "name": "Win 3 tricks",
+      "category": "count",
+      "level": 2,
+      "description": "Win exactly 3 tricks."
+    },
+    {
+      "id": "at-least-3",
+      "name": "Win 3+ tricks",
+      "category": "count",
+      "level": 2,
+      "description": "Win at least 3 tricks."
+    },
+    {
+      "id": "at-most-1",
+      "name": "Win at most 1",
+      "category": "count",
+      "level": 2,
+      "description": "Win at most 1 trick."
+    },
+    {
+      "id": "two-in-a-row",
+      "name": "Back to back",
+      "category": "slot",
+      "level": 2,
+      "description": "Win 2 consecutive tricks."
+    },
+    {
+      "id": "lose-trick-1",
+      "name": "Lose trick 1",
+      "category": "slot",
+      "level": 2,
+      "description": "Do not win the 1st trick."
+    },
+    {
+      "id": "lose-trick-2",
+      "name": "Lose trick 2",
+      "category": "slot",
+      "level": 2,
+      "description": "Do not win the 2nd trick."
+    },
+    {
+      "id": "lose-trick-3",
+      "name": "Lose trick 3",
+      "category": "slot",
+      "level": 2,
+      "description": "Do not win the 3rd trick."
+    },
+    {
+      "id": "lose-trick-4",
+      "name": "Lose trick 4",
+      "category": "slot",
+      "level": 2,
+      "description": "Do not win the 4th trick."
+    },
+    {
+      "id": "lose-trick-5",
+      "name": "Lose trick 5",
+      "category": "slot",
+      "level": 2,
+      "description": "Do not win the 5th trick."
+    },
+    {
+      "id": "win-trick-1",
+      "name": "Win trick 1",
+      "category": "slot",
+      "level": 2,
+      "description": "Win the 1st trick (other tricks are free)."
+    },
+    {
+      "id": "win-trick-2",
+      "name": "Win trick 2",
+      "category": "slot",
+      "level": 2,
+      "description": "Win the 2nd trick (other tricks are free)."
+    },
+    {
+      "id": "win-trick-3",
+      "name": "Win trick 3",
+      "category": "slot",
+      "level": 2,
+      "description": "Win the 3rd trick (other tricks are free)."
+    },
+    {
+      "id": "win-trick-4",
+      "name": "Win trick 4",
+      "category": "slot",
+      "level": 2,
+      "description": "Win the 4th trick (other tricks are free)."
+    },
+    {
+      "id": "win-trick-5",
+      "name": "Win trick 5",
+      "category": "slot",
+      "level": 2,
+      "description": "Win the 5th trick (other tricks are free)."
+    },
+    {
+      "id": "both-colors",
+      "name": "Both colours",
+      "category": "card",
+      "level": 3,
+      "description": "Win at least 1 trick with Orange and 1 with Brown."
+    },
+    {
+      "id": "win-with-low",
+      "name": "Low card win",
+      "category": "card",
+      "level": 3,
+      "description": "Win at least 1 trick with a card ranked 7 or lower."
+    },
+    {
+      "id": "no-ak-wins",
+      "name": "No Ace or King wins",
+      "category": "card",
+      "level": 3,
+      "description": "Do not win any trick with an Ace or King."
+    },
+    {
+      "id": "no-color-brown",
+      "name": "No Brown wins",
+      "category": "card",
+      "level": 3,
+      "description": "Do not win any trick using a Brown card."
+    },
+    {
+      "id": "no-color-orange",
+      "name": "No Orange wins",
+      "category": "card",
+      "level": 3,
+      "description": "Do not win any trick using a Orange card."
+    },
+    {
+      "id": "no-trump-wins",
+      "name": "No trump wins",
+      "category": "card",
+      "level": 3,
+      "description": "Win zero tricks with trump cards."
+    },
+    {
+      "id": "two-suits",
+      "name": "Two suits",
+      "category": "card",
+      "level": 3,
+      "description": "Win tricks using at least 2 different suits."
+    },
+    {
+      "id": "win-two-color-brown",
+      "name": "Win 2+ Brown",
+      "category": "card",
+      "level": 3,
+      "description": "Win at least 2 tricks with Brown cards."
+    },
+    {
+      "id": "win-two-color-orange",
+      "name": "Win 2+ Orange",
+      "category": "card",
+      "level": 3,
+      "description": "Win at least 2 tricks with Orange cards."
+    },
+    {
+      "id": "score-at-least-3",
+      "name": "Score 3+ points",
+      "category": "score",
+      "level": 3,
+      "description": "Reach at least 3 points (multipliers count)."
+    },
+    {
+      "id": "score-exact-3",
+      "name": "Score exactly 3",
+      "category": "score",
+      "level": 3,
+      "description": "Finish with exactly 3 points (multipliers count)."
+    },
+    {
+      "id": "first-two",
+      "name": "Fast start",
+      "category": "slot",
+      "level": 3,
+      "description": "Win both the 1st and 2nd tricks."
+    },
+    {
+      "id": "first-and-last",
+      "name": "First and last",
+      "category": "slot",
+      "level": 3,
+      "description": "Win both the 1st and 5th tricks."
+    },
+    {
+      "id": "no-consecutive-wins",
+      "name": "No streaks",
+      "category": "slot",
+      "level": 3,
+      "description": "Never win 2 tricks in a row."
+    },
+    {
+      "id": "last-two",
+      "name": "Strong finish",
+      "category": "slot",
+      "level": 3,
+      "description": "Win both the 4th and 5th tricks."
+    },
+    {
+      "id": "only-color-brown",
+      "name": "Only Brown",
+      "category": "card",
+      "level": 4,
+      "description": "Win at least 1 trick, and only with Brown cards."
+    },
+    {
+      "id": "only-color-orange",
+      "name": "Only Orange",
+      "category": "card",
+      "level": 4,
+      "description": "Win at least 1 trick, and only with Orange cards."
+    },
+    {
+      "id": "single-suit",
+      "name": "Single suit",
+      "category": "card",
+      "level": 4,
+      "description": "Win at least 1 trick, all with the same suit."
+    },
+    {
+      "id": "final-trick-trump",
+      "name": "Trump finale",
+      "category": "card",
+      "level": 4,
+      "description": "Win the 5th trick using a trump card."
+    },
+    {
+      "id": "exact-0",
+      "name": "Win 0 tricks",
+      "category": "count",
+      "level": 4,
+      "description": "Win exactly 0 tricks."
+    },
+    {
+      "id": "exact-4",
+      "name": "Win 4 tricks",
+      "category": "count",
+      "level": 4,
+      "description": "Win exactly 4 tricks."
+    },
+    {
+      "id": "at-least-4",
+      "name": "Win 4+ tricks",
+      "category": "count",
+      "level": 4,
+      "description": "Win at least 4 tricks."
+    },
+    {
+      "id": "score-at-least-4",
+      "name": "Score 4+ points",
+      "category": "score",
+      "level": 4,
+      "description": "Reach at least 4 points (multipliers count)."
+    },
+    {
+      "id": "score-exact-4",
+      "name": "Score exactly 4",
+      "category": "score",
+      "level": 4,
+      "description": "Finish with exactly 4 points (multipliers count)."
+    },
+    {
+      "id": "only-trick-1",
+      "name": "Only trick 1",
+      "category": "slot",
+      "level": 4,
+      "description": "Win only the 1st trick and lose the other four."
+    },
+    {
+      "id": "only-trick-5",
+      "name": "Only trick 5",
+      "category": "slot",
+      "level": 4,
+      "description": "Win only the 5th trick and lose the other four."
+    },
+    {
+      "id": "only-suit-hearts",
+      "name": "Only Chicks",
+      "category": "card",
+      "level": 5,
+      "description": "Win at least 1 trick, and only with Chicks cards."
+    },
+    {
+      "id": "only-suit-diamonds",
+      "name": "Only Eggs",
+      "category": "card",
+      "level": 5,
+      "description": "Win at least 1 trick, and only with Eggs cards."
+    },
+    {
+      "id": "only-suit-spades",
+      "name": "Only Feathers",
+      "category": "card",
+      "level": 5,
+      "description": "Win at least 1 trick, and only with Feathers cards."
+    },
+    {
+      "id": "only-suit-clubs",
+      "name": "Only Nests",
+      "category": "card",
+      "level": 5,
+      "description": "Win at least 1 trick, and only with Nests cards."
+    },
+    {
+      "id": "exact-5",
+      "name": "Win 5 tricks",
+      "category": "count",
+      "level": 5,
+      "description": "Win exactly 5 tricks."
+    },
+    {
+      "id": "only-even-slots",
+      "name": "Only even tricks",
+      "category": "slot",
+      "level": 5,
+      "description": "Win tricks 2 and 4 only (lose 1, 3, and 5)."
+    },
+    {
+      "id": "only-odd-slots",
+      "name": "Only odd tricks",
+      "category": "slot",
+      "level": 5,
+      "description": "Win tricks 1, 3, and 5 only (lose 2 and 4)."
+    },
+    {
+      "id": "only-trick-2",
+      "name": "Only trick 2",
+      "category": "slot",
+      "level": 5,
+      "description": "Win only the 2nd trick and lose the other four."
+    },
+    {
+      "id": "only-trick-3",
+      "name": "Only trick 3",
+      "category": "slot",
+      "level": 5,
+      "description": "Win only the 3rd trick and lose the other four."
+    },
+    {
+      "id": "only-trick-4",
+      "name": "Only trick 4",
+      "category": "slot",
+      "level": 5,
+      "description": "Win only the 4th trick and lose the other four."
+    }
+  ]
+}

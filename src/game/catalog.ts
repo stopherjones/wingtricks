@@ -8,6 +8,31 @@ import type {
   Tier,
 } from './types';
 import { SUITS, SUIT_META, getCardColor } from './rules';
+import levelsData from './levels.json';
+
+interface LevelEntry {
+  readonly id: string;
+  readonly level: number;
+}
+
+function normalizeTier(value: number, fallback: Tier): Tier {
+  const rounded = Math.round(value);
+  if (rounded >= 1 && rounded <= 5) return rounded as Tier;
+  return fallback;
+}
+
+function buildLevelMap(entries: readonly LevelEntry[]): Map<string, number> {
+  const map = new Map<string, number>();
+  for (const entry of entries) {
+    if (typeof entry.id === 'string' && typeof entry.level === 'number') {
+      map.set(entry.id, entry.level);
+    }
+  }
+  return map;
+}
+
+const POWER_LEVEL_OVERRIDES = buildLevelMap(levelsData.powers);
+const RESTRICTION_LEVEL_OVERRIDES = buildLevelMap(levelsData.restrictions);
 
 const COLORS: readonly CardColor[] = ['orange', 'brown'];
 
@@ -1085,21 +1110,38 @@ function buildRestrictionCatalog(): RestrictionDef[] {
   return restrictions;
 }
 
-export const POWER_CATALOG: readonly PowerDef[] = buildPowerCatalog();
+export const POWER_CATALOG: readonly PowerDef[] = buildPowerCatalog().map(
+  (power) => {
+    const override = POWER_LEVEL_OVERRIDES.get(power.id);
+    return override === undefined
+      ? power
+      : { ...power, tier: normalizeTier(override, power.tier) };
+  }
+);
+
 export const RESTRICTION_CATALOG: readonly RestrictionDef[] =
-  buildRestrictionCatalog();
+  buildRestrictionCatalog().map((restriction) => {
+    const override = RESTRICTION_LEVEL_OVERRIDES.get(restriction.id);
+    return override === undefined
+      ? restriction
+      : { ...restriction, tier: normalizeTier(override, restriction.tier) };
+  });
 
 export function getRestrictionTierForHand(handNumber: number): Tier | null {
   if (handNumber <= 1) return null;
-  if (handNumber <= 3) return 1;
-  if (handNumber <= 5) return 2;
-  return 3;
+  if (handNumber === 2) return 1;
+  if (handNumber === 3) return 2;
+  if (handNumber === 4) return 3;
+  if (handNumber === 5) return 4;
+  return 5;
 }
 
 export function getRewardTierForHand(handNumber: number): Tier {
   if (handNumber <= 2) return 1;
-  if (handNumber <= 4) return 2;
-  return 3;
+  if (handNumber === 3) return 2;
+  if (handNumber === 4) return 3;
+  if (handNumber === 5) return 4;
+  return 5;
 }
 
 export function pickRandomPowerForTier(
