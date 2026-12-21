@@ -2,7 +2,6 @@ import hashlib
 import json
 import os
 import time
-import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
@@ -16,28 +15,9 @@ GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "gpt-oss-120b")
 
-CONTACT_EMAIL = os.getenv("CONTACT_EMAIL", "").strip()
-USER_AGENT = (
-    f"wingtricks-tighten/1.0 (mailto:{CONTACT_EMAIL})"
-    if CONTACT_EMAIL
-    else "wingtricks-tighten/1.0 (+https://github.com)"
-)
-HEADERS_BASE = {
-    "Content-Type": "application/json",
-    "User-Agent": USER_AGENT,
-}
-
 
 def _hash_text(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
-
-
-def _read_http_error(err: urllib.error.HTTPError) -> str:
-    try:
-        detail = err.read().decode("utf-8", errors="replace")
-    except Exception:
-        detail = ""
-    return f"HTTP {err.code}: {err.reason}" + (f" — {detail}" if detail else "")
 
 
 def get_source_description(entry: dict) -> str:
@@ -102,31 +82,31 @@ def call_gemini(prompt: str) -> dict:
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
     }).encode("utf-8")
-    req = urllib.request.Request(url, data=body, headers=HEADERS_BASE)
-    try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Gemini {_read_http_error(e)}") from e
+    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
     text = data["candidates"][0]["content"]["parts"][0]["text"]
     return json.loads(text)
 
 
 def call_groq(prompt: str) -> dict:
     url = "https://api.groq.com/openai/v1/chat/completions"
-    headers = {**HEADERS_BASE, "Authorization": f"Bearer {GROQ_API_KEY}"}
     body = json.dumps({
         "model": GROQ_MODEL,
         "temperature": 0.2,
         "response_format": {"type": "json_object"},
         "messages": [{"role": "user", "content": prompt}],
     }).encode("utf-8")
-    req = urllib.request.Request(url, data=body, headers=headers)
-    try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Groq {_read_http_error(e)}") from e
+    req = urllib.request.Request(
+        url,
+        data=body,
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {GROQ_API_KEY}",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
     text = data["choices"][0]["message"]["content"]
     return json.loads(text)
 
