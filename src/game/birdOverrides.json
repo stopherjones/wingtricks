@@ -1,0 +1,8 @@
+{
+  "_notes": "Thresholds map Least Concern (or missing status) birds by 2025 global sightings count. Optional overrides pin a specific powerId and/or restrictionId to a species code (must match the bird's assigned level).",
+  "thresholds": {
+    "l1MinCount": 250000,
+    "l2MinCount": 50000
+  },
+  "overrides": {}
+}

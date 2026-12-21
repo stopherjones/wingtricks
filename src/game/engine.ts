@@ -1,5 +1,11 @@
 import {
-  getRestrictionTierForHand,
+  BUNDLED_BIRD_DATASET,
+  drawBirdForLevel,
+  drawFuzzyEncounterBird,
+  type BirdCard,
+  type BirdDataset,
+} from './birds';
+import {
   getRewardTierForHand,
   pickRandomPowerForTier,
   pickRandomRestrictionForHand,
@@ -17,6 +23,7 @@ import type {
   RuleSet,
   RunState,
   Suit,
+  Tier,
 } from './types';
 
 let chipSeq = 1;
@@ -107,12 +114,39 @@ export function hasActiveMultipliers(modifiers: ActiveModifiers): boolean {
   );
 }
 
+function appendUsedCodes(
+  existing: readonly string[],
+  codes: readonly string[]
+): string[] {
+  const seen = new Set(existing);
+  const next = [...existing];
+  for (const code of codes) {
+    if (!seen.has(code)) {
+      seen.add(code);
+      next.push(code);
+    }
+  }
+  return next;
+}
+
+export interface DealHandOptions {
+  readonly fixedRestriction?: RestrictionDef | null;
+  readonly fixedEncounterBird?: BirdCard | null;
+  readonly fixedBiddingRewards?: {
+    readonly l1: BirdCard;
+    readonly l2: BirdCard;
+  } | null;
+  readonly dataset?: BirdDataset;
+  readonly usedBirdCodes?: readonly string[];
+  readonly lastEncounterLevel?: Tier | null;
+}
+
 export function dealHand(
   ruleSet: RuleSet,
   handNumber = 1,
   hasChips = false,
   rng: () => number = Math.random,
-  fixedRestriction?: RestrictionDef | null
+  options: DealHandOptions = {}
 ): HandState {
   const shuffled = shuffle(ruleSet.createDeck(), rng);
   const computerCards: Card[] = [];
@@ -130,13 +164,48 @@ export function dealHand(
   const sortedComputer = ruleSet.sortHand(computerCards, trumpSuit);
   const firstLeader = ruleSet.initialLeader();
 
-  const restrictionTier = getRestrictionTierForHand(handNumber);
-  const restriction =
-    fixedRestriction !== undefined
-      ? fixedRestriction
-      : restrictionTier === null
-        ? null
-        : pickRandomRestrictionForHand(restrictionTier, undefined, rng);
+  const dataset = options.dataset ?? BUNDLED_BIRD_DATASET;
+  const usedSet = new Set(options.usedBirdCodes ?? []);
+
+  let biddingRewards: { readonly l1: BirdCard; readonly l2: BirdCard } | null =
+    null;
+  let encounterBird: BirdCard | null = null;
+  let restriction: RestrictionDef | null = null;
+
+  if (options.fixedRestriction !== undefined) {
+    restriction = options.fixedRestriction;
+    encounterBird = options.fixedEncounterBird ?? null;
+  } else if (handNumber <= 1) {
+    if (options.fixedBiddingRewards) {
+      biddingRewards = options.fixedBiddingRewards;
+    } else if (dataset.all.length > 0) {
+      const l1 = drawBirdForLevel(dataset, 1, usedSet, new Set(), rng);
+      const l2 = drawBirdForLevel(
+        dataset,
+        2,
+        usedSet,
+        new Set([l1.code]),
+        rng
+      );
+      biddingRewards = { l1, l2 };
+    }
+    restriction = null;
+    encounterBird = null;
+  } else {
+    if (options.fixedEncounterBird) {
+      encounterBird = options.fixedEncounterBird;
+    } else if (dataset.all.length > 0) {
+      encounterBird = drawFuzzyEncounterBird(
+        dataset,
+        handNumber,
+        options.lastEncounterLevel ?? null,
+        usedSet,
+        new Set(),
+        rng
+      );
+    }
+    restriction = encounterBird ? encounterBird.restriction : null;
+  }
 
   const initialPhase =
     restriction === null
@@ -159,6 +228,8 @@ export function dealHand(
     },
     playerBid: null,
     restriction,
+    encounterBird,
+    biddingRewards,
     modifiers: createEmptyModifiers(),
     pendingChoice: null,
     lastNotice: null,
@@ -180,8 +251,14 @@ export function dealHand(
 
 export function createInitialRun(
   ruleSet: RuleSet,
-  rng: () => number = Math.random
+  rng: () => number = Math.random,
+  dataset: BirdDataset = BUNDLED_BIRD_DATASET
 ): RunState {
+  const hand = dealHand(ruleSet, 1, false, rng, { dataset });
+  const initialCodes = hand.biddingRewards
+    ? [hand.biddingRewards.l1.code, hand.biddingRewards.l2.code]
+    : [];
+
   return {
     handNumber: 1,
     lives: 3,
@@ -189,8 +266,10 @@ export function createInitialRun(
     handsCleared: 0,
     chips: [],
     lastEarnedChip: null,
+    usedBirdCodes: initialCodes,
+    lastEncounterLevel: null,
     runOver: false,
-    hand: dealHand(ruleSet, 1, false, rng),
+    hand,
   };
 }
 
@@ -412,16 +491,31 @@ export function advanceAfterTrick(
     };
 
     if (playerWon) {
-      const rewardTier =
-        state.restriction === null
-          ? state.playerPoints === (state.playerBid ?? 0)
-            ? 2
-            : 1
-          : getRewardTierForHand(run.handNumber);
-      const earnedDef = pickRandomPowerForTier(rewardTier, rng);
+      let earnedBird: BirdCard | null = null;
+      if (state.restriction === null && state.biddingRewards) {
+        const isExact = state.playerPoints === (state.playerBid ?? 0);
+        earnedBird = isExact
+          ? state.biddingRewards.l2
+          : state.biddingRewards.l1;
+      } else if (state.encounterBird) {
+        earnedBird = state.encounterBird;
+      }
+
+      const earnedDef = earnedBird
+        ? earnedBird.power
+        : pickRandomPowerForTier(
+            state.restriction === null
+              ? state.playerPoints === (state.playerBid ?? 0)
+                ? 2
+                : 1
+              : getRewardTierForHand(run.handNumber),
+            rng
+          );
+
       const earnedChip: PowerChip = {
         instanceId: nextChipId(),
         def: earnedDef,
+        bird: earnedBird,
       };
       return {
         ...run,
@@ -483,26 +577,57 @@ export function advanceAfterTrick(
 export function proceedAfterHand(
   run: RunState,
   ruleSet: RuleSet,
-  rng: () => number = Math.random
+  rng: () => number = Math.random,
+  dataset: BirdDataset = BUNDLED_BIRD_DATASET
 ): RunState {
   if (run.runOver) {
-    return createInitialRun(ruleSet, rng);
+    return createInitialRun(ruleSet, rng, dataset);
   }
   const wonPrevious = Boolean(run.hand.result?.playerWon);
   const nextHandNumber = wonPrevious ? run.handNumber + 1 : run.handNumber;
-  const fixedRestriction = wonPrevious ? undefined : run.hand.restriction;
+  const prevEncounterLevel =
+    run.hand.encounterBird?.level ?? run.lastEncounterLevel;
+
+  const nextHand = dealHand(
+    ruleSet,
+    nextHandNumber,
+    run.chips.length > 0,
+    rng,
+    wonPrevious
+      ? {
+          dataset,
+          usedBirdCodes: run.usedBirdCodes,
+          lastEncounterLevel: prevEncounterLevel,
+        }
+      : {
+          dataset,
+          usedBirdCodes: run.usedBirdCodes,
+          lastEncounterLevel: prevEncounterLevel,
+          fixedBiddingRewards: run.hand.biddingRewards,
+          fixedEncounterBird: run.hand.encounterBird,
+          fixedRestriction:
+            run.hand.encounterBird === null && run.hand.restriction !== null
+              ? run.hand.restriction
+              : undefined,
+        }
+  );
+
+  const newlyDrawnCodes = nextHand.encounterBird
+    ? [nextHand.encounterBird.code]
+    : nextHand.biddingRewards
+      ? [nextHand.biddingRewards.l1.code, nextHand.biddingRewards.l2.code]
+      : [];
 
   return {
     ...run,
     handNumber: nextHandNumber,
     lastEarnedChip: null,
-    hand: dealHand(
-      ruleSet,
-      nextHandNumber,
-      run.chips.length > 0,
-      rng,
-      fixedRestriction
-    ),
+    usedBirdCodes: appendUsedCodes(run.usedBirdCodes, newlyDrawnCodes),
+    lastEncounterLevel:
+      wonPrevious && run.hand.encounterBird
+        ? run.hand.encounterBird.level
+        : run.lastEncounterLevel,
+    hand: nextHand,
   };
 }
 
@@ -1282,7 +1407,8 @@ export function cancelPendingPowerChoice(run: RunState): RunState {
 
 export function sacrificeLifeRedrawRestriction(
   run: RunState,
-  rng: () => number = Math.random
+  rng: () => number = Math.random,
+  dataset: BirdDataset = BUNDLED_BIRD_DATASET
 ): RunState {
   const state = run.hand;
   if (
@@ -1293,6 +1419,29 @@ export function sacrificeLifeRedrawRestriction(
     state.phase === 'TRICK_COMPLETE'
   ) {
     return run;
+  }
+
+  if (state.encounterBird && dataset.all.length > 0) {
+    const usedSet = new Set(run.usedBirdCodes);
+    const excludeSet = new Set([state.encounterBird.code]);
+    const nextBird = drawBirdForLevel(
+      dataset,
+      state.encounterBird.level,
+      usedSet,
+      excludeSet,
+      rng
+    );
+    return {
+      ...run,
+      lives: run.lives - 1,
+      usedBirdCodes: appendUsedCodes(run.usedBirdCodes, [nextBird.code]),
+      hand: {
+        ...state,
+        encounterBird: nextBird,
+        restriction: nextBird.restriction,
+        lastNotice: `Spent 1 life — new bird: ${nextBird.common} (${nextBird.restriction.name})`,
+      },
+    };
   }
 
   const nextRestriction = pickRandomRestrictionForHand(

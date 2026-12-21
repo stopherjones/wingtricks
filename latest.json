@@ -1,0 +1,1495 @@
+{
+  "updatedAt": "2026-12-21T12:59:38.924Z",
+  "lookbackDays": 1,
+  "targetPerCountry": 30,
+  "regions": {
+    "CA": {
+      "name": "Canada",
+      "count": 30,
+      "sightings": [
+        {
+          "code": "grhowl",
+          "common": "Great Horned Owl",
+          "lastSeenAt": "2026-12-20 22:15",
+          "lastSeenLocation": "Flin Flon"
+        },
+        {
+          "code": "pilwoo",
+          "common": "Pileated Woodpecker",
+          "lastSeenAt": "2026-12-20 22:13",
+          "lastSeenLocation": "Parc des Méandres (cté Thérèse-de Blainville)"
+        },
+        {
+          "code": "bkbmag1",
+          "common": "Black-billed Magpie",
+          "lastSeenAt": "2026-12-20 22:01",
+          "lastSeenLocation": "North Glenmore Park, Calgary CA-AB 50.98880, -114.12885"
+        },
+        {
+          "code": "norfli",
+          "common": "Northern Flicker",
+          "lastSeenAt": "2026-12-20 22:01",
+          "lastSeenLocation": "North Glenmore Park, Calgary CA-AB 50.98880, -114.12885"
+        },
+        {
+          "code": "dowwoo",
+          "common": "Downy Woodpecker",
+          "lastSeenAt": "2026-12-20 22:01",
+          "lastSeenLocation": "North Glenmore Park, Calgary CA-AB 50.98880, -114.12885"
+        },
+        {
+          "code": "bkcchi",
+          "common": "Black-capped Chickadee",
+          "lastSeenAt": "2026-12-20 22:01",
+          "lastSeenLocation": "North Glenmore Park, Calgary CA-AB 50.98880, -114.12885"
+        },
+        {
+          "code": "blujay",
+          "common": "Blue Jay",
+          "lastSeenAt": "2026-12-20 22:01",
+          "lastSeenLocation": "North Glenmore Park, Calgary CA-AB 50.98880, -114.12885"
+        },
+        {
+          "code": "rocpig",
+          "common": "Rock Pigeon",
+          "lastSeenAt": "2026-12-20 21:24",
+          "lastSeenLocation": "4059 Paisley Edmonton alberta"
+        },
+        {
+          "code": "brdowl",
+          "common": "Barred Owl",
+          "lastSeenAt": "2026-12-20 21:12",
+          "lastSeenLocation": "200 Luffman Road, Marlbank, Ontario, CA (44.434, -77.107)"
+        },
+        {
+          "code": "snoowl1",
+          "common": "Snowy Owl",
+          "lastSeenAt": "2026-12-20 21:01",
+          "lastSeenLocation": "Highway 13, Portage la Prairie CA-MB (49.8603,-98.0052)"
+        },
+        {
+          "code": "easowl1",
+          "common": "Eastern Screech-Owl",
+          "lastSeenAt": "2026-12-20 20:10",
+          "lastSeenLocation": "127 Kings Dr, Winnipeg CA-MB 49.80086, -97.13157"
+        },
+        {
+          "code": "stejay",
+          "common": "Steller's Jay",
+          "lastSeenAt": "2026-12-20 19:56",
+          "lastSeenLocation": "525 Seventh St E, North Vancouver CA-BC 49.31228, -123.06214"
+        },
+        {
+          "code": "whcspa",
+          "common": "White-crowned Sparrow",
+          "lastSeenAt": "2026-12-20 19:56",
+          "lastSeenLocation": "525 Seventh St E, North Vancouver CA-BC 49.31228, -123.06214"
+        },
+        {
+          "code": "annhum",
+          "common": "Anna's Hummingbird",
+          "lastSeenAt": "2026-12-20 19:56",
+          "lastSeenLocation": "525 Seventh St E, North Vancouver CA-BC 49.31228, -123.06214"
+        },
+        {
+          "code": "daejun",
+          "common": "Dark-eyed Junco",
+          "lastSeenAt": "2026-12-20 19:56",
+          "lastSeenLocation": "525 Seventh St E, North Vancouver CA-BC 49.31228, -123.06214"
+        },
+        {
+          "code": "amerob",
+          "common": "American Robin",
+          "lastSeenAt": "2026-12-20 19:56",
+          "lastSeenLocation": "525 Seventh St E, North Vancouver CA-BC 49.31228, -123.06214"
+        },
+        {
+          "code": "amecro",
+          "common": "American Crow",
+          "lastSeenAt": "2026-12-20 19:56",
+          "lastSeenLocation": "525 Seventh St E, North Vancouver CA-BC 49.31228, -123.06214"
+        },
+        {
+          "code": "sonspa",
+          "common": "Song Sparrow",
+          "lastSeenAt": "2026-12-20 19:56",
+          "lastSeenLocation": "525 Seventh St E, North Vancouver CA-BC 49.31228, -123.06214"
+        },
+        {
+          "code": "glwgul",
+          "common": "Glaucous-winged Gull",
+          "lastSeenAt": "2026-12-20 19:56",
+          "lastSeenLocation": "525 Seventh St E, North Vancouver CA-BC 49.31228, -123.06214"
+        },
+        {
+          "code": "comrav",
+          "common": "Common Raven",
+          "lastSeenAt": "2026-12-20 19:50",
+          "lastSeenLocation": "12 Grayling Place, Yukon, CA (60.519, -134.334)"
+        },
+        {
+          "code": "pingro",
+          "common": "Pine Grosbeak",
+          "lastSeenAt": "2026-12-20 19:50",
+          "lastSeenLocation": "12 Grayling Place, Yukon, CA (60.519, -134.334)"
+        },
+        {
+          "code": "nswowl",
+          "common": "Northern Saw-whet Owl",
+          "lastSeenAt": "2026-12-20 19:47",
+          "lastSeenLocation": "1021 Second Ave, Daajing Giids CA-BC (53.2563,-132.1081)"
+        },
+        {
+          "code": "cangoo",
+          "common": "Canada Goose",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Zone A-Parcelle 22"
+        },
+        {
+          "code": "haiwoo",
+          "common": "Hairy Woodpecker",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Zone A-Parcelle 22"
+        },
+        {
+          "code": "moudov",
+          "common": "Mourning Dove",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Zone A-Parcelle 22"
+        },
+        {
+          "code": "brncre",
+          "common": "Brown Creeper",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Zone A-Parcelle 22"
+        },
+        {
+          "code": "norcar",
+          "common": "Northern Cardinal",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Zone A-Parcelle 22"
+        },
+        {
+          "code": "amegfi",
+          "common": "American Goldfinch",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Zone A-Parcelle 22"
+        },
+        {
+          "code": "whbnut",
+          "common": "White-breasted Nuthatch",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Zone A-Parcelle 22"
+        },
+        {
+          "code": "houspa",
+          "common": "House Sparrow",
+          "lastSeenAt": "2026-12-20 18:42",
+          "lastSeenLocation": "Edmonton, Alberta, CA (53.495, -113.676)"
+        }
+      ]
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "count": 30,
+      "sightings": [
+        {
+          "code": "dusnig1",
+          "common": "Dusky Nightjar",
+          "lastSeenAt": "2026-12-20 21:20",
+          "lastSeenLocation": "Centro Ecoturistico Los Robles"
+        },
+        {
+          "code": "compau",
+          "common": "Common Pauraque",
+          "lastSeenAt": "2026-12-20 20:59",
+          "lastSeenLocation": "Calle 1, Tarcoles, Provincia de Puntarenas, CR (9.759, -84.621)"
+        },
+        {
+          "code": "whwdov",
+          "common": "White-winged Dove",
+          "lastSeenAt": "2026-12-20 20:39",
+          "lastSeenLocation": "Hotel Bougainvillea"
+        },
+        {
+          "code": "rtlhum",
+          "common": "Rufous-tailed Hummingbird",
+          "lastSeenAt": "2026-12-20 20:39",
+          "lastSeenLocation": "Hotel Bougainvillea"
+        },
+        {
+          "code": "grekis",
+          "common": "Great Kiskadee",
+          "lastSeenAt": "2026-12-20 20:39",
+          "lastSeenLocation": "Hotel Bougainvillea"
+        },
+        {
+          "code": "motowl",
+          "common": "Mottled Owl",
+          "lastSeenAt": "2026-12-20 20:39",
+          "lastSeenLocation": "Hotel Bougainvillea"
+        },
+        {
+          "code": "rebpig1",
+          "common": "Red-billed Pigeon",
+          "lastSeenAt": "2026-12-20 20:39",
+          "lastSeenLocation": "Hotel Bougainvillea"
+        },
+        {
+          "code": "grepot1",
+          "common": "Great Potoo",
+          "lastSeenAt": "2026-12-20 20:27",
+          "lastSeenLocation": "Puesto San Gerardo - PN Guanacaste"
+        },
+        {
+          "code": "bkttro7",
+          "common": "Graceful Black-throated Trogon",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "grnkin",
+          "common": "Green Kingfisher",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "rufpih1",
+          "common": "Rufous Piha",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "magfri",
+          "common": "Magnificent Frigatebird",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "rivwre1",
+          "common": "Riverside Wren",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "libher",
+          "common": "Little Blue Heron",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "bfoboo",
+          "common": "Blue-footed Booby",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "snoegr",
+          "common": "Snowy Egret",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "osprey",
+          "common": "Osprey",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "blhant2",
+          "common": "Black-hooded Antshrike",
+          "lastSeenAt": "2026-12-20 19:10",
+          "lastSeenLocation": "PN Corcovado--Sector Sirena"
+        },
+        {
+          "code": "yehcar1",
+          "common": "Yellow-headed Caracara",
+          "lastSeenAt": "2026-12-20 18:56",
+          "lastSeenLocation": "Girasoles El Bongo"
+        },
+        {
+          "code": "cobtan1",
+          "common": "Common Chlorospingus",
+          "lastSeenAt": "2026-12-20 18:31",
+          "lastSeenLocation": "Carretera Interamericana Sur, El Guarco CR-Cartago (9.6932,-83.9223)"
+        },
+        {
+          "code": "bawswa1",
+          "common": "Blue-and-white Swallow",
+          "lastSeenAt": "2026-12-20 18:31",
+          "lastSeenLocation": "Carretera Interamericana Sur, El Guarco CR-Cartago (9.6932,-83.9223)"
+        },
+        {
+          "code": "tromoc",
+          "common": "Tropical Mockingbird",
+          "lastSeenAt": "2026-12-20 18:31",
+          "lastSeenLocation": "Carretera Interamericana Sur, El Guarco CR-Cartago (9.6932,-83.9223)"
+        },
+        {
+          "code": "clcrob",
+          "common": "Clay-colored Thrush",
+          "lastSeenAt": "2026-12-20 18:31",
+          "lastSeenLocation": "Carretera Interamericana Sur, El Guarco CR-Cartago (9.6932,-83.9223)"
+        },
+        {
+          "code": "paltan1",
+          "common": "Palm Tanager",
+          "lastSeenAt": "2026-12-20 18:31",
+          "lastSeenLocation": "Carretera Interamericana Sur, El Guarco CR-Cartago (9.6932,-83.9223)"
+        },
+        {
+          "code": "grtgra",
+          "common": "Great-tailed Grackle",
+          "lastSeenAt": "2026-12-20 18:31",
+          "lastSeenLocation": "Carretera Interamericana Sur, El Guarco CR-Cartago (9.6932,-83.9223)"
+        },
+        {
+          "code": "bugtan",
+          "common": "Blue-gray Tanager",
+          "lastSeenAt": "2026-12-20 18:31",
+          "lastSeenLocation": "Carretera Interamericana Sur, El Guarco CR-Cartago (9.6932,-83.9223)"
+        },
+        {
+          "code": "crfpar",
+          "common": "Crimson-fronted Parakeet",
+          "lastSeenAt": "2026-12-20 18:31",
+          "lastSeenLocation": "Carretera Interamericana Sur, El Guarco CR-Cartago (9.6932,-83.9223)"
+        },
+        {
+          "code": "sittan1",
+          "common": "Silver-throated Tanager",
+          "lastSeenAt": "2026-12-20 18:31",
+          "lastSeenLocation": "Carretera Interamericana Sur, El Guarco CR-Cartago (9.6932,-83.9223)"
+        },
+        {
+          "code": "laufal1",
+          "common": "Laughing Falcon",
+          "lastSeenAt": "2026-12-20 17:48",
+          "lastSeenLocation": "Provincia de Guanacaste, CR (10.561, -84.928)"
+        },
+        {
+          "code": "whihaw1",
+          "common": "White Hawk",
+          "lastSeenAt": "2026-12-20 17:47",
+          "lastSeenLocation": "Corcovado scenic overlook"
+        }
+      ]
+    },
+    "PE": {
+      "name": "Peru",
+      "count": 30,
+      "sightings": [
+        {
+          "code": "pershe2",
+          "common": "Peruvian Sheartail",
+          "lastSeenAt": "2026-12-20 18:27",
+          "lastSeenLocation": "Malecon Paul Harris"
+        },
+        {
+          "code": "oashum1",
+          "common": "Oasis Hummingbird",
+          "lastSeenAt": "2026-12-20 18:25",
+          "lastSeenLocation": "Urb. Ferroviarios"
+        },
+        {
+          "code": "rucspa1",
+          "common": "Rufous-collared Sparrow",
+          "lastSeenAt": "2026-12-20 18:25",
+          "lastSeenLocation": "Urb. Ferroviarios"
+        },
+        {
+          "code": "chithr1",
+          "common": "Chiguanco Thrush",
+          "lastSeenAt": "2026-12-20 18:25",
+          "lastSeenLocation": "Urb. Ferroviarios"
+        },
+        {
+          "code": "scrbla1",
+          "common": "Scrub Blackbird",
+          "lastSeenAt": "2026-12-20 18:19",
+          "lastSeenLocation": "Parque Melitón Porras"
+        },
+        {
+          "code": "wepdov1",
+          "common": "West Peruvian Dove",
+          "lastSeenAt": "2026-12-20 18:19",
+          "lastSeenLocation": "Parque Melitón Porras"
+        },
+        {
+          "code": "banana",
+          "common": "Bananaquit",
+          "lastSeenAt": "2026-12-20 18:19",
+          "lastSeenLocation": "Parque Melitón Porras"
+        },
+        {
+          "code": "trokin",
+          "common": "Tropical Kingbird",
+          "lastSeenAt": "2026-12-20 18:19",
+          "lastSeenLocation": "Parque Melitón Porras"
+        },
+        {
+          "code": "specha3",
+          "common": "Speckled Chachalaca",
+          "lastSeenAt": "2026-12-20 18:17",
+          "lastSeenLocation": "Hostel VAGO"
+        },
+        {
+          "code": "bucmot4",
+          "common": "Amazonian Motmot",
+          "lastSeenAt": "2026-12-20 18:17",
+          "lastSeenLocation": "Hostel VAGO"
+        },
+        {
+          "code": "neocor",
+          "common": "Neotropic Cormorant",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "blkski",
+          "common": "Black Skimmer",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "sander",
+          "common": "Sanderling",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "willet3",
+          "common": "Prairie Willet",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "comter",
+          "common": "Common Tern",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "perboo1",
+          "common": "Peruvian Booby",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "ameoys",
+          "common": "American Oystercatcher",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "kelgul",
+          "common": "Kelp Gull",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "belgul",
+          "common": "Belcher's Gull",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "grhgul",
+          "common": "Gray-hooded Gull",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "bkbplo",
+          "common": "Black-bellied Plover",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "rudtur",
+          "common": "Ruddy Turnstone",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "blkter",
+          "common": "Black Tern",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "grygul",
+          "common": "Gray Gull",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "fragul",
+          "common": "Franklin's Gull",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "whimbr3",
+          "common": "Hudsonian Whimbrel",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "eleter1",
+          "common": "Elegant Tern",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "andgul1",
+          "common": "Andean Gull",
+          "lastSeenAt": "2026-12-20 18:05",
+          "lastSeenLocation": "Humedales y Playa de San Pedro"
+        },
+        {
+          "code": "gobsal1",
+          "common": "Golden-billed Saltator",
+          "lastSeenAt": "2026-12-20 17:56",
+          "lastSeenLocation": "Parque Arqueológico de Sacsayhuaman"
+        },
+        {
+          "code": "dorcht1",
+          "common": "d'Orbigny's Chat-Tyrant",
+          "lastSeenAt": "2026-12-20 17:56",
+          "lastSeenLocation": "Parque Arqueológico de Sacsayhuaman"
+        }
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "count": 30,
+      "sightings": [
+        {
+          "code": "sibrub",
+          "common": "Siberian Rubythroat",
+          "lastSeenAt": "2026-12-21 11:35",
+          "lastSeenLocation": "Paschim Harmati, West Bengal, IN (26.486, 88.855)"
+        },
+        {
+          "code": "booeag1",
+          "common": "Booted Eagle",
+          "lastSeenAt": "2026-12-21 11:30",
+          "lastSeenLocation": "Chhatrapati Sambhajinagar - Ahilyanagar - Pune Highway, Kanguni, Maharashtra, IN (19.399, 74.893)"
+        },
+        {
+          "code": "shikra1",
+          "common": "Shikra",
+          "lastSeenAt": "2026-12-21 11:30",
+          "lastSeenLocation": "Chhatrapati Sambhajinagar - Ahilyanagar - Pune Highway, Kanguni, Maharashtra, IN (19.399, 74.893)"
+        },
+        {
+          "code": "grnbee3",
+          "common": "Asian Green Bee-eater",
+          "lastSeenAt": "2026-12-21 11:30",
+          "lastSeenLocation": "Chhatrapati Sambhajinagar - Ahilyanagar - Pune Highway, Kanguni, Maharashtra, IN (19.399, 74.893)"
+        },
+        {
+          "code": "barswa",
+          "common": "Barn Swallow",
+          "lastSeenAt": "2026-12-21 11:30",
+          "lastSeenLocation": "Chhatrapati Sambhajinagar - Ahilyanagar - Pune Highway, Kanguni, Maharashtra, IN (19.399, 74.893)"
+        },
+        {
+          "code": "gryfra",
+          "common": "Gray Francolin",
+          "lastSeenAt": "2026-12-21 11:22",
+          "lastSeenLocation": "SNMF Matric Hr. Sec. School Paraipatti\nState Highway 187, Viswanatham, Tamil Nadu, IN (9.438, 77.816)"
+        },
+        {
+          "code": "eucdov",
+          "common": "Eurasian Collared-Dove",
+          "lastSeenAt": "2026-12-21 11:22",
+          "lastSeenLocation": "SNMF Matric Hr. Sec. School Paraipatti\nState Highway 187, Viswanatham, Tamil Nadu, IN (9.438, 77.816)"
+        },
+        {
+          "code": "compea",
+          "common": "Indian Peafowl",
+          "lastSeenAt": "2026-12-21 11:22",
+          "lastSeenLocation": "SNMF Matric Hr. Sec. School Paraipatti\nState Highway 187, Viswanatham, Tamil Nadu, IN (9.438, 77.816)"
+        },
+        {
+          "code": "egyvul1",
+          "common": "Egyptian Vulture",
+          "lastSeenAt": "2026-12-21 11:21",
+          "lastSeenLocation": "Desert NP--Sam to Sudasari Road"
+        },
+        {
+          "code": "cinvul1",
+          "common": "Cinereous Vulture",
+          "lastSeenAt": "2026-12-21 11:21",
+          "lastSeenLocation": "Desert NP--Sam to Sudasari Road"
+        },
+        {
+          "code": "cintit13",
+          "common": "Asian Tit",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "indwhe1",
+          "common": "Indian White-eye",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "ingori1",
+          "common": "Indian Golden Oriole",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "comior1",
+          "common": "Common Iora",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "magrob",
+          "common": "Oriental Magpie-Robin",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "commyn",
+          "common": "Common Myna",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "ashdro1",
+          "common": "Ashy Drongo",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "blakit1",
+          "common": "Black Kite",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "alepar2",
+          "common": "Alexandrine Parakeet",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "asikoe2",
+          "common": "Asian Koel",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "pursun3",
+          "common": "Purple-rumped Sunbird",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "pursun4",
+          "common": "Purple Sunbird",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "copbar1",
+          "common": "Coppersmith Barbet",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "revbul",
+          "common": "Red-vented Bulbul",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "rewbul",
+          "common": "Red-whiskered Bulbul",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "rorpar",
+          "common": "Rose-ringed Parakeet",
+          "lastSeenAt": "2026-12-21 11:20",
+          "lastSeenLocation": "Forest Area Wanowrie"
+        },
+        {
+          "code": "grywag",
+          "common": "Gray Wagtail",
+          "lastSeenAt": "2026-12-21 11:18",
+          "lastSeenLocation": "Mahakoota Ancient Temple ಮಹಾಕೂಟ ಪ್ರಾಚೀನ ಮಂದಿರ"
+        },
+        {
+          "code": "aspfly1",
+          "common": "Indian Paradise-Flycatcher",
+          "lastSeenAt": "2026-12-21 11:18",
+          "lastSeenLocation": "Mahakoota Ancient Temple ಮಹಾಕೂಟ ಪ್ರಾಚೀನ ಮಂದಿರ"
+        },
+        {
+          "code": "grewar3",
+          "common": "Greenish Warbler",
+          "lastSeenAt": "2026-12-21 11:18",
+          "lastSeenLocation": "Mahakoota Ancient Temple ಮಹಾಕೂಟ ಪ್ರಾಚೀನ ಮಂದಿರ"
+        },
+        {
+          "code": "yebbab1",
+          "common": "Yellow-billed Babbler",
+          "lastSeenAt": "2026-12-21 11:18",
+          "lastSeenLocation": "Mahakoota Ancient Temple ಮಹಾಕೂಟ ಪ್ರಾಚೀನ ಮಂದಿರ"
+        }
+      ]
+    },
+    "ES": {
+      "name": "Spain",
+      "count": 30,
+      "sightings": [
+        {
+          "code": "tawowl1",
+          "common": "Tawny Owl",
+          "lastSeenAt": "2026-12-20 23:40",
+          "lastSeenLocation": "45 Calle Célebes Barat, Málaga, Andalucía, ES (36,741, -4,473)"
+        },
+        {
+          "code": "musduc",
+          "common": "Muscovy Duck",
+          "lastSeenAt": "2026-12-20 20:43",
+          "lastSeenLocation": "Parque Urbano del Sur"
+        },
+        {
+          "code": "lottit1",
+          "common": "Long-tailed Tit",
+          "lastSeenAt": "2026-12-20 20:39",
+          "lastSeenLocation": "Jaén--Parque periurbano Castillo de Santa Catalina"
+        },
+        {
+          "code": "eurbla",
+          "common": "Eurasian Blackbird",
+          "lastSeenAt": "2026-12-20 20:39",
+          "lastSeenLocation": "Jaén--Parque periurbano Castillo de Santa Catalina"
+        },
+        {
+          "code": "misthr1",
+          "common": "Mistle Thrush",
+          "lastSeenAt": "2026-12-20 20:39",
+          "lastSeenLocation": "Jaén--Parque periurbano Castillo de Santa Catalina"
+        },
+        {
+          "code": "comchi1",
+          "common": "Common Chiffchaff",
+          "lastSeenAt": "2026-12-20 20:39",
+          "lastSeenLocation": "Jaén--Parque periurbano Castillo de Santa Catalina"
+        },
+        {
+          "code": "webowl1",
+          "common": "Western Barn Owl",
+          "lastSeenAt": "2026-12-20 20:31",
+          "lastSeenLocation": "ZA-P-2312, Piedrahíta de Castro, Castilla y León, ES (41,669, -5,729)"
+        },
+        {
+          "code": "redwin",
+          "common": "Redwing",
+          "lastSeenAt": "2026-12-20 19:43",
+          "lastSeenLocation": "Betanzos -- A Graña"
+        },
+        {
+          "code": "norpin",
+          "common": "Northern Pintail",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "whisto1",
+          "common": "White Stork",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "gnwtea",
+          "common": "Green-winged Teal",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "wemhar1",
+          "common": "Western Marsh Harrier",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "gragoo",
+          "common": "Graylag Goose",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "eurlin1",
+          "common": "Eurasian Linnet",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "eurgol",
+          "common": "European Goldfinch",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "skylar",
+          "common": "Eurasian Skylark",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "ruff",
+          "common": "Ruff",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "rocpig",
+          "common": "Rock Pigeon",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "eugplo",
+          "common": "European Golden-Plover",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "redkit1",
+          "common": "Red Kite",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "norsho",
+          "common": "Northern Shoveler",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "carcro1",
+          "common": "Carrion Crow",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "mallar3",
+          "common": "Mallard",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "norlap",
+          "common": "Northern Lapwing",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "gadwal",
+          "common": "Gadwall",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "crelar1",
+          "common": "Crested Lark",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "corbun1",
+          "common": "Corn Bunting",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "comshe",
+          "common": "Common Shelduck",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "comcra",
+          "common": "Common Crane",
+          "lastSeenAt": "2026-12-20 19:33",
+          "lastSeenLocation": "El Oso--Área General"
+        },
+        {
+          "code": "eutkne1",
+          "common": "Eurasian Thick-knee",
+          "lastSeenAt": "2026-12-20 18:53",
+          "lastSeenLocation": "El Robledo--Río Bullaque (abajo de El Robledo)"
+        }
+      ]
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "count": 30,
+      "sightings": [
+        {
+          "code": "winwre4",
+          "common": "Eurasian Wren",
+          "lastSeenAt": "2026-12-21 05:46",
+          "lastSeenLocation": "UTM: 30 V 554000 6329000 (81 m)"
+        },
+        {
+          "code": "eurrob1",
+          "common": "European Robin",
+          "lastSeenAt": "2026-12-21 05:46",
+          "lastSeenLocation": "UTM: 30 V 554000 6329000 (81 m)"
+        },
+        {
+          "code": "pifgoo",
+          "common": "Pink-footed Goose",
+          "lastSeenAt": "2026-12-21 04:31",
+          "lastSeenLocation": "Old Hall Gardens"
+        },
+        {
+          "code": "eurcoo",
+          "common": "Eurasian Coot",
+          "lastSeenAt": "2026-12-21 04:20",
+          "lastSeenLocation": "Snodland"
+        },
+        {
+          "code": "tawowl1",
+          "common": "Tawny Owl",
+          "lastSeenAt": "2026-12-21 04:20",
+          "lastSeenLocation": "Snodland"
+        },
+        {
+          "code": "sonthr1",
+          "common": "Song Thrush",
+          "lastSeenAt": "2026-12-21 04:20",
+          "lastSeenLocation": "Snodland"
+        },
+        {
+          "code": "eurbla",
+          "common": "Eurasian Blackbird",
+          "lastSeenAt": "2026-12-21 04:20",
+          "lastSeenLocation": "Snodland"
+        },
+        {
+          "code": "webowl1",
+          "common": "Western Barn Owl",
+          "lastSeenAt": "2026-12-21 03:46",
+          "lastSeenLocation": "Cottenham Long Drove--at B1049 and River Great Ouse"
+        },
+        {
+          "code": "mallar3",
+          "common": "Mallard",
+          "lastSeenAt": "2026-12-21 02:30",
+          "lastSeenLocation": "Luton Hoo Estate"
+        },
+        {
+          "code": "graher1",
+          "common": "Gray Heron",
+          "lastSeenAt": "2026-12-21 02:30",
+          "lastSeenLocation": "Luton Hoo Estate"
+        },
+        {
+          "code": "eugplo",
+          "common": "European Golden-Plover",
+          "lastSeenAt": "2026-12-20 21:05",
+          "lastSeenLocation": "Great Salkeld - Tormay"
+        },
+        {
+          "code": "gresca",
+          "common": "Greater Scaup",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "grecor",
+          "common": "Great Cormorant",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "tufduc",
+          "common": "Tufted Duck",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "bargoo",
+          "common": "Barnacle Goose",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "fieldf",
+          "common": "Fieldfare",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "bkhgul",
+          "common": "Black-headed Gull",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "litgre1",
+          "common": "Little Grebe",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "comgol",
+          "common": "Common Goldeneye",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "cangoo",
+          "common": "Canada Goose",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "redwin",
+          "common": "Redwing",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "compoc",
+          "common": "Common Pochard",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "gragoo",
+          "common": "Graylag Goose",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "medgul1",
+          "common": "Mediterranean Gull",
+          "lastSeenAt": "2026-12-20 20:05",
+          "lastSeenLocation": "High Rid Reservoir"
+        },
+        {
+          "code": "gadwal",
+          "common": "Gadwall",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Frampton Marsh RSPB Reserve"
+        },
+        {
+          "code": "gnwtea",
+          "common": "Green-winged Teal",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Frampton Marsh RSPB Reserve"
+        },
+        {
+          "code": "bkbplo",
+          "common": "Black-bellied Plover",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Frampton Marsh RSPB Reserve"
+        },
+        {
+          "code": "bktgod",
+          "common": "Black-tailed Godwit",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Frampton Marsh RSPB Reserve"
+        },
+        {
+          "code": "whoswa",
+          "common": "Whooper Swan",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Frampton Marsh RSPB Reserve"
+        },
+        {
+          "code": "rocpig",
+          "common": "Rock Pigeon",
+          "lastSeenAt": "2026-12-20 19:16",
+          "lastSeenLocation": "Frampton Marsh RSPB Reserve"
+        }
+      ]
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "count": 30,
+      "sightings": [
+        {
+          "code": "tui1",
+          "common": "Tui",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "silgul2",
+          "common": "Silver Gull",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "whfter1",
+          "common": "White-fronted Tern",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "kelgul",
+          "common": "Kelp Gull",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "eurbla",
+          "common": "Eurasian Blackbird",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "houspa",
+          "common": "House Sparrow",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "welswa1",
+          "common": "Welcome Swallow",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "rocpig",
+          "common": "Rock Pigeon",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "eurgol",
+          "common": "European Goldfinch",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "eursta",
+          "common": "European Starling",
+          "lastSeenAt": "2026-12-21 18:51",
+          "lastSeenLocation": "Chaffers Marina Boat Sheds"
+        },
+        {
+          "code": "nezfal1",
+          "common": "New Zealand Falcon",
+          "lastSeenAt": "2026-12-21 18:49",
+          "lastSeenLocation": "162A Ballance Road, Ballance, Manawatū-Whanganui, NZ (-40.425, 175.793)"
+        },
+        {
+          "code": "ausmag2",
+          "common": "Australian Magpie",
+          "lastSeenAt": "2026-12-21 18:49",
+          "lastSeenLocation": "162A Ballance Road, Ballance, Manawatū-Whanganui, NZ (-40.425, 175.793)"
+        },
+        {
+          "code": "gryger1",
+          "common": "Gray Gerygone",
+          "lastSeenAt": "2026-12-21 18:34",
+          "lastSeenLocation": "Wellington--Waitangi park"
+        },
+        {
+          "code": "sonthr1",
+          "common": "Song Thrush",
+          "lastSeenAt": "2026-12-21 18:34",
+          "lastSeenLocation": "Wellington--Waitangi park"
+        },
+        {
+          "code": "nezbel1",
+          "common": "New Zealand Bellbird",
+          "lastSeenAt": "2026-12-21 18:33",
+          "lastSeenLocation": "10 Whitcombe Terrace, Hokitika, West Coast Region, NZ (-42.71, 170.976)"
+        },
+        {
+          "code": "maslap1",
+          "common": "Masked Lapwing",
+          "lastSeenAt": "2026-12-21 18:30",
+          "lastSeenLocation": "Sulphur Flats"
+        },
+        {
+          "code": "nezfan1",
+          "common": "New Zealand Fantail",
+          "lastSeenAt": "2026-12-21 18:30",
+          "lastSeenLocation": "Sulphur Flats"
+        },
+        {
+          "code": "purswa6",
+          "common": "Australasian Swamphen",
+          "lastSeenAt": "2026-12-21 18:30",
+          "lastSeenLocation": "Sulphur Flats"
+        },
+        {
+          "code": "silver3",
+          "common": "Silvereye",
+          "lastSeenAt": "2026-12-21 18:30",
+          "lastSeenLocation": "Sulphur Flats"
+        },
+        {
+          "code": "rinphe1",
+          "common": "Ring-necked Pheasant",
+          "lastSeenAt": "2026-12-21 18:29",
+          "lastSeenLocation": "florida rd"
+        },
+        {
+          "code": "comcha",
+          "common": "Common Chaffinch",
+          "lastSeenAt": "2026-12-21 18:29",
+          "lastSeenLocation": "florida rd"
+        },
+        {
+          "code": "yellow2",
+          "common": "Yellowhammer",
+          "lastSeenAt": "2026-12-21 18:29",
+          "lastSeenLocation": "florida rd"
+        },
+        {
+          "code": "calqua",
+          "common": "California Quail",
+          "lastSeenAt": "2026-12-21 18:29",
+          "lastSeenLocation": "florida rd"
+        },
+        {
+          "code": "swahar1",
+          "common": "Swamp Harrier",
+          "lastSeenAt": "2026-12-21 18:22",
+          "lastSeenLocation": "Florida rd, Steve’s area"
+        },
+        {
+          "code": "shbcuc1",
+          "common": "Shining Bronze-Cuckoo",
+          "lastSeenAt": "2026-12-21 18:22",
+          "lastSeenLocation": "Florida rd, Steve’s area"
+        },
+        {
+          "code": "sackin1",
+          "common": "Sacred Kingfisher",
+          "lastSeenAt": "2026-12-21 18:22",
+          "lastSeenLocation": "Florida rd, Steve’s area"
+        },
+        {
+          "code": "nezpig2",
+          "common": "New Zealand Pigeon",
+          "lastSeenAt": "2026-12-21 18:22",
+          "lastSeenLocation": "Florida rd, Steve’s area"
+        },
+        {
+          "code": "skylar",
+          "common": "Eurasian Skylark",
+          "lastSeenAt": "2026-12-21 18:22",
+          "lastSeenLocation": "Florida rd, Steve’s area"
+        },
+        {
+          "code": "kea1",
+          "common": "Kea",
+          "lastSeenAt": "2026-12-21 18:14",
+          "lastSeenLocation": "Fiordland NP--Homer Tunnel parking area"
+        },
+        {
+          "code": "tomtit1",
+          "common": "Tomtit",
+          "lastSeenAt": "2026-12-21 18:14",
+          "lastSeenLocation": "Fiordland NP--Homer Tunnel parking area"
+        }
+      ]
+    },
+    "ZA": {
+      "name": "South Africa",
+      "count": 30,
+      "sightings": [
+        {
+          "code": "piecro1",
+          "common": "Pied Crow",
+          "lastSeenAt": "2026-12-21 08:05",
+          "lastSeenLocation": "N12, ZA (-31,897, 23,062)"
+        },
+        {
+          "code": "pacgos1",
+          "common": "Pale Chanting-Goshawk",
+          "lastSeenAt": "2026-12-21 08:03",
+          "lastSeenLocation": "N12, Western Cape, ZA (-31,928, 23,041)"
+        },
+        {
+          "code": "booeag1",
+          "common": "Booted Eagle",
+          "lastSeenAt": "2026-12-21 08:01",
+          "lastSeenLocation": "N12, Western Cape, ZA (-31,962, 23,025)"
+        },
+        {
+          "code": "whrswi1",
+          "common": "White-rumped Swift",
+          "lastSeenAt": "2026-12-21 07:56",
+          "lastSeenLocation": "N12, Western Cape, ZA (-32,041, 22,978)"
+        },
+        {
+          "code": "chibat1",
+          "common": "Chinspot Batis",
+          "lastSeenAt": "2026-12-21 07:55",
+          "lastSeenLocation": "Thomas Baines Nature Reserve"
+        },
+        {
+          "code": "afrgos1",
+          "common": "African Goshawk",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "woobat1",
+          "common": "Woodwards' Batis",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "growea1",
+          "common": "Grosbeak Weaver",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "lesmaw1",
+          "common": "Lesser Masked-Weaver",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "afywar1",
+          "common": "African Yellow-Warbler",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "wincis2",
+          "common": "Rufous-winged Cisticola",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "afgwea1",
+          "common": "African Golden-Weaver",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "didcuc1",
+          "common": "Diederik Cuckoo",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "livtur1",
+          "common": "Livingstone's Turaco",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "blacra1",
+          "common": "Black Crake",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "grpsni1",
+          "common": "Greater Painted-Snipe",
+          "lastSeenAt": "2026-12-21 07:43",
+          "lastSeenLocation": "St.Lucia Sewerage"
+        },
+        {
+          "code": "graher1",
+          "common": "Gray Heron",
+          "lastSeenAt": "2026-12-21 07:42",
+          "lastSeenLocation": "Hope Haven"
+        },
+        {
+          "code": "hogwea1",
+          "common": "Holub's Golden-Weaver",
+          "lastSeenAt": "2026-12-21 07:42",
+          "lastSeenLocation": "Hope Haven"
+        },
+        {
+          "code": "hamerk1",
+          "common": "Hamerkop",
+          "lastSeenAt": "2026-12-21 07:42",
+          "lastSeenLocation": "Hope Haven"
+        },
+        {
+          "code": "blasto1",
+          "common": "Black Stork",
+          "lastSeenAt": "2026-12-21 07:42",
+          "lastSeenLocation": "Hope Haven"
+        },
+        {
+          "code": "jacbuz1",
+          "common": "Jackal Buzzard",
+          "lastSeenAt": "2026-12-21 07:40",
+          "lastSeenLocation": "N12, Western Cape, ZA (-32,238, 22,794)"
+        },
+        {
+          "code": "kurthr1",
+          "common": "Kurrichane Thrush",
+          "lastSeenAt": "2026-12-21 07:36",
+          "lastSeenLocation": "7 Hillside Road, Pietermaritzburg, KwaZulu-Natal, ZA (-29,607, 30,349)"
+        },
+        {
+          "code": "egygoo",
+          "common": "Egyptian Goose",
+          "lastSeenAt": "2026-12-21 07:36",
+          "lastSeenLocation": "7 Hillside Road, Pietermaritzburg, KwaZulu-Natal, ZA (-29,607, 30,349)"
+        },
+        {
+          "code": "reedov1",
+          "common": "Red-eyed Dove",
+          "lastSeenAt": "2026-12-21 07:36",
+          "lastSeenLocation": "7 Hillside Road, Pietermaritzburg, KwaZulu-Natal, ZA (-29,607, 30,349)"
+        },
+        {
+          "code": "piekin1",
+          "common": "Pied Kingfisher",
+          "lastSeenAt": "2026-12-21 07:36",
+          "lastSeenLocation": "7 Hillside Road, Pietermaritzburg, KwaZulu-Natal, ZA (-29,607, 30,349)"
+        },
+        {
+          "code": "lotcor1",
+          "common": "Reed Cormorant",
+          "lastSeenAt": "2026-12-21 07:36",
+          "lastSeenLocation": "7 Hillside Road, Pietermaritzburg, KwaZulu-Natal, ZA (-29,607, 30,349)"
+        },
+        {
+          "code": "combul2",
+          "common": "Common Bulbul",
+          "lastSeenAt": "2026-12-21 07:36",
+          "lastSeenLocation": "7 Hillside Road, Pietermaritzburg, KwaZulu-Natal, ZA (-29,607, 30,349)"
+        },
+        {
+          "code": "giakin3",
+          "common": "Giant Kingfisher",
+          "lastSeenAt": "2026-12-21 07:36",
+          "lastSeenLocation": "7 Hillside Road, Pietermaritzburg, KwaZulu-Natal, ZA (-29,607, 30,349)"
+        },
+        {
+          "code": "brhkin1",
+          "common": "Brown-hooded Kingfisher",
+          "lastSeenAt": "2026-12-21 07:36",
+          "lastSeenLocation": "7 Hillside Road, Pietermaritzburg, KwaZulu-Natal, ZA (-29,607, 30,349)"
+        },
+        {
+          "code": "hadibi1",
+          "common": "Hadada Ibis",
+          "lastSeenAt": "2026-12-21 07:36",
+          "lastSeenLocation": "7 Hillside Road, Pietermaritzburg, KwaZulu-Natal, ZA (-29,607, 30,349)"
+        }
+      ]
+    }
+  }
+}

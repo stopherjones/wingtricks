@@ -26,6 +26,15 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+          // Copy daily bird dataset files into dist/ so runtime fetches pick up
+          // the latest committed sightings directly from GitHub Pages.
+          for (const filename of ['birds.json', 'latest.json']) {
+            const srcFile = path.resolve(__dirname, filename);
+            const distFile = path.resolve(distDir, filename);
+            if (fs.existsSync(distDir) && fs.existsSync(srcFile)) {
+              fs.copyFileSync(srcFile, distFile);
+            }
+          }
         },
       },
     ],

@@ -1,3 +1,5 @@
+import type { BirdCard } from './birds';
+
 export type Suit = 'clubs' | 'diamonds' | 'hearts' | 'spades';
 
 export type CardColor = 'orange' | 'brown';
@@ -116,6 +118,7 @@ export interface PowerDef {
 export interface PowerChip {
   readonly instanceId: string;
   readonly def: PowerDef;
+  readonly bird: BirdCard | null;
 }
 
 export interface ActiveModifiers {
@@ -224,6 +227,11 @@ export interface HandState {
   readonly hands: Record<PlayerId, readonly Card[]>;
   readonly playerBid: number | null;
   readonly restriction: RestrictionDef | null;
+  readonly encounterBird: BirdCard | null;
+  readonly biddingRewards: {
+    readonly l1: BirdCard;
+    readonly l2: BirdCard;
+  } | null;
   readonly modifiers: ActiveModifiers;
   readonly pendingChoice: PendingPowerChoice | null;
   readonly lastNotice: string | null;
@@ -246,6 +254,8 @@ export interface RunState {
   readonly handsCleared: number;
   readonly chips: readonly PowerChip[];
   readonly lastEarnedChip: PowerChip | null;
+  readonly usedBirdCodes: readonly string[];
+  readonly lastEncounterLevel: Tier | null;
   readonly runOver: boolean;
   readonly hand: HandState;
 }

@@ -1,7 +1,20 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Shield } from 'lucide-react';
+import { BookOpen, Info, Shield } from 'lucide-react';
+import { BirdDetailModal } from './components/BirdDetailModal';
+import { BirdPhoto } from './components/BirdPhoto';
+import {
+  EncounterBirdSummary,
+  RewardBirdSummary,
+} from './components/BirdSummaryCard';
+import { LifeListModal } from './components/LifeListModal';
 import { PlayingCard, SuitIcon } from './components/PlayingCard';
 import { chooseComputerCard } from './game/ai';
+import {
+  BUNDLED_BIRD_DATASET,
+  loadLiveBirdDataset,
+  type BirdCard,
+  type BirdDataset,
+} from './game/birds';
 import {
   activatePowerChip,
   advanceAfterTrick,
@@ -21,6 +34,13 @@ import {
   submitBid,
   toPublicGameView,
 } from './game/engine';
+import {
+  countDiscoveredBirds,
+  loadLifeList,
+  recordBirdEarned,
+  saveLifeList,
+  type LifeListState,
+} from './game/lifeList';
 import { STANDARD_FIVE_CARD_RULES, SUITS, SUIT_META } from './game/rules';
 import type { ActiveModifiers, RunState, Suit } from './game/types';
 
@@ -62,15 +82,66 @@ function formatActiveModifiers(mods: ActiveModifiers): string[] {
 }
 
 export default function App() {
-  const [run, setRun] = useState<RunState>(() => createInitialRun(RULES));
+  const [birdDataset, setBirdDataset] = useState<BirdDataset>(
+    BUNDLED_BIRD_DATASET
+  );
+  const [lifeList, setLifeList] = useState<LifeListState>(() => loadLifeList());
+  const [inspectedBird, setInspectedBird] = useState<BirdCard | null>(null);
+  const [lifeListOpen, setLifeListOpen] = useState(false);
+
+  const [run, setRun] = useState<RunState>(() =>
+    createInitialRun(RULES, Math.random, BUNDLED_BIRD_DATASET)
+  );
   const [previewChipId, setPreviewChipId] = useState<string | null>(null);
   const [previewLifeline, setPreviewLifeline] = useState<
     'hand' | 'restriction' | null
   >(null);
   const [discardSelection, setDiscardSelection] = useState<string[]>([]);
   const timerRef = useRef<number | null>(null);
+  const loggedChipIdsRef = useRef<Set<string>>(new Set());
 
   const state = run.hand;
+
+  // Refresh from published birds.json / latest.json if newer than bundled snapshot.
+  useEffect(() => {
+    let active = true;
+    loadLiveBirdDataset().then((live) => {
+      if (!active || !live) return;
+      const isNewer =
+        live.updatedAt !== BUNDLED_BIRD_DATASET.updatedAt ||
+        live.latestUpdatedAt !== BUNDLED_BIRD_DATASET.latestUpdatedAt;
+      if (isNewer) {
+        setBirdDataset(live);
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  // Permanently log each newly earned bird card to the saved browser Life List.
+  useEffect(() => {
+    const earned = run.lastEarnedChip;
+    if (!earned?.bird) return;
+    if (loggedChipIdsRef.current.has(earned.instanceId)) return;
+    loggedChipIdsRef.current.add(earned.instanceId);
+    const birdCode = earned.bird.code;
+    setLifeList((prev) => {
+      const next = recordBirdEarned(prev, birdCode);
+      saveLifeList(next);
+      return next;
+    });
+  }, [run.lastEarnedChip]);
+
+  const eligibleCodesSet = useMemo(
+    () => new Set(birdDataset.all.map((b) => b.code)),
+    [birdDataset.all]
+  );
+
+  const discoveredCount = useMemo(
+    () => countDiscoveredBirds(lifeList, eligibleCodesSet),
+    [lifeList, eligibleCodesSet]
+  );
 
   const clearPendingTimer = useCallback(() => {
     if (timerRef.current !== null) {
@@ -109,16 +180,17 @@ export default function App() {
     setPreviewChipId(null);
     setPreviewLifeline(null);
     setDiscardSelection([]);
-    setRun(createInitialRun(RULES));
-  }, [clearPendingTimer]);
+    setInspectedBird(null);
+    setRun(createInitialRun(RULES, Math.random, birdDataset));
+  }, [clearPendingTimer, birdDataset]);
 
   const handleProceedAfterHand = useCallback(() => {
     clearPendingTimer();
     setPreviewChipId(null);
     setPreviewLifeline(null);
     setDiscardSelection([]);
-    setRun((prev) => proceedAfterHand(prev, RULES));
-  }, [clearPendingTimer]);
+    setRun((prev) => proceedAfterHand(prev, RULES, Math.random, birdDataset));
+  }, [clearPendingTimer, birdDataset]);
 
   const handleBid = useCallback(
     (bid: number) => {
@@ -161,9 +233,9 @@ export default function App() {
     setRun((prev) =>
       chosen === 'hand'
         ? sacrificeLifeRedrawHand(prev, RULES)
-        : sacrificeLifeRedrawRestriction(prev)
+        : sacrificeLifeRedrawRestriction(prev, Math.random, birdDataset)
     );
-  }, [previewLifeline, clearPendingTimer]);
+  }, [previewLifeline, clearPendingTimer, birdDataset]);
 
   const handleCancelChoice = useCallback(() => {
     setRun((prev) => cancelPendingPowerChoice(prev));
@@ -356,29 +428,29 @@ export default function App() {
       case 'PRE_TRICK_PAUSE':
         if (upcomingLeader === 'player') {
           return run.chips.length > 0
-            ? 'Play a chip or lead a card'
+            ? 'Play a bird or lead a card'
             : 'Lead a card to start';
         }
         return run.chips.length > 0
-          ? 'Play any chips before Trick 1'
+          ? 'Play any birds before Trick 1'
           : 'Ready to start Trick 1';
       case 'BETWEEN_TRICKS':
         if (upcomingLeader === 'player') {
           if (state.lastTrickWinner === 'player') {
             return run.chips.length > 0
-              ? 'You won that trick — play a chip or lead a card'
+              ? 'You won that trick — play a bird or lead a card'
               : 'You won that trick — lead a card';
           }
           return run.chips.length > 0
-            ? 'Play a chip or lead a card'
+            ? 'Play a bird or lead a card'
             : 'Lead a card to continue';
         }
         return state.lastTrickWinner === 'player'
           ? run.chips.length > 0
-            ? 'Computer will lead — play chips or continue'
+            ? 'Computer will lead — play birds or continue'
             : 'Computer will lead — ready to continue'
           : run.chips.length > 0
-            ? 'Computer won that trick — play chips or continue'
+            ? 'Computer won that trick — play birds or continue'
             : 'Computer won that trick — ready to continue';
       case 'COMPUTER_TURN':
         return state.currentTrick.length === 0
@@ -474,13 +546,27 @@ export default function App() {
           </span>
         </div>
 
-        <button
-          type="button"
-          onClick={handleRestartRun}
-          className="px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[11px] sm:text-sm font-medium text-[#FBF8F1] bg-accent hover:bg-accent-hover rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6EFE2]"
-        >
-          New Run
-        </button>
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => setLifeListOpen(true)}
+            aria-label={`Open Life List (${discoveredCount} of ${birdDataset.all.length} birds)`}
+            className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-medium text-[#EFE3CE] bg-[#2B1D14]/55 hover:bg-[#2B1D14]/80 border border-[#E7D8C4]/25 rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6EFE2]"
+          >
+            <BookOpen className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#E3A659]" aria-hidden="true" />
+            <span>
+              {discoveredCount}/{birdDataset.all.length}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={handleRestartRun}
+            className="px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[11px] sm:text-sm font-medium text-[#FBF8F1] bg-accent hover:bg-accent-hover rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6EFE2]"
+          >
+            New Run
+          </button>
+        </div>
       </header>
 
       {/* Main Field-Guide Parchment Table */}
@@ -580,22 +666,54 @@ export default function App() {
                   </p>
 
                   {state.result.playerWon && run.lastEarnedChip && (
-                    <div className="pt-1.5 mt-0.5 border-t border-[#D6C8B2] text-xs sm:text-sm text-ink">
+                    <div className="pt-2 mt-0.5 border-t border-[#D6C8B2] text-xs sm:text-sm text-ink w-full">
                       {state.result.restrictionName === null &&
                         state.result.playerBid !== null && (
-                          <div className="text-[11px] sm:text-xs text-ink-muted mb-0.5">
+                          <div className="text-[11px] sm:text-xs text-ink-muted mb-1.5">
                             {state.result.playerPoints === state.result.playerBid
                               ? 'Exact call bonus'
                               : 'Within 1 of your call'}
                           </div>
                         )}
-                      <div className="font-semibold text-accent">
-                        Earned L{run.lastEarnedChip.def.tier} chip:{' '}
-                        {run.lastEarnedChip.def.name}
-                      </div>
-                      <div className="text-[11px] sm:text-xs text-ink-muted mt-0.5">
-                        {run.lastEarnedChip.def.description}
-                      </div>
+                      {run.lastEarnedChip.bird ? (
+                        <button
+                          type="button"
+                          onClick={() => setInspectedBird(run.lastEarnedChip!.bird)}
+                          className="w-full flex items-center gap-2.5 p-1.5 pr-2.5 rounded-lg bg-[#EFE8D8]/80 hover:bg-[#E7DEC8] border border-[#B8A58D] hover:border-accent transition-colors text-left cursor-pointer"
+                        >
+                          <BirdPhoto
+                            src={run.lastEarnedChip.bird.imageUrl}
+                            alt={run.lastEarnedChip.bird.common}
+                            eager
+                            className="w-11 h-11 rounded-md shrink-0 border border-[#C6B69E]/80"
+                          />
+                          <div className="min-w-0 flex-1 leading-tight">
+                            <div className="text-[10px] font-semibold uppercase tracking-wide text-accent tabular-nums">
+                              Logged L{run.lastEarnedChip.bird.level} bird
+                            </div>
+                            <div className="text-xs sm:text-sm font-semibold text-ink truncate">
+                              {run.lastEarnedChip.bird.common}
+                            </div>
+                            <div className="text-[11px] text-ink-muted truncate">
+                              {run.lastEarnedChip.def.name}
+                            </div>
+                          </div>
+                          <Info
+                            className="w-3.5 h-3.5 text-ink-muted/70 shrink-0"
+                            aria-hidden="true"
+                          />
+                        </button>
+                      ) : (
+                        <>
+                          <div className="font-semibold text-accent">
+                            Earned L{run.lastEarnedChip.def.tier}:{' '}
+                            {run.lastEarnedChip.def.name}
+                          </div>
+                          <div className="text-[11px] sm:text-xs text-ink-muted mt-0.5">
+                            {run.lastEarnedChip.def.description}
+                          </div>
+                        </>
+                      )}
                     </div>
                   )}
 
@@ -626,26 +744,50 @@ export default function App() {
               </div>
             ) : (
               <div className="flex flex-col items-center justify-center gap-1 sm:gap-2 w-full">
-                {/* Active Restriction Line (Hand 2+) */}
-                {state.restriction && (
-                  <p
-                    className="text-[11px] sm:text-xs md:text-sm text-center text-ink leading-snug max-w-xl px-2"
-                    title={state.restriction.description}
-                  >
-                    <span className="font-semibold text-accent tabular-nums">
-                      L{state.restriction.tier}
-                    </span>
-                    <span aria-hidden="true" className="mx-1.5 text-ink/25">
-                      ·
-                    </span>
-                    <span className="font-semibold">
-                      {state.restriction.name}
-                    </span>
-                    <span className="hidden sm:inline text-ink-muted">
-                      {' '}
-                      — {state.restriction.description}
-                    </span>
-                  </p>
+                {/* Hand 1 Bidding Reward Pair (L1 for ±1, L2 for exact) */}
+                {state.restriction === null && state.biddingRewards && (
+                  <div className="flex items-center justify-center gap-2 sm:gap-3 px-1">
+                    <RewardBirdSummary
+                      bird={state.biddingRewards.l1}
+                      label="±1 · L1"
+                      onInspect={setInspectedBird}
+                    />
+                    <RewardBirdSummary
+                      bird={state.biddingRewards.l2}
+                      label="Exact · L2"
+                      emphasis
+                      onInspect={setInspectedBird}
+                    />
+                  </div>
+                )}
+
+                {/* Active Encounter Bird Summary Card (Hand 2+) */}
+                {state.encounterBird ? (
+                  <EncounterBirdSummary
+                    bird={state.encounterBird}
+                    onInspect={setInspectedBird}
+                  />
+                ) : (
+                  state.restriction && (
+                    <p
+                      className="text-[11px] sm:text-xs md:text-sm text-center text-ink leading-snug max-w-xl px-2"
+                      title={state.restriction.description}
+                    >
+                      <span className="font-semibold text-accent tabular-nums">
+                        L{state.restriction.tier}
+                      </span>
+                      <span aria-hidden="true" className="mx-1.5 text-ink/25">
+                        ·
+                      </span>
+                      <span className="font-semibold">
+                        {state.restriction.name}
+                      </span>
+                      <span className="hidden sm:inline text-ink-muted">
+                        {' '}
+                        — {state.restriction.description}
+                      </span>
+                    </p>
+                  )
                 )}
 
                 <div className="flex items-start justify-center gap-4 sm:gap-8 md:gap-14 w-full">
@@ -862,16 +1004,36 @@ export default function App() {
                 </div>
               )}
 
-              {/* Chip Preview Confirmation Line */}
+              {/* Bird Card Preview Confirmation Line */}
               {canUseChipsNow && previewChip && (
-                <div className="flex flex-wrap items-center justify-center gap-2 px-3 py-1.5 rounded-lg bg-card/95 border border-accent/60 shadow-sm text-xs max-w-full">
+                <div className="flex flex-wrap items-center justify-center gap-2 px-2.5 py-1.5 rounded-lg bg-card/95 border border-accent/60 shadow-sm text-xs max-w-full">
+                  {previewChip.bird && (
+                    <BirdPhoto
+                      src={previewChip.bird.imageUrl}
+                      alt={previewChip.bird.common}
+                      className="w-7 h-7 rounded shrink-0 border border-[#C6B69E]/70"
+                      iconClassName="w-3.5 h-3.5"
+                    />
+                  )}
                   <span className="text-ink">
                     <strong className="text-accent">
-                      L{previewChip.def.tier} · {previewChip.def.name}
+                      L{previewChip.def.tier} ·{' '}
+                      {previewChip.bird
+                        ? `${previewChip.bird.common} (${previewChip.def.name})`
+                        : previewChip.def.name}
                     </strong>
                     : {previewChip.def.description}
                   </span>
                   <div className="flex items-center gap-1.5 shrink-0">
+                    {previewChip.bird && (
+                      <button
+                        type="button"
+                        onClick={() => setInspectedBird(previewChip.bird)}
+                        className="px-2 py-1 rounded text-ink-muted hover:text-ink border border-[#C6B69E] cursor-pointer"
+                      >
+                        Info
+                      </button>
+                    )}
                     <button
                       type="button"
                       onClick={() => handleUseChip(previewChip.instanceId)}
@@ -900,26 +1062,57 @@ export default function App() {
                         {run.chips.map((chip) => {
                           const isSelected = previewChipId === chip.instanceId;
                           return (
-                            <button
+                            <div
                               key={chip.instanceId}
-                              type="button"
-                              onClick={() => {
-                                setPreviewLifeline(null);
-                                setPreviewChipId(
-                                  isSelected ? null : chip.instanceId
-                                );
-                              }}
-                              className={`px-2.5 py-1.5 rounded-md text-[11px] sm:text-xs font-medium whitespace-nowrap shrink-0 border transition-colors cursor-pointer ${
+                              className={`flex items-center rounded-md border shrink-0 transition-colors overflow-hidden ${
                                 isSelected
                                   ? 'bg-accent text-[#FBF8F1] border-accent'
                                   : 'bg-card/90 text-ink border-[#B8A58D] hover:border-accent'
                               }`}
                             >
-                              <span className="tabular-nums opacity-70">
-                                L{chip.def.tier}
-                              </span>{' '}
-                              {chip.def.shortLabel}
-                            </button>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setPreviewLifeline(null);
+                                  setPreviewChipId(
+                                    isSelected ? null : chip.instanceId
+                                  );
+                                }}
+                                className="flex items-center gap-1.5 pl-1 pr-2 py-1 text-[11px] sm:text-xs font-medium whitespace-nowrap cursor-pointer"
+                              >
+                                {chip.bird && (
+                                  <BirdPhoto
+                                    src={chip.bird.imageUrl}
+                                    alt={chip.bird.common}
+                                    className="w-5 h-5 rounded-sm shrink-0 border border-[#2E2016]/15"
+                                    iconClassName="w-3 h-3"
+                                  />
+                                )}
+                                <span className="tabular-nums opacity-75">
+                                  L{chip.def.tier}
+                                </span>
+                                <span className="max-w-[92px] sm:max-w-[120px] truncate">
+                                  {chip.def.shortLabel}
+                                </span>
+                              </button>
+                              {chip.bird && (
+                                <button
+                                  type="button"
+                                  aria-label={`Inspect ${chip.bird.common}`}
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    setInspectedBird(chip.bird);
+                                  }}
+                                  className={`pr-1.5 pl-1 py-1.5 border-l cursor-pointer transition-colors ${
+                                    isSelected
+                                      ? 'border-[#FBF8F1]/25 text-[#FBF8F1]/90 hover:text-white'
+                                      : 'border-[#C6B69E]/60 text-ink-muted hover:text-accent'
+                                  }`}
+                                >
+                                  <Info className="w-3 h-3" aria-hidden="true" />
+                                </button>
+                              )}
+                            </div>
                           );
                         })}
                       </div>
@@ -947,7 +1140,7 @@ export default function App() {
                     <span className="text-ink">
                       {previewLifeline === 'hand'
                         ? `Sacrifice 1 life to redraw your ${state.hands.player.length} ${state.hands.player.length === 1 ? 'card' : 'cards'}?`
-                        : `Sacrifice 1 life for a new L${state.restriction?.tier ?? 1} restriction?`}
+                        : `Sacrifice 1 life for a new L${state.encounterBird?.level ?? state.restriction?.tier ?? 1} bird?`}
                     </span>
                     <div className="flex items-center gap-1.5 shrink-0">
                       <button
@@ -1111,6 +1304,24 @@ export default function App() {
           </section>
         </div>
       </main>
+
+      {lifeListOpen && (
+        <LifeListModal
+          dataset={birdDataset}
+          lifeList={lifeList}
+          onSelectBird={(bird) => setInspectedBird(bird)}
+          onClose={() => setLifeListOpen(false)}
+        />
+      )}
+
+      {inspectedBird && (
+        <BirdDetailModal
+          bird={inspectedBird}
+          regionNames={birdDataset.regionNames}
+          earnedDate={lifeList.entries[inspectedBird.code]?.firstEarnedAt}
+          onClose={() => setInspectedBird(null)}
+        />
+      )}
     </div>
   );
 }

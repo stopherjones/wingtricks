@@ -1,0 +1,51 @@
+name: Update global bird master list
+
+on:
+  schedule:
+    - cron: '17 5 * * *' # Daily at 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-global-birds
+  cancel-in-progress: false
+
+jobs:
+  update-birds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Update master bird list and daily summary
+        env:
+          TARGET_PER_COUNTRY: '30'
+          LOOKBACK_DAYS: '1'
+          GLOBAL_COUNT_YEAR: '2025'
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+        run: node scripts/update-birds.mjs
+
+      - name: Sync bundled fallback snapshot
+        run: |
+          mkdir -p src/data
+          cp birds.json src/data/birds.json
+          cp latest.json src/data/latest.json
+
+      - name: Commit updated bird data and failures
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add birds.json latest.json failures.json src/data/birds.json src/data/latest.json
+          if git diff --cached --quiet; then
+            echo "No changes to bird data or failure log"
+            exit 0
+          fi
+          git commit -m "Update global bird data"
+          git push
