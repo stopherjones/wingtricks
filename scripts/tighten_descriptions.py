@@ -13,7 +13,7 @@ BATCH_SIZE = 15
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
-GROQ_MODEL = os.getenv("GROQ_MODEL", "gpt-oss-120b")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 
 
 def _hash_text(text: str) -> str:
@@ -44,7 +44,7 @@ def is_candidate(entry: dict) -> bool:
     # Skip Wikidata stubs like "species of bird"
     if source_desc.lower().startswith("species of "):
         return False
-    # Skip if already summarised for this exact source extract
+    # Skip if already summarised for t.his exact source extract
     if (
         entry.get("descriptionIsSummary")
         and entry.get("description")
