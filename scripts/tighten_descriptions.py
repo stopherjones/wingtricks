@@ -1,0 +1,169 @@
+import hashlib
+import json
+import os
+import time
+import urllib.request
+from datetime import datetime, timezone
+
+JSON_PATH = os.getenv("BIRDS_JSON_PATH", "birds.json")
+SOURCE_FIELD = os.getenv("SOURCE_DESCRIPTION_FIELD", "sourceDescription")
+MAX_WORDS = 20
+BATCH_SIZE = 15
+
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+
+
+def _hash_text(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
+
+
+def get_source_description(entry: dict) -> str:
+    """Return the raw source extract, migrating `description` into SOURCE_FIELD once."""
+    source_desc = (entry.get(SOURCE_FIELD) or "").strip()
+    desc = (entry.get("description") or "").strip()
+
+    if source_desc:
+        return source_desc
+
+    # First-time migration: if `description` isn't already flagged as a summary,
+    # preserve it as the original source description.
+    if desc and not entry.get("descriptionIsSummary"):
+        entry[SOURCE_FIELD] = desc
+        return desc
+
+    return ""
+
+
+def is_candidate(entry: dict) -> bool:
+    source_desc = get_source_description(entry)
+    if not source_desc:
+        return False
+    # Skip Wikidata stubs like "species of bird"
+    if source_desc.lower().startswith("species of "):
+        return False
+    # Skip if already summarised for this exact source extract
+    if (
+        entry.get("descriptionIsSummary")
+        and entry.get("description")
+        and entry.get("sourceDescriptionHash") == _hash_text(source_desc)
+    ):
+        return False
+    if len(source_desc.split()) <= MAX_WORDS:
+        return False
+    return True
+
+
+def build_prompt(batch: list[tuple[str, dict]]) -> str:
+    payload = {
+        code: {
+            "common": entry.get("common", ""),
+            "description": get_source_description(entry),
+        }
+        for code, entry in batch
+    }
+    return (
+        f"Summarise each bird description below into a single, crisp, natural sentence "
+        f"of AT MOST {MAX_WORDS} words. Keep the most distinctive trait, habitat, or range. "
+        f"Do not invent facts not present in the source text. Use British English spelling. "
+        f"Return ONLY a valid JSON object mapping each code to its summary string.\n\n"
+        f"{json.dumps(payload, ensure_ascii=False)}"
+    )
+
+
+def call_gemini(prompt: str) -> dict:
+    url = (
+        f"https://generativelanguage.googleapis.com/v1beta/models/"
+        f"{GEMINI_MODEL}:generateContent?key={GEMINI_API_KEY}"
+    )
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
+    }).encode("utf-8")
+    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    text = data["candidates"][0]["content"]["parts"][0]["text"]
+    return json.loads(text)
+
+
+def call_groq(prompt: str) -> dict:
+    url = "https://api.groq.com/openai/v1/chat/completions"
+    body = json.dumps({
+        "model": GROQ_MODEL,
+        "temperature": 0.2,
+        "response_format": {"type": "json_object"},
+        "messages": [{"role": "user", "content": prompt}],
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=body,
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {GROQ_API_KEY}",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    text = data["choices"][0]["message"]["content"]
+    return json.loads(text)
+
+
+def main():
+    with open(JSON_PATH, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    species = data.get("species", {})
+    candidates = [(code, entry) for code, entry in species.items() if is_candidate(entry)]
+    print(f"Found {len(candidates)} descriptions to summarise.")
+
+    if not candidates:
+        return
+
+    now = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    updated = 0
+
+    for i in range(0, len(candidates), BATCH_SIZE):
+        batch = candidates[i : i + BATCH_SIZE]
+        prompt = build_prompt(batch)
+        result = None
+
+        if GEMINI_API_KEY:
+            try:
+                result = call_gemini(prompt)
+            except Exception as e:
+                print(f"Gemini batch failed: {e}")
+
+        if result is None and GROQ_API_KEY:
+            result = call_groq(prompt)
+
+        if not result:
+            print(f"Skipping batch {i // BATCH_SIZE + 1} (no API result).")
+            continue
+
+        for code, entry in batch:
+            summary = (result.get(code) or "").strip()
+            if summary:
+                source_desc = get_source_description(entry)
+                entry[SOURCE_FIELD] = source_desc
+                entry["description"] = summary
+                entry["descriptionIsSummary"] = True
+                entry["sourceDescriptionHash"] = _hash_text(source_desc)
+                entry["summaryUpdatedAt"] = now
+                updated += 1
+
+        time.sleep(1.5)
+
+    if updated:
+        data["updatedAt"] = now
+        with open(JSON_PATH, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+
+    print(f"Updated {updated} descriptions.")
+
+
+if __name__ == "__main__":
+    main()
