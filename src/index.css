@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-rim: #3a291e;
+  --color-wood-deep: #2a1d15;
+  --color-parchment: #efe8d8;
+  --color-parchment-edge: #e1d5bc;
+  --color-card: #fbf8f1;
+  --color-card-edge: #b8a58d;
+  --color-card-back: #5a4638;
+  --color-suit-orange: #c45a16;
+  --color-suit-brown: #4a3222;
+  --color-ink: #2e2016;
+  --color-ink-muted: #6b5644;
+  --color-accent: #b4691e;
+  --color-accent-hover: #9e5312;
+  --color-danger: #9e2f1e;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-rim);
+    color: #f6efe2;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+  }
+}
+
+:root {
+  --card-w-opp: clamp(40px, min(13.5vw, 10.5dvh), 82px);
+  --card-w-trump: clamp(48px, min(18vw, 14dvh), 102px);
+  --card-w-center: clamp(54px, min(20vw, 16.5dvh), 116px);
+  --card-w-hand: clamp(48px, min(16.2vw, 14.5dvh), 116px);
+}
+
+.playing-card-frame {
+  container-type: inline-size;
+  aspect-ratio: 5 / 7;
+}
+
+.wood-rim {
+  background: linear-gradient(
+    180deg,
+    #463225 0%,
+    #3a291e 52%,
+    #2f2118 100%
+  );
+}
+
+.parchment-surface {
+  background:
+    radial-gradient(
+      ellipse 88% 82% at 50% 45%,
+      #f4eee1 0%,
+      #efe8d8 52%,
+      #e1d5bc 100%
+    );
+}
+
+.card-back-pattern {
+  background-color: #5a4638;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(246, 239, 226, 0.1) 0px,
+      rgba(246, 239, 226, 0.1) 1px,
+      transparent 1px,
+      transparent 8px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(246, 239, 226, 0.1) 0px,
+      rgba(246, 239, 226, 0.1) 1px,
+      transparent 1px,
+      transparent 8px
+    );
+}
