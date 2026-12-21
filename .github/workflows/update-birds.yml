@@ -29,7 +29,7 @@ jobs:
           TARGET_PER_COUNTRY: '30'
           LOOKBACK_DAYS: '1'
           GLOBAL_COUNT_YEAR: '2025'
-          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
         run: node scripts/update-birds.mjs
 
       - name: Sync bundled fallback snapshot

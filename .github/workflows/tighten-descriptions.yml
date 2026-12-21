@@ -23,7 +23,7 @@ jobs:
       - name: Tighten new descriptions
         env:
           BIRDS_JSON_PATH: birds.json
-          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }} # or secrets.CONTACT_EMAIL if stored as a secret
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }} # or secrets.CONTACT_EMAIL if stored as a secret
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
 
