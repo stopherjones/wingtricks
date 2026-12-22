@@ -4,8 +4,10 @@ const GBIF_DATASET = '4fa7b334-ce0d-4e88-aaae-2e0c138d049e';
 
 const TARGET_SPECIES = Number(process.env.TARGET_SPECIES ?? '100');
 const LOOKBACK_DAYS = Number(process.env.LOOKBACK_DAYS ?? '1');
-const OBS_MAX_PAGES = Math.max(1, Number(process.env.INAT_MAX_PAGES ?? '5'));
+const CELL_PAUSE_MS = Math.max(1000, Number(process.env.INAT_CELL_PAUSE_MS ?? '1100'));
 const CELL_DEG = 30;                 // region grid size: 6 rows x 12 columns
+const GRID_ROWS = 180 / CELL_DEG;
+const GRID_COLS = 360 / CELL_DEG;
 const GLOBAL_YEAR = Number(process.env.GLOBAL_COUNT_YEAR ?? '2025');
 const CONCURRENCY = Math.max(1, Number(process.env.ENRICH_CONCURRENCY ?? '1'));
 const PAUSE_MS = Math.max(250, Number(process.env.ENRICH_PAUSE_MS ?? '900'));
@@ -104,28 +106,27 @@ function yesterdayUTC() {
   return d.toISOString().slice(0, 10);
 }
 
-async function fetchINatObservations(day) {
-  const observations = [];
-  for (let page = 1; page <= OBS_MAX_PAGES; page++) {
-    const params = new URLSearchParams({
-      taxon_id: String(INAT_AVES_ID),
-      d1: day,
-      d2: day,
-      order_by: 'observed_on',
-      order: 'desc',
-      per_page: '200',
-      page: String(page),
-      photos: 'true',
-      locale: 'en'
-    });
-    const data = await getJSON(`${INAT_BASE}/observations?${params}`);
-    const results = data.results ?? [];
-    observations.push(...results);
-    console.log(`  iNaturalist page ${page}: ${results.length} observations`);
-    if (results.length < 200) break;
-    await pause(1000);
-  }
-  return observations;
+// One bounding-box query per grid cell, so every populated region is polled
+// directly instead of relying on one global sample.
+async function fetchCell(day, row, col) {
+  const swlat = row * CELL_DEG - 90;
+  const swlng = col * CELL_DEG - 180;
+  const params = new URLSearchParams({
+    taxon_id: String(INAT_AVES_ID),
+    d1: day,
+    d2: day,
+    swlat: String(swlat),
+    swlng: String(swlng),
+    nelat: String(swlat + CELL_DEG),
+    nelng: String(swlng + CELL_DEG),
+    order_by: 'observed_on',
+    order: 'desc',
+    per_page: '200',
+    photos: 'true',
+    locale: 'en'
+  });
+  const data = await getJSON(`${INAT_BASE}/observations?${params}`);
+  return (data.results ?? []).map(toSighting);
 }
 
 function toSighting(o) {
@@ -143,22 +144,50 @@ function toSighting(o) {
   };
 }
 
-// Latest sighting per species from the raw observation list.
-function latestPerSpecies(observations) {
+// Keep the freshest sighting per species, species-rank records only.
+function latestPerSpecies(sightings) {
   const map = new Map();
-  for (const o of observations) {
-    const s = toSighting(o);
+  for (const s of sightings) {
     if (!s.code || s.rank !== 'species') continue;
     const cur = map.get(s.code);
     if (!cur || (s.lastSeenAt ?? '') > (cur.lastSeenAt ?? '')) map.set(s.code, s);
   }
-  return [...map.values()];
+  return [...map.values()].sort((a, b) => (b.lastSeenAt ?? '').localeCompare(a.lastSeenAt ?? ''));
 }
 
-function cellKey(lat, lng) {
-  const row = Math.min(Math.floor((lat + 90) / CELL_DEG), 180 / CELL_DEG - 1);
-  const col = Math.min(Math.floor((lng + 180) / CELL_DEG), 360 / CELL_DEG - 1);
-  return `${row},${col}`;
+// Poll every grid cell, then round-robin across the populated cells, taking the
+// freshest species from each in turn until TARGET_SPECIES is reached.
+async function collectBalancedPicks(day) {
+  const queues = [];
+  for (let row = 0; row < GRID_ROWS; row++) {
+    for (let col = 0; col < GRID_COLS; col++) {
+      const regionCode = `${row},${col}`;
+      try {
+        const sightings = await fetchCell(day, row, col);
+        const unique = latestPerSpecies(sightings).map(s => ({ ...s, regionCode }));
+        if (unique.length) queues.push({ key: regionCode, arr: unique, i: 0 });
+      } catch (error) {
+        recordFailure(`iNaturalist (cell ${regionCode})`, null, error);
+      }
+      await pause(CELL_PAUSE_MS);
+    }
+  }
+  console.log(`  ${queues.length} of ${GRID_ROWS * GRID_COLS} cells had sightings on ${day}`);
+
+  const picked = [];
+  const seen = new Set();
+  while (picked.length < TARGET_SPECIES && queues.some(q => q.i < q.arr.length)) {
+    for (const q of queues) {
+      if (picked.length >= TARGET_SPECIES) break;
+      while (q.i < q.arr.length && seen.has(q.arr[q.i].code)) q.i++;
+      if (q.i < q.arr.length) {
+        const s = q.arr[q.i++];
+        seen.add(s.code);
+        picked.push(s);
+      }
+    }
+  }
+  return picked;
 }
 
 function cellName(key) {
@@ -167,33 +196,6 @@ function cellName(key) {
   const latMid = row * CELL_DEG - 90 + CELL_DEG / 2;
   const lngMid = col * CELL_DEG - 180 + CELL_DEG / 2;
   return `${Math.abs(latMid)}°${latMid >= 0 ? 'N' : 'S'}, ${Math.abs(lngMid)}°${lngMid >= 0 ? 'E' : 'W'}`;
-}
-
-// Round-robin across region cells, freshest species first within each cell,
-// skipping empty cells, until TARGET_SPECIES is reached.
-function balancedPick(species) {
-  const buckets = new Map();
-  for (const s of species) {
-    const key = s.lat != null && s.lng != null ? cellKey(s.lat, s.lng) : 'none';
-    if (!buckets.has(key)) buckets.set(key, []);
-    buckets.get(key).push({ ...s, regionCode: key });
-  }
-  for (const list of buckets.values()) {
-    list.sort((a, b) => (b.lastSeenAt ?? '').localeCompare(a.lastSeenAt ?? ''));
-  }
-  // Stable cell order so a given day always yields the same picks.
-  const queues = [...buckets.entries()]
-    .sort(([a], [b]) => a.localeCompare(b))
-    .map(([, arr]) => ({ arr, i: 0 }));
-
-  const out = [];
-  while (out.length < TARGET_SPECIES && queues.some(q => q.i < q.arr.length)) {
-    for (const q of queues) {
-      if (out.length >= TARGET_SPECIES) break;
-      if (q.i < q.arr.length) out.push(q.arr[q.i++]);
-    }
-  }
-  return out;
 }
 
 // Family names via iNaturalist taxa, keyed by taxon id (the species code).
@@ -413,9 +415,8 @@ async function readMaster() {
 
 // 1. Fetch yesterday's worldwide bird observations and pick a region-balanced set
 const day = yesterdayUTC();
-console.log(`Fetching iNaturalist bird observations for ${day}...`);
-const observations = await fetchINatObservations(day);
-const picks = balancedPick(latestPerSpecies(observations));
+console.log(`Polling iNaturalist bird observations for ${day} across ${GRID_ROWS * GRID_COLS} grid cells...`);
+const picks = await collectBalancedPicks(day);
 
 const REGIONS = [...new Set(picks.map(p => p.regionCode))]
   .map(code => ({ code, name: cellName(code) }));
