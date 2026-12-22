@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:46:18.165579Z",
+  "updatedAt": "2026-12-22T05:53:35.660212Z",
   "regions": [
     {
       "code": "CA",
@@ -4017,7 +4017,7 @@
       "common": "Eurasian Crag-Martin",
       "scientific": "Ptyonoprogne rupestris",
       "family": "Swallows",
-      "description": "The Eurasian crag martin or just crag martin is a small passerine bird in the swallow family. It is about 14 cm (5.5 in) long with ash-brown upperparts and paler underparts, and a short, square tail that has distinctive white patches on most of its feathers. It breeds in the mountains of southern Europe, northwestern Africa and across the Palearctic. It can be confused with the three other species in its genus, but is larger with brighter tail spots and different plumage tone. Many European birds are resident, but some northern populations and most Asian breeders are migratory, wintering in northern Africa, the Middle East or India.",
+      "description": "The Eurasian crag-martin is a small swallow with ash-brown plumage and a short, square tail featuring distinctive white spots, breeding across southern European and Palearctic mountains.",
       "globalCount": 48367,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ptyonoprogne%20rupestris%20-Europe-8.jpg?width=900",
@@ -4040,7 +4040,10 @@
           "lastSeenLocation": "Casar de Cáceres--Charca del Cojuge"
         }
       },
-      "sourceDescription": "The Eurasian crag martin or just crag martin is a small passerine bird in the swallow family. It is about 14 cm (5.5 in) long with ash-brown upperparts and paler underparts, and a short, square tail that has distinctive white patches on most of its feathers. It breeds in the mountains of southern Europe, northwestern Africa and across the Palearctic. It can be confused with the three other species in its genus, but is larger with brighter tail spots and different plumage tone. Many European birds are resident, but some northern populations and most Asian breeders are migratory, wintering in northern Africa, the Middle East or India."
+      "sourceDescription": "The Eurasian crag martin or just crag martin is a small passerine bird in the swallow family. It is about 14 cm (5.5 in) long with ash-brown upperparts and paler underparts, and a short, square tail that has distinctive white patches on most of its feathers. It breeds in the mountains of southern Europe, northwestern Africa and across the Palearctic. It can be confused with the three other species in its genus, but is larger with brighter tail spots and different plumage tone. Many European birds are resident, but some northern populations and most Asian breeders are migratory, wintering in northern Africa, the Middle East or India.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "e6d5e574366f2e43",
+      "summaryUpdatedAt": "2026-12-22T05:53:35.660212Z"
     },
     "eurcur": {
       "code": "eurcur",
@@ -6297,7 +6300,7 @@
       "common": "House Sparrow",
       "scientific": "Passer domesticus",
       "family": "Old World Sparrows",
-      "description": "The house sparrow is a bird of the sparrow family Passeridae, found in most parts of the world. It is a small bird that has a typical length of 16 cm (6.3 in) and a mass of 24–39.5 g (0.85–1.39 oz). Females and young birds are coloured pale brown and grey, and males have brighter black, white, and brown markings. One of 28 species in the genus Passer, the house sparrow is native to most of Europe, the Mediterranean Basin, and a large part of Asia. Its intentional or accidental introductions to many regions, including parts of Australasia, Africa, and the Americas, make it the most widely distributed wild bird.",
+      "description": "The house sparrow is a small, widely distributed bird native to Europe, the Mediterranean and Asia, with males displaying bold black, white and brown markings while females are paler brown and grey.",
       "globalCount": 2663206,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/House%20sparrow%20male%20in%20Prospect%20Park%20(53532).jpg?width=900",
@@ -6337,7 +6340,10 @@
       "enrichmentAttempts": 1,
       "lastEnrichmentAttemptAt": "2026-12-21T12:55:24.139Z",
       "skipMissingRetry": false,
-      "sourceDescription": "The house sparrow is a bird of the sparrow family Passeridae, found in most parts of the world. It is a small bird that has a typical length of 16 cm (6.3 in) and a mass of 24–39.5 g (0.85–1.39 oz). Females and young birds are coloured pale brown and grey, and males have brighter black, white, and brown markings. One of 28 species in the genus Passer, the house sparrow is native to most of Europe, the Mediterranean Basin, and a large part of Asia. Its intentional or accidental introductions to many regions, including parts of Australasia, Africa, and the Americas, make it the most widely distributed wild bird."
+      "sourceDescription": "The house sparrow is a bird of the sparrow family Passeridae, found in most parts of the world. It is a small bird that has a typical length of 16 cm (6.3 in) and a mass of 24–39.5 g (0.85–1.39 oz). Females and young birds are coloured pale brown and grey, and males have brighter black, white, and brown markings. One of 28 species in the genus Passer, the house sparrow is native to most of Europe, the Mediterranean Basin, and a large part of Asia. Its intentional or accidental introductions to many regions, including parts of Australasia, Africa, and the Americas, make it the most widely distributed wild bird.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "e8432607cc9d054c",
+      "summaryUpdatedAt": "2026-12-22T05:53:35.660212Z"
     },
     "whimbr3": {
       "code": "whimbr3",
@@ -6410,7 +6416,7 @@
       "common": "Indian Golden Oriole",
       "scientific": "Oriolus kundoo",
       "family": "Old World Orioles",
-      "description": "The Indian golden oriole is a species of oriole found in the Indian subcontinent and Central Asia. The species was formerly considered to be a subspecies of the Eurasian golden oriole, but is now considered a full species. Adults can be told apart from the Eurasian golden oriole by the black of the eye stripe extending behind the eye.",
+      "description": "The Indian golden oriole, found in the Indian subcontinent and Central Asia, is distinguished from the Eurasian golden oriole by an eye stripe that extends further behind the eye.",
       "globalCount": 35381,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IndianGoldenOriole%20M.jpg?width=900",
@@ -6433,7 +6439,10 @@
       "enrichmentAttempts": 1,
       "lastEnrichmentAttemptAt": "2026-12-21T12:57:03.011Z",
       "skipMissingRetry": false,
-      "sourceDescription": "The Indian golden oriole is a species of oriole found in the Indian subcontinent and Central Asia. The species was formerly considered to be a subspecies of the Eurasian golden oriole, but is now considered a full species. Adults can be told apart from the Eurasian golden oriole by the black of the eye stripe extending behind the eye."
+      "sourceDescription": "The Indian golden oriole is a species of oriole found in the Indian subcontinent and Central Asia. The species was formerly considered to be a subspecies of the Eurasian golden oriole, but is now considered a full species. Adults can be told apart from the Eurasian golden oriole by the black of the eye stripe extending behind the eye.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "cba5fd1184118c6e",
+      "summaryUpdatedAt": "2026-12-22T05:53:35.660212Z"
     },
     "inghor2": {
       "code": "inghor2",
