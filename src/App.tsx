@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { BookOpen, Info, Shield } from 'lucide-react';
 import { SiteFooter } from './components/SiteFooter';
+import { loadSavedRun, saveRun } from './game/runPersistence';
 import { BirdDetailModal } from './components/BirdDetailModal';
 import { BirdPhoto } from './components/BirdPhoto';
 import {
@@ -90,8 +91,10 @@ export default function App() {
   const [inspectedBird, setInspectedBird] = useState<BirdCard | null>(null);
   const [lifeListOpen, setLifeListOpen] = useState(false);
 
-  const [run, setRun] = useState<RunState>(() =>
-    createInitialRun(RULES, Math.random, BUNDLED_BIRD_DATASET)
+  const [run, setRun] = useState<RunState>(
+    () =>
+      loadSavedRun(BUNDLED_BIRD_DATASET) ??
+      createInitialRun(RULES, Math.random, BUNDLED_BIRD_DATASET)
   );
   const [previewChipId, setPreviewChipId] = useState<string | null>(null);
   const [previewLifeline, setPreviewLifeline] = useState<
@@ -99,9 +102,17 @@ export default function App() {
   >(null);
   const [discardSelection, setDiscardSelection] = useState<string[]>([]);
   const timerRef = useRef<number | null>(null);
-  const loggedChipIdsRef = useRef<Set<string>>(new Set());
+  // Seed with the chip already logged before a refresh so it isn't counted twice.
+  const loggedChipIdsRef = useRef<Set<string>>(
+    new Set(run.lastEarnedChip ? [run.lastEarnedChip.instanceId] : [])
+  );
 
   const state = run.hand;
+
+  // Persist the run on every change so a refresh resumes the same hand.
+  useEffect(() => {
+    saveRun(run);
+  }, [run]);
 
   // Refresh from published birds.json / latest.json if newer than bundled snapshot.
   useEffect(() => {

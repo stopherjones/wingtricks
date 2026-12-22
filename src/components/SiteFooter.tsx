@@ -1,8 +1,25 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 
+const FOOTER_KEY = 'five-feathers:footer:v1';
+
 export function SiteFooter() {
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState<boolean>(() => {
+    try {
+      return window.localStorage.getItem(FOOTER_KEY) !== 'collapsed';
+    } catch {
+      return true;
+    }
+  });
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(FOOTER_KEY, open ? 'open' : 'collapsed');
+    } catch {
+      // Storage unavailable: the footer just resets to open next time.
+    }
+  }, [open]);
+
 
   return (
     <footer className="max-w-3xl mx-auto px-4 pb-6 pt-2 text-center text-xs text-ink-muted leading-relaxed">
