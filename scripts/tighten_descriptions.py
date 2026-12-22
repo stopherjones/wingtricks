@@ -9,6 +9,8 @@ from datetime import datetime, timezone
 JSON_PATH = os.getenv("BIRDS_JSON_PATH", "birds.json")
 SOURCE_FIELD = os.getenv("SOURCE_DESCRIPTION_FIELD", "sourceDescription")
 MAX_WORDS = 20
+MAX_RETRIES = 3
+RETRY_DELAY_SECONDS = 10
 BATCH_SIZE = 15
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
@@ -131,6 +133,28 @@ def call_groq(prompt: str) -> dict:
     return json.loads(text)
 
 
+def call_with_retries(prompt: str, label: str):
+    """Try Gemini then Groq, retrying each up to MAX_RETRIES times. Returns the parsed dict or None."""
+    providers = []
+    if GEMINI_API_KEY:
+        providers.append(("Gemini", call_gemini))
+    if GROQ_API_KEY:
+        providers.append(("Groq", call_groq))
+
+    for name, fn in providers:
+        for attempt in range(1, MAX_RETRIES + 1):
+            try:
+                result = fn(prompt)
+                if result:
+                    return result
+                print(f"{label}: {name} attempt {attempt} returned no usable JSON.")
+            except Exception as e:
+                print(f"{label}: {name} attempt {attempt} failed: {e}")
+            if attempt < MAX_RETRIES:
+                time.sleep(RETRY_DELAY_SECONDS * attempt)
+    return None
+
+
 def main():
     with open(JSON_PATH, "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -148,30 +172,27 @@ def main():
 
     now = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
     updated = 0
+    failed_entries = 0
+    rejected = 0
 
     for i in range(0, len(candidates), BATCH_SIZE):
         batch = candidates[i : i + BATCH_SIZE]
+        batch_no = i // BATCH_SIZE + 1
         prompt = build_prompt(batch)
-        result = None
-
-        if GEMINI_API_KEY:
-            try:
-                result = call_gemini(prompt)
-            except Exception as e:
-                print(f"Gemini batch failed: {e}")
-
-        if result is None and GROQ_API_KEY:
-            try:
-                result = call_groq(prompt)
-            except Exception as e:
-                print(f"Groq batch failed: {e}")
+        result = call_with_retries(prompt, f"Batch {batch_no}")
 
         if not result:
-            print(f"Skipping batch {i // BATCH_SIZE + 1} (no API result).")
+            print(f"SKIPPED batch {batch_no}: {len(batch)} entries left unsummarised, will retry next run.")
+            failed_entries += len(batch)
             continue
 
         for code, entry in batch:
             summary = (result.get(code) or "").strip()
+            words = len(summary.split())
+            if summary and words > MAX_WORDS:
+                print(f"REJECTED {code}: summary has {words} words (limit {MAX_WORDS}), will retry next run.")
+                rejected += 1
+                continue
             if summary:
                 source_desc = get_source_description(entry)
                 entry[SOURCE_FIELD] = source_desc
@@ -190,6 +211,7 @@ def main():
             f.write("\n")
 
     print(f"Updated {updated} descriptions.")
+    print(f"Left unsummarised: {failed_entries} (failed batches), {rejected} (over word limit).")
 
 
 if __name__ == "__main__":
