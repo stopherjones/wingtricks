@@ -88,13 +88,13 @@ function formatActiveModifiers(mods: ActiveModifiers): string[] {
 // doesn't reopen it. A new deal has a different fingerprint and shows the intro.
 const INTRO_KEY = 'five-feathers:intro:v1';
 
-// Stays the same for the whole hand while cards are played; changes on a new deal.
+// Identifies a new hand, not a retry. Losing keeps the same hand number and bird
+// (only the cards are redealt), so a retry gives the same fingerprint and no intro.
 function dealFingerprint(run: RunState): string {
   return [
     run.handNumber,
-    run.lives,
-    run.hand.trumpCard.id,
     run.hand.encounterBird?.code ?? 'none',
+    run.hand.restriction?.id ?? 'none',
   ].join('|');
 }
 
@@ -211,6 +211,12 @@ export default function App() {
     setDiscardSelection([]);
     setInspectedBird(null);
     setRun(createInitialRun(RULES, Math.random, birdDataset));
+    // A fresh run's first hand should always introduce itself.
+    try {
+      window.localStorage.removeItem(INTRO_KEY);
+    } catch {
+      // Storage unavailable: nothing to clear.
+    }
     setScreen('game');
   }, [clearPendingTimer, birdDataset]);
 
@@ -374,7 +380,7 @@ export default function App() {
 
   // Open the "New Hand" detail once per deal, and record it so a refresh
   // during the same hand doesn't show it again.
-  const dealKey = useMemo(() => dealFingerprint(run), [run.handNumber, run.lives, state.trumpCard, state.encounterBird]);
+  const dealKey = useMemo(() => dealFingerprint(run), [run.handNumber, state.encounterBird, state.restriction]);
   useEffect(() => {
     if (screen !== 'game' || run.runOver || !state.restriction || !state.encounterBird) return;
     let lastShown: string | null = null;
