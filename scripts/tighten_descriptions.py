@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 
 JSON_PATH = os.getenv("BIRDS_JSON_PATH", "birds.json")
 SOURCE_FIELD = os.getenv("SOURCE_DESCRIPTION_FIELD", "sourceDescription")
-MAX_WORDS = 20
+MAX_WORDS = 50
 MAX_RETRIES = 3
 RETRY_DELAY_SECONDS = 10
 BATCH_SIZE = 15
