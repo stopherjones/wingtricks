@@ -1,1 +1,687 @@
-{"updatedAt": null, "source": "iNaturalist", "regions": {}}
+{
+  "source": "iNaturalist",
+  "observationDate": "2026-12-21",
+  "updatedAt": "2026-12-22T07:29:06.157Z",
+  "lookbackDays": 1,
+  "targetSpecies": 100,
+  "regions": {
+    "1,3": {
+      "name": "45°S, 75°W",
+      "count": 5,
+      "sightings": [
+        {
+          "code": "4189",
+          "common": "Streaked Shearwater",
+          "lastSeenAt": "2026-12-21T22:47:46-03:00",
+          "lastSeenLocation": "Ensenada del Negro, Région de Coquimbo, CL"
+        },
+        {
+          "code": "16787",
+          "common": "Tropical Kingbird",
+          "lastSeenAt": "2026-12-21T20:22:57-03:00",
+          "lastSeenLocation": "Gral. Pico, La Pampa, Argentina"
+        },
+        {
+          "code": "19349",
+          "common": "Monk Parakeet",
+          "lastSeenAt": "2026-12-21T20:18:10-03:00",
+          "lastSeenLocation": "Gral. Pico, La Pampa, Argentina"
+        },
+        {
+          "code": "4665",
+          "common": "American Kestrel",
+          "lastSeenAt": "2026-12-21T20:17:55-03:00",
+          "lastSeenLocation": "Gral. Pico, La Pampa, Argentina"
+        },
+        {
+          "code": "367564",
+          "common": "Blue-crowned Parakeet",
+          "lastSeenAt": "2026-12-21T20:09:40-03:00",
+          "lastSeenLocation": "Gral. Pico, La Pampa, Argentina"
+        }
+      ]
+    },
+    "1,4": {
+      "name": "45°S, 45°W",
+      "count": 1,
+      "sightings": [
+        {
+          "code": "19565",
+          "common": "Scissor-tailed Nightjar",
+          "lastSeenAt": "2026-12-21T23:52:19-03:00",
+          "lastSeenLocation": "6HQX+9H2 Circo Fantasy, 80500 Ciudad del Plata, Departamento de San José, Uruguay"
+        }
+      ]
+    },
+    "2,3": {
+      "name": "15°S, 75°W",
+      "count": 3,
+      "sightings": [
+        {
+          "code": "11553",
+          "common": "Streak-headed Woodcreeper",
+          "lastSeenAt": "2026-12-21T20:43:26-05:00",
+          "lastSeenLocation": "J35X+HM7, Flavio Alfaro, Ecuador"
+        },
+        {
+          "code": "73504",
+          "common": "Yellow-faced Grassquit",
+          "lastSeenAt": "2026-12-21T20:17:23-04:00",
+          "lastSeenLocation": "La Paz"
+        },
+        {
+          "code": "12780",
+          "common": "Chiguanco Thrush",
+          "lastSeenAt": "2026-12-21T19:19:26-03:00",
+          "lastSeenLocation": "Putre, Arica y Parinacota, Chile"
+        }
+      ]
+    },
+    "2,4": {
+      "name": "15°S, 45°W",
+      "count": 10,
+      "sightings": [
+        {
+          "code": "69696",
+          "common": "Chestnut-capped Blackbird",
+          "lastSeenAt": "2026-12-21T23:14:58-03:00",
+          "lastSeenLocation": "Ibicuí"
+        },
+        {
+          "code": "19975",
+          "common": "Burrowing Owl",
+          "lastSeenAt": "2026-12-21T22:40:28-03:00",
+          "lastSeenLocation": "Rua Anibal Benevolo, Caravelas, BA, BR"
+        },
+        {
+          "code": "3864",
+          "common": "Least Sandpiper",
+          "lastSeenAt": "2026-12-21T21:00:10-03:00",
+          "lastSeenLocation": "Jericoacoara, Ceará, Brasilien"
+        },
+        {
+          "code": "4817",
+          "common": "Semipalmated Plover",
+          "lastSeenAt": "2026-12-21T20:56:10-03:00",
+          "lastSeenLocation": "Jericoacoara, Ceará, Brasilien"
+        },
+        {
+          "code": "1188213",
+          "common": "Hudsonian Whimbrel",
+          "lastSeenAt": "2026-12-21T20:55:33-03:00",
+          "lastSeenLocation": "Brasilien"
+        },
+        {
+          "code": "3938",
+          "common": "Ruddy Turnstone",
+          "lastSeenAt": "2026-12-21T20:51:56-03:00",
+          "lastSeenLocation": "Jericoacoara, Ceará, Brasilien"
+        },
+        {
+          "code": "10253",
+          "common": "Red-cowled Cardinal",
+          "lastSeenAt": "2026-12-21T20:15:48-03:00",
+          "lastSeenLocation": "Jericoacoara, Ceará, Brasilien"
+        },
+        {
+          "code": "3577",
+          "common": "Picuí Ground Dove",
+          "lastSeenAt": "2026-12-21T20:03:46-03:00",
+          "lastSeenLocation": "Jericoacoara, Ceará, Brasilien"
+        },
+        {
+          "code": "2046",
+          "common": "Bare-faced Curassow",
+          "lastSeenAt": "2026-12-21T19:08:39-03:00",
+          "lastSeenLocation": "São Paulo, BR"
+        },
+        {
+          "code": "201041",
+          "common": "Roadside Hawk",
+          "lastSeenAt": "2026-12-21T19:03:44-03:00",
+          "lastSeenLocation": "Rua Vicente Ciccarino, 222 - Boa Vista - Boa Vista, Curitiba - PR, 82540-120, Brasil"
+        }
+      ]
+    },
+    "3,0": {
+      "name": "15°N, 165°W",
+      "count": 8,
+      "sightings": [
+        {
+          "code": "4896",
+          "common": "Pacific Golden-Plover",
+          "lastSeenAt": "2026-12-21T17:51:03-10:00",
+          "lastSeenLocation": "Aloha Tower, Honolulu, HI 96813, USA"
+        },
+        {
+          "code": "204490",
+          "common": "White-rumped Shama",
+          "lastSeenAt": "2026-12-21T17:17:30-10:00",
+          "lastSeenLocation": "Kaneohe, HI, US"
+        },
+        {
+          "code": "10254",
+          "common": "Red-crested Cardinal",
+          "lastSeenAt": "2026-12-21T16:04:28-10:00",
+          "lastSeenLocation": "Wailea Ike Drive, Wailea-Makena, HI 96753, USA"
+        },
+        {
+          "code": "13770",
+          "common": "Common Waxbill",
+          "lastSeenAt": "2026-12-21T15:19:09-10:00",
+          "lastSeenLocation": "Round Top Dr, Honolulu, HI, US"
+        },
+        {
+          "code": "3607",
+          "common": "Zebra Dove",
+          "lastSeenAt": "2026-12-21T15:18:27-10:00",
+          "lastSeenLocation": "Round Top Dr, Honolulu, HI, US"
+        },
+        {
+          "code": "7104",
+          "common": "Hawaiian Goose",
+          "lastSeenAt": "2026-12-21T15:12:31-10:00",
+          "lastSeenLocation": "Waikoloa Beach Dr, Waikoloa, HI, US"
+        },
+        {
+          "code": "204454",
+          "common": "Common Myna",
+          "lastSeenAt": "2026-12-21T14:07:33-10:00",
+          "lastSeenLocation": "Haleakala Hwy, Kahului, HI, US"
+        },
+        {
+          "code": "846",
+          "common": "Chukar",
+          "lastSeenAt": "2026-12-21T12:10:00-10:00",
+          "lastSeenLocation": "Maui County, HI, USA"
+        }
+      ]
+    },
+    "3,2": {
+      "name": "15°N, 105°W",
+      "count": 14,
+      "sightings": [
+        {
+          "code": "1578502",
+          "common": "American Barn Owl",
+          "lastSeenAt": "2026-12-21T22:43:17-07:00",
+          "lastSeenLocation": "Calle Francisco Manríquez, Ciudad Constitución, B.C.S., MX"
+        },
+        {
+          "code": "4715",
+          "common": "Crested Caracara",
+          "lastSeenAt": "2026-12-21T22:05:46-07:00",
+          "lastSeenLocation": "MX"
+        },
+        {
+          "code": "18993",
+          "common": "Lilac-crowned Amazon",
+          "lastSeenAt": "2026-12-21T21:43:57-06:00",
+          "lastSeenLocation": "Guerrero, MX"
+        },
+        {
+          "code": "199913",
+          "common": "Gray Hawk",
+          "lastSeenAt": "2026-12-21T19:29:44-06:00",
+          "lastSeenLocation": "Mission, TX, US"
+        },
+        {
+          "code": "4999",
+          "common": "Yellow-crowned Night Heron",
+          "lastSeenAt": "2026-12-21T19:05:45-06:00",
+          "lastSeenLocation": "Monterrey, N.L., MX"
+        },
+        {
+          "code": "5020",
+          "common": "Green Heron",
+          "lastSeenAt": "2026-12-21T18:41:09-07:00",
+          "lastSeenLocation": "Desarrollo Urbano Tres Ríos, Culiacán Rosales, Sin., MX"
+        },
+        {
+          "code": "9607",
+          "common": "Great-tailed Grackle",
+          "lastSeenAt": "2026-12-21T18:13:47-06:00",
+          "lastSeenLocation": "W Loop 1604 N, San Antonio, TX, US"
+        },
+        {
+          "code": "144514",
+          "common": "Laughing Gull",
+          "lastSeenAt": "2026-12-21T18:03:11-06:00",
+          "lastSeenLocation": "Mustang Island, Port Aransas, TX, US"
+        },
+        {
+          "code": "16447",
+          "common": "Vermilion Flycatcher",
+          "lastSeenAt": "2026-12-21T18:02:00-06:00",
+          "lastSeenLocation": "Sin Nombre de Col 16, Torreón, Coah., México"
+        },
+        {
+          "code": "9915",
+          "common": "Summer Tanager",
+          "lastSeenAt": "2026-12-21T18:00:00-06:00",
+          "lastSeenLocation": "Sin Nombre de Col 16, Torreón, Coah., México"
+        },
+        {
+          "code": "6937",
+          "common": "Green-winged Teal",
+          "lastSeenAt": "2026-12-21T17:53:00-06:00",
+          "lastSeenLocation": "Sin Nombre de Col 16, Torreón, Coah., México"
+        },
+        {
+          "code": "558438",
+          "common": "Northern Shoveler",
+          "lastSeenAt": "2026-12-21T17:48:00-06:00",
+          "lastSeenLocation": "Sin Nombre de Col 16, Torreón, Coah., México"
+        },
+        {
+          "code": "16956",
+          "common": "Great Kiskadee",
+          "lastSeenAt": "2026-12-21T17:42:07-06:00",
+          "lastSeenLocation": "Calle San Marino, Xalapa-Enríquez, Ver., MX"
+        },
+        {
+          "code": "4742",
+          "common": "Wood Stork",
+          "lastSeenAt": "2026-12-21T17:39:34-06:00",
+          "lastSeenLocation": "70989 Bahía de Santa Cruz Huatulco, Oax., Mexico"
+        }
+      ]
+    },
+    "3,3": {
+      "name": "15°N, 75°W",
+      "count": 14,
+      "sightings": [
+        {
+          "code": "199840",
+          "common": "House Finch",
+          "lastSeenAt": "2026-12-21T23:34:48-05:00",
+          "lastSeenLocation": "Florida, US"
+        },
+        {
+          "code": "199833",
+          "common": "Chuck-will's-widow",
+          "lastSeenAt": "2026-12-21T21:49:52-05:00",
+          "lastSeenLocation": "SW Fourth St, Boca Raton, FL, US"
+        },
+        {
+          "code": "5349",
+          "common": "Snail Kite",
+          "lastSeenAt": "2026-12-21T21:46:00-06:00",
+          "lastSeenLocation": "Crooked Tree, Belize"
+        },
+        {
+          "code": "979756",
+          "common": "Tennessee Warbler",
+          "lastSeenAt": "2026-12-21T21:05:24-06:00",
+          "lastSeenLocation": "Vía 119, San Jose, Heredia, CR"
+        },
+        {
+          "code": "4578",
+          "common": "Northern Jacana",
+          "lastSeenAt": "2026-12-21T21:03:00-06:00",
+          "lastSeenLocation": "Crooked Tree, Belize"
+        },
+        {
+          "code": "144455",
+          "common": "Great Egret",
+          "lastSeenAt": "2026-12-21T20:59:00-06:00",
+          "lastSeenLocation": "Crooked Tree, Belize"
+        },
+        {
+          "code": "5346",
+          "common": "Black-collared Hawk",
+          "lastSeenAt": "2026-12-21T20:59:00-06:00",
+          "lastSeenLocation": "Crooked Tree, Belize"
+        },
+        {
+          "code": "19627",
+          "common": "Common Pauraque",
+          "lastSeenAt": "2026-12-21T20:04:25-06:00",
+          "lastSeenLocation": "W9HJ+847, Provincia de Cartago, Turrialba, Costa Rica"
+        },
+        {
+          "code": "10126",
+          "common": "Crested Oropendola",
+          "lastSeenAt": "2026-12-21T20:00:09-05:00",
+          "lastSeenLocation": "CR99+QWX, Las Escobas del Venado, Provincia de Los Santos, Panamá"
+        },
+        {
+          "code": "3454",
+          "common": "Mourning Dove",
+          "lastSeenAt": "2026-12-21T18:53:31-06:00",
+          "lastSeenLocation": "Chiquimula, Guatemala"
+        },
+        {
+          "code": "4664",
+          "common": "Bat Falcon",
+          "lastSeenAt": "2026-12-21T18:33:29-05:00",
+          "lastSeenLocation": "El Cruce, El Espinal, Provincia de Los Santos, Panamá"
+        },
+        {
+          "code": "116999",
+          "common": "Osprey",
+          "lastSeenAt": "2026-12-21T18:06:27-05:00",
+          "lastSeenLocation": "Epic Blvd, Orlando, FL, US"
+        },
+        {
+          "code": "4867",
+          "common": "Southern Lapwing",
+          "lastSeenAt": "2026-12-21T17:35:47-05:00",
+          "lastSeenLocation": "El Cruce, El Espinal, Provincia de Los Santos, Panamá"
+        },
+        {
+          "code": "9601",
+          "common": "Boat-tailed Grackle",
+          "lastSeenAt": "2026-12-21T17:31:00-05:00",
+          "lastSeenLocation": "(west) Boynton Beach, FL, USA"
+        }
+      ]
+    },
+    "3,4": {
+      "name": "15°N, 45°W",
+      "count": 1,
+      "sightings": [
+        {
+          "code": "4580",
+          "common": "Wattled Jacana",
+          "lastSeenAt": "2026-12-21T21:46:37-03:00",
+          "lastSeenLocation": "Avenue de l'Université Harvard, Cayenne, GF"
+        }
+      ]
+    },
+    "4,1": {
+      "name": "45°N, 135°W",
+      "count": 14,
+      "sightings": [
+        {
+          "code": "7047",
+          "common": "Greater Scaup",
+          "lastSeenAt": "2026-12-21T18:40:20-07:00",
+          "lastSeenLocation": "Lost Lagoon, 温哥华, BC, CA"
+        },
+        {
+          "code": "7036",
+          "common": "Surf Scoter",
+          "lastSeenAt": "2026-12-21T18:38:18-07:00",
+          "lastSeenLocation": "斯坦利公园, 温哥华, BC, CA"
+        },
+        {
+          "code": "7004",
+          "common": "Common Merganser",
+          "lastSeenAt": "2026-12-21T18:27:17-07:00",
+          "lastSeenLocation": "Fraser River, Chilliwack, BC, CA"
+        },
+        {
+          "code": "5305",
+          "common": "Bald Eagle",
+          "lastSeenAt": "2026-12-21T18:15:42-07:00",
+          "lastSeenLocation": "Fraser River, Chilliwack, BC, CA"
+        },
+        {
+          "code": "5212",
+          "common": "Red-tailed Hawk",
+          "lastSeenAt": "2026-12-21T18:02:01-07:00",
+          "lastSeenLocation": "Kingsway, Burnaby, BC, CA"
+        },
+        {
+          "code": "485176",
+          "common": "American Wigeon",
+          "lastSeenAt": "2026-12-21T17:30:28-07:00",
+          "lastSeenLocation": "Douglas St, Victoria, BC, CA"
+        },
+        {
+          "code": "1204",
+          "common": "Indian Peafowl",
+          "lastSeenAt": "2026-12-21T17:24:37-07:00",
+          "lastSeenLocation": "Circle Dr, Victoria, BC, CA"
+        },
+        {
+          "code": "9100",
+          "common": "Song Sparrow",
+          "lastSeenAt": "2026-12-21T17:18:07-07:00",
+          "lastSeenLocation": "Victoria, BC, CA"
+        },
+        {
+          "code": "117100",
+          "common": "Golden-crowned Kinglet",
+          "lastSeenAt": "2026-12-21T17:17:59-07:00",
+          "lastSeenLocation": "Victoria, BC, CA"
+        },
+        {
+          "code": "7054",
+          "common": "Lesser Scaup",
+          "lastSeenAt": "2026-12-21T17:16:13-07:00",
+          "lastSeenLocation": "Bridge Way, Victoria, BC, CA"
+        },
+        {
+          "code": "9420",
+          "common": "Spotted Towhee",
+          "lastSeenAt": "2026-12-21T17:15:52-07:00",
+          "lastSeenLocation": "Bridge Way, Victoria, BC, CA"
+        },
+        {
+          "code": "2548",
+          "common": "Belted Kingfisher",
+          "lastSeenAt": "2026-12-21T17:15:25-07:00",
+          "lastSeenLocation": "West Point Grey, Vancouver, BC, Canada"
+        },
+        {
+          "code": "1289388",
+          "common": "Ruby-crowned Kinglet",
+          "lastSeenAt": "2026-12-21T17:10:10-07:00",
+          "lastSeenLocation": "Michigan St, Victoria, BC, CA"
+        },
+        {
+          "code": "4793",
+          "common": "Killdeer",
+          "lastSeenAt": "2026-12-21T17:05:21-08:00",
+          "lastSeenLocation": "San Simeon, CA 93452, USA"
+        }
+      ]
+    },
+    "4,2": {
+      "name": "45°N, 105°W",
+      "count": 14,
+      "sightings": [
+        {
+          "code": "4956",
+          "common": "Great Blue Heron",
+          "lastSeenAt": "2026-12-21T23:06:13-08:00",
+          "lastSeenLocation": "Marina del Rey, CA, US"
+        },
+        {
+          "code": "4981",
+          "common": "Black-crowned Night Heron",
+          "lastSeenAt": "2026-12-21T22:00:15-06:00",
+          "lastSeenLocation": "Coppell, TX, US"
+        },
+        {
+          "code": "19743",
+          "common": "Western Screech-Owl",
+          "lastSeenAt": "2026-12-21T21:09:55-07:00",
+          "lastSeenLocation": "South Valley, NM, USA"
+        },
+        {
+          "code": "145245",
+          "common": "Yellow-rumped Warbler",
+          "lastSeenAt": "2026-12-21T20:53:14-08:00",
+          "lastSeenLocation": "Dabney Hall of the Humanities, Pasadena, CA 91125, USA"
+        },
+        {
+          "code": "19765",
+          "common": "Eastern Screech-Owl",
+          "lastSeenAt": "2026-12-21T20:34:15-06:00",
+          "lastSeenLocation": "Mount Vernon Township, MO, USA"
+        },
+        {
+          "code": "20044",
+          "common": "Great Horned Owl",
+          "lastSeenAt": "2026-12-21T20:04:18-06:00",
+          "lastSeenLocation": "W Hoyt Ave, Saint Paul, MN, US"
+        },
+        {
+          "code": "981",
+          "common": "Ring-necked Pheasant",
+          "lastSeenAt": "2026-12-21T20:02:30-06:00",
+          "lastSeenLocation": "Saint Paul, MN, US"
+        },
+        {
+          "code": "3255",
+          "common": "Pied Imperial Pigeon",
+          "lastSeenAt": "2026-12-21T19:46:28-06:00",
+          "lastSeenLocation": "South E. Hwy 80, Abilene, TX, USA"
+        },
+        {
+          "code": "13858",
+          "common": "House Sparrow",
+          "lastSeenAt": "2026-12-21T19:13:01-07:00",
+          "lastSeenLocation": "W Alameda Pkwy, Lakewood, CO, US"
+        },
+        {
+          "code": "7019",
+          "common": "Greater White-fronted Goose",
+          "lastSeenAt": "2026-12-21T18:57:28-06:00",
+          "lastSeenLocation": "Camp Branch Beach, Smithville, MO, US"
+        },
+        {
+          "code": "4765",
+          "common": "Black Vulture",
+          "lastSeenAt": "2026-12-21T18:25:39-06:00",
+          "lastSeenLocation": "Texas, US"
+        },
+        {
+          "code": "20315",
+          "common": "Short-eared Owl",
+          "lastSeenAt": "2026-12-21T18:18:04-06:00",
+          "lastSeenLocation": "Prairie City, IA 50228, USA"
+        },
+        {
+          "code": "4328",
+          "common": "Brown Pelican",
+          "lastSeenAt": "2026-12-21T18:12:45-06:00",
+          "lastSeenLocation": "I-10 W, Destrehan, LA, US"
+        },
+        {
+          "code": "3544",
+          "common": "Inca Dove",
+          "lastSeenAt": "2026-12-21T17:44:04-06:00",
+          "lastSeenLocation": "Ryans Way, Austin, TX, US"
+        }
+      ]
+    },
+    "4,3": {
+      "name": "45°N, 75°W",
+      "count": 14,
+      "sightings": [
+        {
+          "code": "1579017",
+          "common": "Cooper's Hawk",
+          "lastSeenAt": "2026-12-21T23:46:02-06:00",
+          "lastSeenLocation": "Arlington Heights, IL 60004, USA"
+        },
+        {
+          "code": "12890",
+          "common": "Hermit Thrush",
+          "lastSeenAt": "2026-12-21T23:42:43-06:00",
+          "lastSeenLocation": "Durant, MS, US"
+        },
+        {
+          "code": "850859",
+          "common": "Ruddy Duck",
+          "lastSeenAt": "2026-12-21T23:42:00-05:00",
+          "lastSeenLocation": "Mooresville, NC, USA"
+        },
+        {
+          "code": "9184",
+          "common": "White-throated Sparrow",
+          "lastSeenAt": "2026-12-21T23:39:00-05:00",
+          "lastSeenLocation": "Mooresville, NC, USA"
+        },
+        {
+          "code": "7109",
+          "common": "Hooded Merganser",
+          "lastSeenAt": "2026-12-21T23:39:00-05:00",
+          "lastSeenLocation": "Mooresville, NC, USA"
+        },
+        {
+          "code": "6993",
+          "common": "Bufflehead",
+          "lastSeenAt": "2026-12-21T23:39:00-05:00",
+          "lastSeenLocation": "Mooresville, NC, USA"
+        },
+        {
+          "code": "14850",
+          "common": "European Starling",
+          "lastSeenAt": "2026-12-21T22:52:34-05:00",
+          "lastSeenLocation": "Castle Clinton National Monument, New York, NY, US"
+        },
+        {
+          "code": "7024",
+          "common": "Common Eider",
+          "lastSeenAt": "2026-12-21T22:31:09-05:00",
+          "lastSeenLocation": "Massachusetts Ave @ Linnaean St, Cambridge, MA 02138, USA"
+        },
+        {
+          "code": "1280",
+          "common": "Northern Bobwhite",
+          "lastSeenAt": "2026-12-21T22:24:19-05:00",
+          "lastSeenLocation": "Atlanta, GA, US"
+        },
+        {
+          "code": "6933",
+          "common": "Northern Pintail",
+          "lastSeenAt": "2026-12-21T22:13:13-04:00",
+          "lastSeenLocation": "Gulf Shore Pky, Charlotte Parish, PE, CA"
+        },
+        {
+          "code": "19893",
+          "common": "Barred Owl",
+          "lastSeenAt": "2026-12-21T21:21:54-06:00",
+          "lastSeenLocation": "Bartlett Ridge, Bartlett, TN 38134, USA"
+        },
+        {
+          "code": "3017",
+          "common": "Rock Pigeon",
+          "lastSeenAt": "2026-12-21T20:21:00-05:00",
+          "lastSeenLocation": "Engleside, VA 22309, USA"
+        },
+        {
+          "code": "6930",
+          "common": "Mallard",
+          "lastSeenAt": "2026-12-21T19:56:00-05:00",
+          "lastSeenLocation": "Jefferson Manor, VA 22303, USA"
+        },
+        {
+          "code": "14886",
+          "common": "Northern Mockingbird",
+          "lastSeenAt": "2026-12-21T19:51:00-05:00",
+          "lastSeenLocation": "Jefferson Manor, VA 22303, USA"
+        }
+      ]
+    },
+    "4,5": {
+      "name": "45°N, 15°W",
+      "count": 1,
+      "sightings": [
+        {
+          "code": "13094",
+          "common": "European Robin",
+          "lastSeenAt": "2026-12-21T22:21:38+00:00",
+          "lastSeenLocation": "R 1 Maio 15, 2640-718 São Miguel de Alcainça, Portugal"
+        }
+      ]
+    },
+    "none": {
+      "name": "Location unknown",
+      "count": 1,
+      "sightings": [
+        {
+          "code": "1722231",
+          "common": "Paramo Horned Owl",
+          "lastSeenAt": "2026-12-21T18:54:43-05:00",
+          "lastSeenLocation": null
+        }
+      ]
+    }
+  }
+}
