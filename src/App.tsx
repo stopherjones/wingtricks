@@ -44,7 +44,8 @@ import {
   type LifeListState,
 } from './game/lifeList';
 import { STANDARD_FIVE_CARD_RULES, SUITS, SUIT_META } from './game/rules';
-import type { ActiveModifiers, HandState, RunState, Suit } from './game/types';
+import type { ActiveModifiers, RunState, Suit } from './game/types';
+import { HomeScreen } from './components/HomeScreen';
 
 const RULES = STANDARD_FIVE_CARD_RULES;
 const COMPUTER_MOVE_DELAY_MS = 520;
@@ -87,8 +88,14 @@ function formatActiveModifiers(mods: ActiveModifiers): string[] {
 // doesn't reopen it. A new deal has a different fingerprint and shows the intro.
 const INTRO_KEY = 'five-feathers:intro:v1';
 
-function dealFingerprint(hand: HandState): string {
-  return `${hand.trumpCard.id}|${hand.hands.player.map((c) => c.id).join(',')}`;
+// Stays the same for the whole hand while cards are played; changes on a new deal.
+function dealFingerprint(run: RunState): string {
+  return [
+    run.handNumber,
+    run.lives,
+    run.hand.trumpCard.id,
+    run.hand.encounterBird?.code ?? 'none',
+  ].join('|');
 }
 
 export default function App() {
@@ -105,6 +112,7 @@ export default function App() {
       loadSavedRun(BUNDLED_BIRD_DATASET) ??
       createInitialRun(RULES, Math.random, BUNDLED_BIRD_DATASET)
   );
+  const [screen, setScreen] = useState<'home' | 'game'>('home');
   const [previewChipId, setPreviewChipId] = useState<string | null>(null);
   const [previewLifeline, setPreviewLifeline] = useState<
     'hand' | 'restriction' | null
@@ -203,7 +211,21 @@ export default function App() {
     setDiscardSelection([]);
     setInspectedBird(null);
     setRun(createInitialRun(RULES, Math.random, birdDataset));
+    setScreen('game');
   }, [clearPendingTimer, birdDataset]);
+
+  const hasProgress =
+    !run.runOver &&
+    (run.handsCleared > 0 || run.lives < run.maxLives || run.handNumber > 1);
+
+  const handlePlay = useCallback(() => {
+    if (run.runOver) {
+      handleRestartRun();
+      return;
+    }
+    setScreen('game');
+  }, [run.runOver, handleRestartRun]);
+
 
   const handleProceedAfterHand = useCallback(() => {
     clearPendingTimer();
@@ -352,9 +374,9 @@ export default function App() {
 
   // Open the "New Hand" detail once per deal, and record it so a refresh
   // during the same hand doesn't show it again.
-  const dealKey = useMemo(() => dealFingerprint(state), [state]);
+  const dealKey = useMemo(() => dealFingerprint(run), [run.handNumber, run.lives, state.trumpCard, state.encounterBird]);
   useEffect(() => {
-    if (run.runOver || !state.restriction || !state.encounterBird) return;
+    if (screen !== 'game' || run.runOver || !state.restriction || !state.encounterBird) return;
     let lastShown: string | null = null;
     try {
       lastShown = window.localStorage.getItem(INTRO_KEY);
@@ -369,7 +391,7 @@ export default function App() {
     }
     setIntroOpen(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [dealKey]);
+  }, [dealKey, screen]);
 
   // Computer takes its turn automatically with a brief natural beat
   useEffect(() => {
@@ -528,6 +550,39 @@ export default function App() {
     [state.modifiers.revealedComputerCardIds]
   );
 
+  // Home screen is shown first; the game table and its intro come after.
+  if (screen === 'home') {
+    return (
+      <div className="h-dvh w-full max-w-full flex flex-col wood-rim text-[#F6EFE2] overflow-y-auto">
+        <HomeScreen
+          hasProgress={hasProgress}
+          discovered={discoveredCount}
+          total={birdDataset.all.length}
+          onPlay={handlePlay}
+          onNewRun={handleRestartRun}
+          onLifeList={() => setLifeListOpen(true)}
+        />
+        <SiteFooter />
+        {lifeListOpen && (
+          <LifeListModal
+            dataset={birdDataset}
+            lifeList={lifeList}
+            onSelectBird={(bird) => setInspectedBird(bird)}
+            onClose={() => setLifeListOpen(false)}
+          />
+        )}
+        {inspectedBird && (
+          <BirdDetailModal
+            bird={inspectedBird}
+            regionNames={birdDataset.regionNames}
+            earnedDate={lifeList.entries[inspectedBird.code]?.firstEarnedAt}
+            onClose={() => setInspectedBird(null)}
+          />
+        )}
+      </div>
+    );
+  }
+
   return (
     <div className="h-dvh w-full max-w-full flex flex-col wood-rim text-[#F6EFE2] overflow-hidden">
       {/* Top Bar: warm walnut wood, 3 clean zones, zero pills */}
@@ -590,6 +645,14 @@ export default function App() {
         </div>
 
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => setScreen('home')}
+            className="px-2 sm:px-2.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-medium text-[#EFE3CE] bg-[#2B1D14]/55 hover:bg-[#2B1D14]/80 border border-[#E7D8C4]/25 rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6EFE2]"
+          >
+            Home
+          </button>
+
           <button
             type="button"
             onClick={() => setLifeListOpen(true)}
