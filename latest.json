@@ -1,7 +1,7 @@
 {
   "source": "iNaturalist",
   "observationDate": "2026-12-21",
-  "updatedAt": "2026-12-22T10:25:46.124Z",
+  "updatedAt": "2026-12-22T12:40:53.179Z",
   "lookbackDays": 1,
   "targetSpecies": 100,
   "regions": {
@@ -32,6 +32,20 @@
           "lastSeenLocation": "Southern Ocean, AQ",
           "lastSeenLat": -64.337035391,
           "lastSeenLng": -61.6494080114
+        }
+      ]
+    },
+    "0,4": {
+      "name": "75°S, 45°W",
+      "count": 1,
+      "sightings": [
+        {
+          "code": "54549",
+          "common": "Chinstrap Penguin",
+          "lastSeenAt": "2026-12-21T14:16:05-03:00",
+          "lastSeenLocation": "Antarctica",
+          "lastSeenLat": -63.2958244951,
+          "lastSeenLng": -58.6741442978
         }
       ]
     },
@@ -384,6 +398,14 @@
       "count": 3,
       "sightings": [
         {
+          "code": "13836",
+          "common": "African Golden-Weaver",
+          "lastSeenAt": "2026-12-21T21:45:29+03:00",
+          "lastSeenLocation": "Kaskazini A, TZ",
+          "lastSeenLat": -5.9298901489,
+          "lastSeenLng": 39.359872461
+        },
+        {
           "code": "117130",
           "common": "D'Arnaud's Barbet",
           "lastSeenAt": "2026-12-21T17:41:00+03:00",
@@ -398,14 +420,6 @@
           "lastSeenLocation": "Muthaiga, Nairobi, Kenya",
           "lastSeenLat": -1.2263715653,
           "lastSeenLng": 36.8177494034
-        },
-        {
-          "code": "145162",
-          "common": "Northern Double-collared Sunbird",
-          "lastSeenAt": "2026-12-21T17:03:26+03:00",
-          "lastSeenLocation": "Muthaiga, Nairobi, Kenya",
-          "lastSeenLat": -1.2265958136,
-          "lastSeenLng": 36.8176934123
         }
       ]
     },
@@ -580,12 +594,12 @@
           "lastSeenLng": -80.1137388333
         },
         {
-          "code": "5349",
-          "common": "Snail Kite",
-          "lastSeenAt": "2026-12-21T21:46:00-06:00",
-          "lastSeenLocation": "Crooked Tree, Belize",
-          "lastSeenLat": 17.7758295364,
-          "lastSeenLng": -88.5458069494
+          "code": "979756",
+          "common": "Tennessee Warbler",
+          "lastSeenAt": "2026-12-21T21:05:24-06:00",
+          "lastSeenLocation": "Vía 119, San Jose, Heredia, CR",
+          "lastSeenLat": 10.010101293,
+          "lastSeenLng": -84.1727461925
         }
       ]
     },
@@ -651,7 +665,7 @@
     },
     "3,7": {
       "name": "15°N, 45°E",
-      "count": 3,
+      "count": 2,
       "sightings": [
         {
           "code": "4954",
@@ -668,14 +682,6 @@
           "lastSeenLocation": "Ar Rifa'ah Street, Abu Dhabi, Abu Dhabi, AE",
           "lastSeenLat": 24.3881717283,
           "lastSeenLng": 54.617797104
-        },
-        {
-          "code": "72486",
-          "common": "Egyptian Goose",
-          "lastSeenAt": "2026-12-21T16:52:34+03:00",
-          "lastSeenLocation": "Aspire Tower, Doha, Qatar",
-          "lastSeenLat": 25.2601963,
-          "lastSeenLng": 51.4362694
         }
       ]
     },
@@ -692,12 +698,12 @@
           "lastSeenLng": 77.5004749331
         },
         {
-          "code": "4993",
-          "common": "Indian Pond-Heron",
-          "lastSeenAt": "2026-12-21T19:30:34+05:30",
-          "lastSeenLocation": "Uva, LK",
-          "lastSeenLat": 6.5379864179,
-          "lastSeenLng": 80.8706831102
+          "code": "20800",
+          "common": "Malabar Trogon",
+          "lastSeenAt": "2026-12-21T21:47:28+05:30",
+          "lastSeenLocation": "Southern Province, LK",
+          "lastSeenLat": 6.3592583333,
+          "lastSeenLng": 80.4923166667
         }
       ]
     },
@@ -706,20 +712,20 @@
       "count": 2,
       "sightings": [
         {
+          "code": "117005",
+          "common": "Tickell's Leaf Warbler",
+          "lastSeenAt": "2026-12-21T23:17:00+05:30",
+          "lastSeenLocation": "Pynter, Meghalaya, India",
+          "lastSeenLat": 25.2840400078,
+          "lastSeenLng": 91.9651857772
+        },
+        {
           "code": "1444628",
           "common": "White-crowned Shama",
           "lastSeenAt": "2026-12-21T21:48:39+08:00",
           "lastSeenLocation": "Sandakan, Sabah, MY",
           "lastSeenLat": 5.5234464759,
           "lastSeenLng": 118.1689869558
-        },
-        {
-          "code": "12021",
-          "common": "Brown Shrike",
-          "lastSeenAt": "2026-12-21T20:18:00+07:00",
-          "lastSeenLocation": "Thalang District, Phuket, TH",
-          "lastSeenLat": 8.170501567,
-          "lastSeenLng": 98.2959173986
         }
       ]
     },
@@ -882,20 +888,20 @@
       "count": 2,
       "sightings": [
         {
+          "code": "10069",
+          "common": "Brambling",
+          "lastSeenAt": "2026-12-21T22:17:15+05:00",
+          "lastSeenLocation": "Янгибазар улица, Ташкент, Ташкент, UZ",
+          "lastSeenLat": 41.3127716861,
+          "lastSeenLng": 69.3119540843
+        },
+        {
           "code": "203153",
           "common": "Great Tit",
           "lastSeenAt": "2026-12-21T16:28:00+05:00",
           "lastSeenLocation": "ЦПКиО, Октябрьский р-н, Екатеринбург, Свердловская обл., Россия",
           "lastSeenLat": 56.8074072652,
           "lastSeenLng": 60.6399984235
-        },
-        {
-          "code": "144455",
-          "common": "Great Egret",
-          "lastSeenAt": "2026-12-21T16:06:24+05:00",
-          "lastSeenLocation": "Театр имени Мухтара Ауэзова, 050000 Алматы, Казахстан",
-          "lastSeenLat": 43.2410830017,
-          "lastSeenLng": 76.9194325805
         }
       ]
     },
@@ -926,20 +932,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "12779",
-          "common": "Pale Thrush",
-          "lastSeenAt": "2026-12-21T18:21:36+08:00",
-          "lastSeenLocation": "上海建桥学院, 上海市, CN",
-          "lastSeenLat": 30.891225,
-          "lastSeenLng": 121.8878116667
+          "code": "13695",
+          "common": "White Wagtail",
+          "lastSeenAt": "2026-12-21T22:08:00+09:00",
+          "lastSeenLocation": "Noboriojicho, Nara, 630-8213, Japan",
+          "lastSeenLat": 34.6817924491,
+          "lastSeenLng": 135.8304510356
         },
         {
-          "code": "7120",
-          "common": "Muscovy Duck",
-          "lastSeenAt": "2026-12-21T16:52:00+09:00",
-          "lastSeenLocation": "Geochang-eup, Geochang-gun, Gyeongsangnam-do, South Korea",
-          "lastSeenLat": 35.6924875113,
-          "lastSeenLng": 127.9257835909
+          "code": "339691",
+          "common": "Asian Tit",
+          "lastSeenAt": "2026-12-21T21:45:00+09:00",
+          "lastSeenLocation": "Zoshicho, Nara, 630-8211, Japan",
+          "lastSeenLat": 34.6849616716,
+          "lastSeenLng": 135.8397923646
         }
       ]
     },

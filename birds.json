@@ -1,9 +1,13 @@
 {
-  "updatedAt": "2026-12-22T10:26:02.262472Z",
+  "updatedAt": "2026-12-22T12:40:53.179Z",
   "regions": [
     {
       "code": "0,3",
       "name": "75°S, 75°W"
+    },
+    {
+      "code": "0,4",
+      "name": "75°S, 45°W"
     },
     {
       "code": "1,3",
@@ -2876,6 +2880,37 @@
       },
       "sourceDescription": "The summer tanager is a medium-sized American songbird. Formerly placed in the tanager family (Thraupidae), it and other members of its genus are now classified in the cardinal family (Cardinalidae). The species's plumage and vocalizations are similar to other members of the cardinal family."
     },
+    "10069": {
+      "code": "10069",
+      "common": "Brambling",
+      "scientific": "Fringilla montifringilla",
+      "family": null,
+      "description": "The brambling is a small passerine bird in the finch family Fringillidae. It has also been called the cock o' the north and the mountain finch. It is widespread and migratory, often seen in very large flocks.",
+      "globalCount": 40060,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fringilla%20montifringilla%202%20(Marek%20Szczepanek).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brambling",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q188877",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:48.223Z",
+      "enrichedAt": "2026-12-22T12:40:48.223Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2026-12-21T22:17:15+05:00",
+      "lastSeenLocation": "Янгибазар улица, Ташкент, Ташкент, UZ",
+      "lastSeenLat": 41.3127716861,
+      "lastSeenLng": 69.3119540843,
+      "lastSeenRegion": "4,8",
+      "countries": {
+        "4,8": {
+          "lastSeenAt": "2026-12-21T22:17:15+05:00",
+          "lastSeenLocation": "Янгибазар улица, Ташкент, Ташкент, UZ"
+        }
+      }
+    },
     "10094": {
       "code": "10094",
       "common": "Dark-eyed Junco",
@@ -3374,6 +3409,37 @@
       "sourceDescriptionHash": "98923e6920a3e9a6",
       "summaryUpdatedAt": "2026-12-22T08:40:34.156972Z"
     },
+    "13695": {
+      "code": "13695",
+      "common": "White Wagtail",
+      "scientific": "Motacilla alba",
+      "family": null,
+      "description": "The white wagtail is a small passerine bird in the family Motacillidae, which also includes pipits and longclaws. The species breeds in the Palearctic zone in most of Europe and Asia and parts of North Africa; it also has a toehold in western Alaska as a scarce breeder. It is resident in the mildest parts of its range, but otherwise migrates to Africa. In total, there are between 9 and 11 subspecies of M. alba; in Ireland and Great Britain, the black-backed subspecies known as the pied wagtail predominates.",
+      "globalCount": 546623,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20180415%20015%20Winterswijk%20Witte%20kwikstaart%20(40785272624).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_wagtail",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q25399",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:49.789Z",
+      "enrichedAt": "2026-12-22T12:40:49.789Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2026-12-21T22:08:00+09:00",
+      "lastSeenLocation": "Noboriojicho, Nara, 630-8213, Japan",
+      "lastSeenLat": 34.6817924491,
+      "lastSeenLng": 135.8304510356,
+      "lastSeenRegion": "4,10",
+      "countries": {
+        "4,10": {
+          "lastSeenAt": "2026-12-21T22:08:00+09:00",
+          "lastSeenLocation": "Noboriojicho, Nara, 630-8213, Japan"
+        }
+      }
+    },
     "13770": {
       "code": "13770",
       "common": "Common Waxbill",
@@ -3412,6 +3478,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "c67e9a8e655a4c9f",
       "summaryUpdatedAt": "2026-12-22T08:40:34.156972Z"
+    },
+    "13836": {
+      "code": "13836",
+      "common": "African Golden-Weaver",
+      "scientific": "Ploceus subaureus",
+      "family": null,
+      "description": "The eastern golden weaver is a species of bird in the family Ploceidae. It is found in eastern and south-eastern Africa. Alternative names used for the eastern golden weaver include yellow weaver, olive-headed golden weaver, and African golden weaver.",
+      "globalCount": 1924,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ploceus%20subaureus%20Zanzibar.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eastern_golden_weaver",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q775228",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:42.602Z",
+      "enrichedAt": "2026-12-22T12:40:42.602Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2026-12-21T21:45:29+03:00",
+      "lastSeenLocation": "Kaskazini A, TZ",
+      "lastSeenLat": -5.9298901489,
+      "lastSeenLng": 39.359872461,
+      "lastSeenRegion": "2,7",
+      "countries": {
+        "2,7": {
+          "lastSeenAt": "2026-12-21T21:45:29+03:00",
+          "lastSeenLocation": "Kaskazini A, TZ"
+        }
+      }
     },
     "13858": {
       "code": "13858",
@@ -4312,6 +4409,73 @@
       "sourceDescriptionHash": "53fb2845582dea84",
       "summaryUpdatedAt": "2026-12-22T08:40:34.156972Z"
     },
+    "20800": {
+      "code": "20800",
+      "common": "Malabar Trogon",
+      "scientific": "Harpactes fasciatus",
+      "family": null,
+      "description": "",
+      "globalCount": 2776,
+      "globalCountYear": 2025,
+      "imageUrl": null,
+      "status": null,
+      "wikipediaUrl": null,
+      "wikidataUrl": null,
+      "wikidataOk": true,
+      "missingFields": [
+        "description",
+        "imageUrl",
+        "wikipediaUrl",
+        "wikidataUrl"
+      ],
+      "enrichmentStatus": "partial",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:51.024Z",
+      "enrichedAt": "2026-12-22T12:40:51.024Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2026-12-21T21:47:28+05:30",
+      "lastSeenLocation": "Southern Province, LK",
+      "lastSeenLat": 6.3592583333,
+      "lastSeenLng": 80.4923166667,
+      "lastSeenRegion": "3,8",
+      "countries": {
+        "3,8": {
+          "lastSeenAt": "2026-12-21T21:47:28+05:30",
+          "lastSeenLocation": "Southern Province, LK"
+        }
+      }
+    },
+    "54549": {
+      "code": "54549",
+      "common": "Chinstrap Penguin",
+      "scientific": "Pygoscelis antarcticus",
+      "family": null,
+      "description": "The chinstrap penguin is a penguin species that inhabits various islands and shores in the Southern Pacific and the Antarctic Oceans. Its name stems from the narrow black band under its head, which makes it appear to wear a black helmet. Other common names include ringed penguin, bearded penguin, and stonecracker penguin. It is known for its loud, harsh call.",
+      "globalCount": 1454,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinstrap%20Penguin.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chinstrap_penguin",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q126643",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:39.583Z",
+      "enrichedAt": "2026-12-22T12:40:39.583Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2026-12-21T14:16:05-03:00",
+      "lastSeenLocation": "Antarctica",
+      "lastSeenLat": -63.2958244951,
+      "lastSeenLng": -58.6741442978,
+      "lastSeenRegion": "0,4",
+      "countries": {
+        "0,4": {
+          "lastSeenAt": "2026-12-21T14:16:05-03:00",
+          "lastSeenLocation": "Antarctica"
+        }
+      }
+    },
     "69696": {
       "code": "69696",
       "common": "Chestnut-capped Blackbird",
@@ -4550,6 +4714,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "2f0deb03d14135f4",
       "summaryUpdatedAt": "2026-12-22T08:40:34.156972Z"
+    },
+    "117005": {
+      "code": "117005",
+      "common": "Tickell's Leaf Warbler",
+      "scientific": "Phylloscopus affinis",
+      "family": null,
+      "description": "Tickell's leaf warbler is a leaf warbler found in Asia in the countries of Bangladesh, Bhutan, China, India, Myanmar, Nepal, Pakistan and Thailand. The species has a yellowish underside and supercilium. Like other leaf warblers it feeds mostly on insects by gleaning and short sallies. An active bird, it prefers the canopy and low shrubbery and can be difficult to track as it moves actively from branch to branch, acrobatically exploring the underside of leaves and twigs. The clear yellowish undersides and lack of a wing bar can be used to tell it apart from similar species. It has slim dark legs with largely pale lower mandible and grayish wing panel.",
+      "globalCount": 3644,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tickell's%20Leaf%20Warbler.JPG?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tickell's_leaf_warbler",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q3726323",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:45.042Z",
+      "enrichedAt": "2026-12-22T12:40:45.042Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2026-12-21T23:17:00+05:30",
+      "lastSeenLocation": "Pynter, Meghalaya, India",
+      "lastSeenLat": 25.2840400078,
+      "lastSeenLng": 91.9651857772,
+      "lastSeenRegion": "3,9",
+      "countries": {
+        "3,9": {
+          "lastSeenAt": "2026-12-21T23:17:00+05:30",
+          "lastSeenLocation": "Pynter, Meghalaya, India"
+        }
+      }
     },
     "117100": {
       "code": "117100",
@@ -5200,6 +5395,37 @@
       "sourceDescriptionHash": "fc3b0f300bac6555",
       "summaryUpdatedAt": "2026-12-22T08:40:34.156972Z"
     },
+    "339691": {
+      "code": "339691",
+      "common": "Asian Tit",
+      "scientific": "Parus cinereus",
+      "family": null,
+      "description": "The cinereous tit or Asian tit is a species of bird in the tit family Paridae. This species is made up of several populations that were earlier treated as subspecies of the great tit. These birds are grey backed with white undersides. The great tit in the new sense is distinguishable by the greenish-back and yellowish underside. The distribution of this species extends from parts of West Asia across South Asia and into Southeast Asia. The Japanese tit was formerly treated as a separate species but is now grouped together with the cinereous tit.",
+      "globalCount": 109849,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asian%20Tit%20in%20Rabindra%20Sarobar%20January%202024%20by%20Tisha%20Mukherjee%2001.jpg?width=900",
+      "status": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cinereous_tit",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q973837",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:52.278Z",
+      "enrichedAt": "2026-12-22T12:40:52.278Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2026-12-21T21:45:00+09:00",
+      "lastSeenLocation": "Zoshicho, Nara, 630-8211, Japan",
+      "lastSeenLat": 34.6849616716,
+      "lastSeenLng": 135.8397923646,
+      "lastSeenRegion": "4,10",
+      "countries": {
+        "4,10": {
+          "lastSeenAt": "2026-12-21T21:45:00+09:00",
+          "lastSeenLocation": "Zoshicho, Nara, 630-8211, Japan"
+        }
+      }
+    },
     "367564": {
       "code": "367564",
       "common": "Blue-crowned Parakeet",
@@ -5628,9 +5854,9 @@
         "wikidataUrl"
       ],
       "enrichmentStatus": "partial",
-      "enrichmentAttempts": 2,
-      "lastEnrichmentAttemptAt": "2026-12-22T10:24:29.686Z",
-      "enrichedAt": "2026-12-22T10:24:29.686Z",
+      "enrichmentAttempts": 3,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:46.404Z",
+      "enrichedAt": "2026-12-22T12:40:46.404Z",
       "skipMissingRetry": false,
       "lastSeenAt": "2026-12-21T23:46:02-06:00",
       "lastSeenLocation": "Arlington Heights, IL 60004, USA",
@@ -5662,9 +5888,9 @@
         "wikipediaUrl"
       ],
       "enrichmentStatus": "partial",
-      "enrichmentAttempts": 1,
-      "lastEnrichmentAttemptAt": "2026-12-22T10:24:25.092Z",
-      "enrichedAt": "2026-12-22T10:24:25.092Z",
+      "enrichmentAttempts": 2,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:43.707Z",
+      "enrichedAt": "2026-12-22T12:40:43.707Z",
       "skipMissingRetry": false,
       "lastSeenAt": "2026-12-21T22:52:00+05:30",
       "lastSeenLocation": "Thenthamaraikulam, Tamil Nadu, India",
@@ -5697,9 +5923,9 @@
         "wikipediaUrl"
       ],
       "enrichmentStatus": "partial",
-      "enrichmentAttempts": 1,
-      "lastEnrichmentAttemptAt": "2026-12-22T10:24:14.202Z",
-      "enrichedAt": "2026-12-22T10:24:14.202Z",
+      "enrichmentAttempts": 2,
+      "lastEnrichmentAttemptAt": "2026-12-22T12:40:40.718Z",
+      "enrichedAt": "2026-12-22T12:40:40.718Z",
       "skipMissingRetry": false,
       "lastSeenAt": "2026-12-21T18:49:19+02:00",
       "lastSeenLocation": "Unnamed Road, Northern Cape, ZA",
