@@ -22,7 +22,7 @@ export function HomeScreen({
       <section className="w-full max-w-md parchment-surface rounded-xl border border-[#7B6147]/55 shadow-[0_20px_50px_rgba(24,15,9,0.35)] text-ink p-6 sm:p-8 flex flex-col gap-5">
         <div>
           <h1 className="font-display text-3xl sm:text-4xl font-semibold leading-tight">
-            Five Feathers
+            Wingtricks
           </h1>
           <p className="mt-2 text-sm text-ink-muted leading-relaxed">
             A five-card trick-taking game. Each hand is held against a bird you have
