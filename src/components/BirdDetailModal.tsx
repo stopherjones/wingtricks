@@ -11,6 +11,8 @@ import { WorldMap } from './WorldMap';
 
 interface BirdDetailModalProps {
   bird: BirdCard;
+  /** Set when this opens at the start of a hand. */
+  intro?: { isNewBird: boolean };
   regionNames: Readonly<Record<string, string>>;
   earnedDate?: string | null;
   onClose: () => void;
@@ -18,6 +20,7 @@ interface BirdDetailModalProps {
 
 export function BirdDetailModal({
   bird,
+  intro,
   regionNames,
   earnedDate,
   onClose,
@@ -85,6 +88,18 @@ export function BirdDetailModal({
 
         {/* Content Body */}
         <div className="p-4 sm:p-5 flex flex-col gap-3.5">
+          {intro && (
+            <div className="flex flex-wrap gap-1.5">
+              <span className="px-2 py-0.5 rounded bg-[#2E2016] text-[#F6EFE2] text-[10px] font-semibold uppercase tracking-wide">
+                New Hand
+              </span>
+              {intro.isNewBird && (
+                <span className="px-2 py-0.5 rounded bg-[#B85021] text-[#FBF8F1] text-[10px] font-semibold uppercase tracking-wide">
+                  New Bird sighted
+                </span>
+              )}
+            </div>
+          )}
           <div>
             <div className="flex items-start justify-between gap-2">
               <h2

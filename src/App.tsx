@@ -44,7 +44,7 @@ import {
   type LifeListState,
 } from './game/lifeList';
 import { STANDARD_FIVE_CARD_RULES, SUITS, SUIT_META } from './game/rules';
-import type { ActiveModifiers, RunState, Suit } from './game/types';
+import type { ActiveModifiers, HandState, RunState, Suit } from './game/types';
 
 const RULES = STANDARD_FIVE_CARD_RULES;
 const COMPUTER_MOVE_DELAY_MS = 520;
@@ -83,6 +83,14 @@ function formatActiveModifiers(mods: ActiveModifiers): string[] {
   return parts;
 }
 
+// Remembers which deal's intro has already been shown, so a refresh mid-hand
+// doesn't reopen it. A new deal has a different fingerprint and shows the intro.
+const INTRO_KEY = 'five-feathers:intro:v1';
+
+function dealFingerprint(hand: HandState): string {
+  return `${hand.trumpCard.id}|${hand.hands.player.map((c) => c.id).join(',')}`;
+}
+
 export default function App() {
   const [birdDataset, setBirdDataset] = useState<BirdDataset>(
     BUNDLED_BIRD_DATASET
@@ -90,6 +98,7 @@ export default function App() {
   const [lifeList, setLifeList] = useState<LifeListState>(() => loadLifeList());
   const [inspectedBird, setInspectedBird] = useState<BirdCard | null>(null);
   const [lifeListOpen, setLifeListOpen] = useState(false);
+  const [introOpen, setIntroOpen] = useState(false);
 
   const [run, setRun] = useState<RunState>(
     () =>
@@ -341,9 +350,30 @@ export default function App() {
     ]
   );
 
+  // Open the "New Hand" detail once per deal, and record it so a refresh
+  // during the same hand doesn't show it again.
+  const dealKey = useMemo(() => dealFingerprint(state), [state]);
+  useEffect(() => {
+    if (run.runOver || !state.restriction || !state.encounterBird) return;
+    let lastShown: string | null = null;
+    try {
+      lastShown = window.localStorage.getItem(INTRO_KEY);
+    } catch {
+      lastShown = null;
+    }
+    if (lastShown === dealKey) return;
+    try {
+      window.localStorage.setItem(INTRO_KEY, dealKey);
+    } catch {
+      // Storage unavailable: the intro will show again after a refresh.
+    }
+    setIntroOpen(true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dealKey]);
+
   // Computer takes its turn automatically with a brief natural beat
   useEffect(() => {
-    if (state.phase !== 'COMPUTER_TURN' || previewLifeline !== null) return;
+    if (state.phase !== 'COMPUTER_TURN' || previewLifeline !== null || introOpen) return;
 
     const startTime = performance.now();
     const view = toPublicGameView(state, RULES);
@@ -368,6 +398,7 @@ export default function App() {
     state.restriction?.id,
     state.voidsClearedAfterTrick,
     previewLifeline,
+    introOpen,
     clearPendingTimer,
   ]);
 
@@ -1325,6 +1356,17 @@ export default function App() {
           lifeList={lifeList}
           onSelectBird={(bird) => setInspectedBird(bird)}
           onClose={() => setLifeListOpen(false)}
+        />
+      )}
+
+      {introOpen && state.encounterBird && (
+        <BirdDetailModal
+          bird={state.encounterBird}
+          regionNames={birdDataset.regionNames}
+          intro={{
+            isNewBird: !lifeList.entries[state.encounterBird.code],
+          }}
+          onClose={() => setIntroOpen(false)}
         />
       )}
 
