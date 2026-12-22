@@ -70,7 +70,7 @@ export function LifeListModal({
               Life List
             </h2>
             <p className="text-xs text-ink-muted tabular-nums">
-              {discoveredTotal} of {dataset.all.length} birds logged
+              {discoveredTotal} birds seen
               {dataset.latestUpdatedAt && (
                 <span>
                   {' '}

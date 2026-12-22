@@ -563,7 +563,6 @@ export default function App() {
         <HomeScreen
           hasProgress={hasProgress}
           discovered={discoveredCount}
-          total={birdDataset.all.length}
           onPlay={handlePlay}
           onNewRun={handleRestartRun}
           onLifeList={() => setLifeListOpen(true)}
@@ -662,12 +661,12 @@ export default function App() {
           <button
             type="button"
             onClick={() => setLifeListOpen(true)}
-            aria-label={`Open Life List (${discoveredCount} of ${birdDataset.all.length} birds)`}
+            aria-label={`Open Life List (${discoveredCount} birds seen)`}
             className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-medium text-[#EFE3CE] bg-[#2B1D14]/55 hover:bg-[#2B1D14]/80 border border-[#E7D8C4]/25 rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6EFE2]"
           >
             <BookOpen className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#E3A659]" aria-hidden="true" />
             <span>
-              {discoveredCount}/{birdDataset.all.length}
+              {discoveredCount} seen
             </span>
           </button>
 
