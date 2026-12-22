@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:40:53.179Z",
+  "updatedAt": "2026-12-22T12:41:07.808146Z",
   "regions": [
     {
       "code": "0,3",
@@ -2909,7 +2909,8 @@
           "lastSeenAt": "2026-12-21T22:17:15+05:00",
           "lastSeenLocation": "Янгибазар улица, Ташкент, Ташкент, UZ"
         }
-      }
+      },
+      "sourceDescription": "The brambling is a small passerine bird in the finch family Fringillidae. It has also been called the cock o' the north and the mountain finch. It is widespread and migratory, often seen in very large flocks."
     },
     "10094": {
       "code": "10094",
@@ -3414,7 +3415,7 @@
       "common": "White Wagtail",
       "scientific": "Motacilla alba",
       "family": null,
-      "description": "The white wagtail is a small passerine bird in the family Motacillidae, which also includes pipits and longclaws. The species breeds in the Palearctic zone in most of Europe and Asia and parts of North Africa; it also has a toehold in western Alaska as a scarce breeder. It is resident in the mildest parts of its range, but otherwise migrates to Africa. In total, there are between 9 and 11 subspecies of M. alba; in Ireland and Great Britain, the black-backed subspecies known as the pied wagtail predominates.",
+      "description": "The white wagtail is a small, ground-dwelling passerine found across the Palearctic that migrates to Africa, with the black-backed pied wagtail predominating in Britain and Ireland.",
       "globalCount": 546623,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20180415%20015%20Winterswijk%20Witte%20kwikstaart%20(40785272624).jpg?width=900",
@@ -3438,7 +3439,11 @@
           "lastSeenAt": "2026-12-21T22:08:00+09:00",
           "lastSeenLocation": "Noboriojicho, Nara, 630-8213, Japan"
         }
-      }
+      },
+      "sourceDescription": "The white wagtail is a small passerine bird in the family Motacillidae, which also includes pipits and longclaws. The species breeds in the Palearctic zone in most of Europe and Asia and parts of North Africa; it also has a toehold in western Alaska as a scarce breeder. It is resident in the mildest parts of its range, but otherwise migrates to Africa. In total, there are between 9 and 11 subspecies of M. alba; in Ireland and Great Britain, the black-backed subspecies known as the pied wagtail predominates.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "5f7682625b955e23",
+      "summaryUpdatedAt": "2026-12-22T12:41:07.808146Z"
     },
     "13770": {
       "code": "13770",
@@ -3508,7 +3513,8 @@
           "lastSeenAt": "2026-12-21T21:45:29+03:00",
           "lastSeenLocation": "Kaskazini A, TZ"
         }
-      }
+      },
+      "sourceDescription": "The eastern golden weaver is a species of bird in the family Ploceidae. It is found in eastern and south-eastern Africa. Alternative names used for the eastern golden weaver include yellow weaver, olive-headed golden weaver, and African golden weaver."
     },
     "13858": {
       "code": "13858",
@@ -4450,7 +4456,7 @@
       "common": "Chinstrap Penguin",
       "scientific": "Pygoscelis antarcticus",
       "family": null,
-      "description": "The chinstrap penguin is a penguin species that inhabits various islands and shores in the Southern Pacific and the Antarctic Oceans. Its name stems from the narrow black band under its head, which makes it appear to wear a black helmet. Other common names include ringed penguin, bearded penguin, and stonecracker penguin. It is known for its loud, harsh call.",
+      "description": "The chinstrap penguin inhabits Southern Pacific and Antarctic shores, easily identified by the narrow black band under its head that resembles a helmet.",
       "globalCount": 1454,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinstrap%20Penguin.jpg?width=900",
@@ -4474,7 +4480,11 @@
           "lastSeenAt": "2026-12-21T14:16:05-03:00",
           "lastSeenLocation": "Antarctica"
         }
-      }
+      },
+      "sourceDescription": "The chinstrap penguin is a penguin species that inhabits various islands and shores in the Southern Pacific and the Antarctic Oceans. Its name stems from the narrow black band under its head, which makes it appear to wear a black helmet. Other common names include ringed penguin, bearded penguin, and stonecracker penguin. It is known for its loud, harsh call.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "78fb27d96c4d0e4d",
+      "summaryUpdatedAt": "2026-12-22T12:41:07.808146Z"
     },
     "69696": {
       "code": "69696",
@@ -4720,7 +4730,7 @@
       "common": "Tickell's Leaf Warbler",
       "scientific": "Phylloscopus affinis",
       "family": null,
-      "description": "Tickell's leaf warbler is a leaf warbler found in Asia in the countries of Bangladesh, Bhutan, China, India, Myanmar, Nepal, Pakistan and Thailand. The species has a yellowish underside and supercilium. Like other leaf warblers it feeds mostly on insects by gleaning and short sallies. An active bird, it prefers the canopy and low shrubbery and can be difficult to track as it moves actively from branch to branch, acrobatically exploring the underside of leaves and twigs. The clear yellowish undersides and lack of a wing bar can be used to tell it apart from similar species. It has slim dark legs with largely pale lower mandible and grayish wing panel.",
+      "description": "Tickell's leaf warbler is an active Asian insect-eater featuring a yellowish underside and supercilium, navigating busily through the canopy and low shrubbery.",
       "globalCount": 3644,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tickell's%20Leaf%20Warbler.JPG?width=900",
@@ -4744,7 +4754,11 @@
           "lastSeenAt": "2026-12-21T23:17:00+05:30",
           "lastSeenLocation": "Pynter, Meghalaya, India"
         }
-      }
+      },
+      "sourceDescription": "Tickell's leaf warbler is a leaf warbler found in Asia in the countries of Bangladesh, Bhutan, China, India, Myanmar, Nepal, Pakistan and Thailand. The species has a yellowish underside and supercilium. Like other leaf warblers it feeds mostly on insects by gleaning and short sallies. An active bird, it prefers the canopy and low shrubbery and can be difficult to track as it moves actively from branch to branch, acrobatically exploring the underside of leaves and twigs. The clear yellowish undersides and lack of a wing bar can be used to tell it apart from similar species. It has slim dark legs with largely pale lower mandible and grayish wing panel.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "0edc1779f138e7e3",
+      "summaryUpdatedAt": "2026-12-22T12:41:07.808146Z"
     },
     "117100": {
       "code": "117100",
@@ -5400,7 +5414,7 @@
       "common": "Asian Tit",
       "scientific": "Parus cinereus",
       "family": null,
-      "description": "The cinereous tit or Asian tit is a species of bird in the tit family Paridae. This species is made up of several populations that were earlier treated as subspecies of the great tit. These birds are grey backed with white undersides. The great tit in the new sense is distinguishable by the greenish-back and yellowish underside. The distribution of this species extends from parts of West Asia across South Asia and into Southeast Asia. The Japanese tit was formerly treated as a separate species but is now grouped together with the cinereous tit.",
+      "description": "The Asian tit is a grey-backed, white-bellied bird of the tit family whose distribution spans from West Asia across South Asia into Southeast Asia.",
       "globalCount": 109849,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asian%20Tit%20in%20Rabindra%20Sarobar%20January%202024%20by%20Tisha%20Mukherjee%2001.jpg?width=900",
@@ -5424,7 +5438,11 @@
           "lastSeenAt": "2026-12-21T21:45:00+09:00",
           "lastSeenLocation": "Zoshicho, Nara, 630-8211, Japan"
         }
-      }
+      },
+      "sourceDescription": "The cinereous tit or Asian tit is a species of bird in the tit family Paridae. This species is made up of several populations that were earlier treated as subspecies of the great tit. These birds are grey backed with white undersides. The great tit in the new sense is distinguishable by the greenish-back and yellowish underside. The distribution of this species extends from parts of West Asia across South Asia and into Southeast Asia. The Japanese tit was formerly treated as a separate species but is now grouped together with the cinereous tit.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "a586e9008b9a2e56",
+      "summaryUpdatedAt": "2026-12-22T12:41:07.808146Z"
     },
     "367564": {
       "code": "367564",
