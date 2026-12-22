@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Feather, X } from 'lucide-react';
+import { X } from 'lucide-react';
 import { getBirdStatusMeta, type BirdCard, type BirdDataset } from '../game/birds';
 import type { LifeListState } from '../game/lifeList';
 import type { Tier } from '../game/types';
@@ -21,9 +21,6 @@ export function LifeListModal({
   onClose,
 }: LifeListModalProps) {
   const [levelFilter, setLevelFilter] = useState<'all' | Tier>('all');
-  const [statusFilter, setStatusFilter] = useState<
-    'all' | 'earned' | 'unseen'
-  >('all');
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -33,20 +30,19 @@ export function LifeListModal({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [onClose]);
 
-  const discoveredTotal = useMemo(
+  // The life list only holds birds the player has won.
+  const wonTotal = useMemo(
     () => dataset.all.filter((b) => Boolean(lifeList.entries[b.code])).length,
     [dataset.all, lifeList.entries]
   );
 
   const filteredBirds = useMemo(() => {
     return dataset.all.filter((bird) => {
+      if (!lifeList.entries[bird.code]) return false;
       if (levelFilter !== 'all' && bird.level !== levelFilter) return false;
-      const earned = Boolean(lifeList.entries[bird.code]);
-      if (statusFilter === 'earned' && !earned) return false;
-      if (statusFilter === 'unseen' && earned) return false;
       return true;
     });
-  }, [dataset.all, lifeList.entries, levelFilter, statusFilter]);
+  }, [dataset.all, lifeList.entries, levelFilter]);
 
   return (
     <div
@@ -70,7 +66,7 @@ export function LifeListModal({
               Life List
             </h2>
             <p className="text-xs text-ink-muted tabular-nums">
-              {discoveredTotal} birds seen
+              {wonTotal} birds won · Most hands won in one run: {lifeList.stats.mostHandsWonInRun}
               {dataset.latestUpdatedAt && (
                 <span>
                   {' '}
@@ -120,38 +116,21 @@ export function LifeListModal({
             ))}
           </div>
 
-          <div className="flex items-center gap-1 text-[11px]">
-            {(['all', 'earned', 'unseen'] as const).map((mode) => (
-              <button
-                key={mode}
-                type="button"
-                onClick={() => setStatusFilter(mode)}
-                className={`px-2 py-1 rounded font-medium capitalize transition-colors cursor-pointer ${
-                  statusFilter === mode
-                    ? 'bg-ink text-[#FBF8F1]'
-                    : 'text-ink-muted hover:text-ink'
-                }`}
-              >
-                {mode === 'unseen' ? 'Undiscovered' : mode}
-              </button>
-            ))}
-          </div>
         </div>
 
         {/* Grid */}
         <div className="flex-1 overflow-y-auto p-3 sm:p-4">
           {filteredBirds.length === 0 ? (
             <div className="py-12 text-center text-sm text-ink-muted">
-              No birds match these filters yet.
+              {wonTotal === 0 ? 'No birds won yet.' : 'No birds match this level yet.'}
             </div>
           ) : (
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5">
               {filteredBirds.map((bird) => {
                 const entry = lifeList.entries[bird.code];
                 const statusMeta = getBirdStatusMeta(bird.status);
-
-                if (entry) {
-                  return (
+                if (!entry) return null;
+                return (
                     <button
                       key={bird.code}
                       type="button"
@@ -189,25 +168,6 @@ export function LifeListModal({
                         </div>
                       </div>
                     </button>
-                  );
-                }
-
-                return (
-                  <div
-                    key={bird.code}
-                    className="rounded-lg border border-dashed border-[#B8A58D]/75 bg-[#E6DAC4]/50 p-2.5 flex flex-col items-center justify-center text-center min-h-[146px] gap-1.5"
-                  >
-                    <Feather
-                      className="w-5 h-5 text-[#9C8870]/60"
-                      aria-hidden="true"
-                    />
-                    <div className="text-[11px] font-semibold text-ink-muted/80 tabular-nums">
-                      L{bird.level} · {statusMeta.shortCode}
-                    </div>
-                    <div className="text-[10px] text-ink-muted/65">
-                      Undiscovered
-                    </div>
-                  </div>
                 );
               })}
             </div>

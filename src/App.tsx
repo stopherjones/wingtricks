@@ -37,7 +37,8 @@ import {
   toPublicGameView,
 } from './game/engine';
 import {
-  countDiscoveredBirds,
+  countWonBirds,
+  recordHandsWonInRun,
   loadLifeList,
   recordBirdEarned,
   saveLifeList,
@@ -167,8 +168,8 @@ export default function App() {
     [birdDataset.all]
   );
 
-  const discoveredCount = useMemo(
-    () => countDiscoveredBirds(lifeList, eligibleCodesSet),
+  const wonCount = useMemo(
+    () => countWonBirds(lifeList, eligibleCodesSet),
     [lifeList, eligibleCodesSet]
   );
 
@@ -378,6 +379,11 @@ export default function App() {
     ]
   );
 
+  // Keep the best-run record up to date as hands are won.
+  useEffect(() => {
+    setLifeList((prev) => recordHandsWonInRun(prev, run.handsCleared));
+  }, [run.handsCleared]);
+
   // Open the "New Hand" detail once per deal, and record it so a refresh
   // during the same hand doesn't show it again.
   const dealKey = useMemo(() => dealFingerprint(run), [run.handNumber, state.encounterBird, state.restriction]);
@@ -562,7 +568,7 @@ export default function App() {
       <div className="h-dvh w-full max-w-full flex flex-col wood-rim text-[#F6EFE2] overflow-y-auto">
         <HomeScreen
           hasProgress={hasProgress}
-          discovered={discoveredCount}
+          won={wonCount}
           onPlay={handlePlay}
           onNewRun={handleRestartRun}
           onLifeList={() => setLifeListOpen(true)}
@@ -661,12 +667,12 @@ export default function App() {
           <button
             type="button"
             onClick={() => setLifeListOpen(true)}
-            aria-label={`Open Life List (${discoveredCount} birds seen)`}
+            aria-label={`Open Life List (${wonCount} birds won)`}
             className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-medium text-[#EFE3CE] bg-[#2B1D14]/55 hover:bg-[#2B1D14]/80 border border-[#E7D8C4]/25 rounded-md transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer tabular-nums focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F6EFE2]"
           >
             <BookOpen className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#E3A659]" aria-hidden="true" />
             <span>
-              {discoveredCount} seen
+              {wonCount} won
             </span>
           </button>
 

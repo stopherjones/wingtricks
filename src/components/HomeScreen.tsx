@@ -2,7 +2,7 @@ import { BookOpen, Play, RotateCcw } from 'lucide-react';
 
 interface HomeScreenProps {
   hasProgress: boolean;
-  discovered: number;
+  won: number;
   onPlay: () => void;
   onNewRun: () => void;
   onLifeList: () => void;
@@ -10,7 +10,7 @@ interface HomeScreenProps {
 
 export function HomeScreen({
   hasProgress,
-  discovered,
+  won,
   onPlay,
   onNewRun,
   onLifeList,
@@ -57,7 +57,7 @@ export function HomeScreen({
             <BookOpen className="w-4 h-4 text-[#B85021]" aria-hidden="true" />
             Life List
             <span className="ml-1 text-xs text-ink-muted tabular-nums">
-              {discovered} seen
+              {won} won
             </span>
           </button>
         </div>
