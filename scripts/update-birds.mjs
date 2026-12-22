@@ -1,21 +1,11 @@
-const WORKER = 'https://ebird-api.chrisjones59.workers.dev';
-const OBS_BASE_PATH = '/data/obs';
-const TAX_PATH = '/ref/taxonomy/ebird';
+const INAT_BASE = 'https://api.inaturalist.org/v1';
+const INAT_AVES_ID = 3;              // iNaturalist taxon id for birds (Aves)
 const GBIF_DATASET = '4fa7b334-ce0d-4e88-aaae-2e0c138d049e';
 
-const REGIONS = [
-  { code: 'CA', name: 'Canada' },
-  { code: 'CR', name: 'Costa Rica' },
-  { code: 'PE', name: 'Peru' },
-  { code: 'IN', name: 'India' },
-  { code: 'ES', name: 'Spain' },
-  { code: 'GB', name: 'United Kingdom' },
-  { code: 'NZ', name: 'New Zealand' },
-  { code: 'ZA', name: 'South Africa' }
-];
-
-const TARGET_PER_COUNTRY = Number(process.env.TARGET_PER_COUNTRY ?? '30');
+const TARGET_SPECIES = Number(process.env.TARGET_SPECIES ?? '100');
 const LOOKBACK_DAYS = Number(process.env.LOOKBACK_DAYS ?? '1');
+const OBS_MAX_PAGES = Math.max(1, Number(process.env.INAT_MAX_PAGES ?? '5'));
+const CELL_DEG = 30;                 // region grid size: 6 rows x 12 columns
 const GLOBAL_YEAR = Number(process.env.GLOBAL_COUNT_YEAR ?? '2025');
 const CONCURRENCY = Math.max(1, Number(process.env.ENRICH_CONCURRENCY ?? '1'));
 const PAUSE_MS = Math.max(250, Number(process.env.ENRICH_PAUSE_MS ?? '900'));
@@ -108,54 +98,120 @@ function hasCompleteData(entry) {
   return getMissingFields(entry).length === 0;
 }
 
-async function findRecentSpeciesForRegion(region) {
-  console.log(`Fetching recent sightings for ${region.name} (${region.code})...`);
-  const params = new URLSearchParams({
-    back: String(LOOKBACK_DAYS),
-    maxResults: '10000'
-  });
-
-  const observations = await getJSON(`${WORKER}${OBS_BASE_PATH}/${region.code}/recent?${params}`);
-  if (!Array.isArray(observations)) {
-    throw new Error(`Unexpected response from eBird observations endpoint for ${region.code}.`);
-  }
-
-  const sorted = [...observations].sort((a, b) => (b.obsDt ?? '').localeCompare(a.obsDt ?? ''));
-
-  const found = new Map();
-  for (const obs of sorted) {
-    if (!obs.speciesCode || found.has(obs.speciesCode)) continue;
-    found.set(obs.speciesCode, {
-      code: obs.speciesCode,
-      common: obs.comName ?? null,
-      scientific: obs.sciName ?? null,
-      lastSeenAt: obs.obsDt ?? null,
-      lastSeenLocation: obs.locName ?? null,
-      regionCode: region.code
-    });
-    if (found.size >= TARGET_PER_COUNTRY) break;
-  }
-
-  console.log(`  -> ${found.size} species selected for ${region.code}`);
-  return [...found.values()];
+function yesterdayUTC() {
+  const d = new Date();
+  d.setUTCDate(d.getUTCDate() - LOOKBACK_DAYS);
+  return d.toISOString().slice(0, 10);
 }
 
-async function getTaxonomy(birds) {
-  if (!birds.length) return {};
-  const taxonomy = {};
-  for (let i = 0; i < birds.length; i += 100) {
-    const chunk = birds.slice(i, i + 100);
+async function fetchINatObservations(day) {
+  const observations = [];
+  for (let page = 1; page <= OBS_MAX_PAGES; page++) {
     const params = new URLSearchParams({
-      fmt: 'json',
-      locale: 'en',
-      species: chunk.map(bird => bird.code).join(',')
+      taxon_id: String(INAT_AVES_ID),
+      d1: day,
+      d2: day,
+      order_by: 'observed_on',
+      order: 'desc',
+      per_page: '200',
+      page: String(page),
+      photos: 'true',
+      locale: 'en'
     });
-    const rows = await getJSON(`${WORKER}${TAX_PATH}?${params}`);
-    if (!Array.isArray(rows)) throw new Error('Unexpected response from eBird taxonomy endpoint.');
-    for (const row of rows) {
-      taxonomy[row.speciesCode] = row;
+    const data = await getJSON(`${INAT_BASE}/observations?${params}`);
+    const results = data.results ?? [];
+    observations.push(...results);
+    console.log(`  iNaturalist page ${page}: ${results.length} observations`);
+    if (results.length < 200) break;
+    await pause(1000);
+  }
+  return observations;
+}
+
+function toSighting(o) {
+  const [lng, lat] = o.geojson?.coordinates ?? [];
+  const taxon = o.taxon ?? {};
+  return {
+    code: taxon.id != null ? String(taxon.id) : null,
+    rank: taxon.rank ?? null,
+    scientific: taxon.name ?? null,
+    common: taxon.preferred_common_name ?? taxon.name ?? null,
+    lastSeenAt: o.time_observed_at ?? o.observed_on ?? null,
+    lastSeenLocation: o.place_guess ?? null,
+    lat: typeof lat === 'number' ? lat : null,
+    lng: typeof lng === 'number' ? lng : null
+  };
+}
+
+// Latest sighting per species from the raw observation list.
+function latestPerSpecies(observations) {
+  const map = new Map();
+  for (const o of observations) {
+    const s = toSighting(o);
+    if (!s.code || s.rank !== 'species') continue;
+    const cur = map.get(s.code);
+    if (!cur || (s.lastSeenAt ?? '') > (cur.lastSeenAt ?? '')) map.set(s.code, s);
+  }
+  return [...map.values()];
+}
+
+function cellKey(lat, lng) {
+  const row = Math.min(Math.floor((lat + 90) / CELL_DEG), 180 / CELL_DEG - 1);
+  const col = Math.min(Math.floor((lng + 180) / CELL_DEG), 360 / CELL_DEG - 1);
+  return `${row},${col}`;
+}
+
+function cellName(key) {
+  if (key === 'none') return 'Location unknown';
+  const [row, col] = key.split(',').map(Number);
+  const latMid = row * CELL_DEG - 90 + CELL_DEG / 2;
+  const lngMid = col * CELL_DEG - 180 + CELL_DEG / 2;
+  return `${Math.abs(latMid)}°${latMid >= 0 ? 'N' : 'S'}, ${Math.abs(lngMid)}°${lngMid >= 0 ? 'E' : 'W'}`;
+}
+
+// Round-robin across region cells, freshest species first within each cell,
+// skipping empty cells, until TARGET_SPECIES is reached.
+function balancedPick(species) {
+  const buckets = new Map();
+  for (const s of species) {
+    const key = s.lat != null && s.lng != null ? cellKey(s.lat, s.lng) : 'none';
+    if (!buckets.has(key)) buckets.set(key, []);
+    buckets.get(key).push({ ...s, regionCode: key });
+  }
+  for (const list of buckets.values()) {
+    list.sort((a, b) => (b.lastSeenAt ?? '').localeCompare(a.lastSeenAt ?? ''));
+  }
+  // Stable cell order so a given day always yields the same picks.
+  const queues = [...buckets.entries()]
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([, arr]) => ({ arr, i: 0 }));
+
+  const out = [];
+  while (out.length < TARGET_SPECIES && queues.some(q => q.i < q.arr.length)) {
+    for (const q of queues) {
+      if (out.length >= TARGET_SPECIES) break;
+      if (q.i < q.arr.length) out.push(q.arr[q.i++]);
     }
-    if (i + 100 < birds.length) await pause(250);
+  }
+  return out;
+}
+
+// Family names via iNaturalist taxa, keyed by taxon id (the species code).
+async function getTaxonomy(birds) {
+  const taxonomy = {};
+  const ids = birds.map(b => b.code);
+  for (let i = 0; i < ids.length; i += 30) {
+    const chunk = ids.slice(i, i + 30);
+    const params = new URLSearchParams({ id: chunk.join(','), locale: 'en', per_page: '30' });
+    const data = await getJSON(`${INAT_BASE}/taxa?${params}`);
+    for (const t of data.results ?? []) {
+      const family = [...(t.ancestors ?? []), t].find(x => x.rank === 'family');
+      taxonomy[String(t.id)] = {
+        familyComName: family?.preferred_common_name ?? null,
+        familySciName: family?.name ?? null
+      };
+    }
+    if (i + 30 < ids.length) await pause(1000);
   }
   return taxonomy;
 }
@@ -355,39 +411,34 @@ async function readMaster() {
   }
 }
 
-// 1. Fetch most recent sightings per country (scoped strictly to today's pull)
+// 1. Fetch yesterday's worldwide bird observations and pick a region-balanced set
+const day = yesterdayUTC();
+console.log(`Fetching iNaturalist bird observations for ${day}...`);
+const observations = await fetchINatObservations(day);
+const picks = balancedPick(latestPerSpecies(observations));
+
+const REGIONS = [...new Set(picks.map(p => p.regionCode))]
+  .map(code => ({ code, name: cellName(code) }));
+
 const sightingsByRegion = {};
 const uniqueRecentByCode = new Map();
-
 for (const region of REGIONS) {
-  try {
-    const sightings = await findRecentSpeciesForRegion(region);
-    sightingsByRegion[region.code] = {
-      name: region.name,
-      count: sightings.length,
-      sightings: sightings.map(s => ({
-        code: s.code,
-        common: s.common,
-        lastSeenAt: s.lastSeenAt,
-        lastSeenLocation: s.lastSeenLocation
-      }))
-    };
-
-    for (const s of sightings) {
-      const existing = uniqueRecentByCode.get(s.code);
-      if (!existing || (s.lastSeenAt ?? '').localeCompare(existing.lastSeenAt ?? '') > 0) {
-        uniqueRecentByCode.set(s.code, s);
-      }
-    }
-  } catch (error) {
-    recordFailure(`eBird (${region.code})`, null, error);
-    sightingsByRegion[region.code] = { name: region.name, count: 0, sightings: [] };
-  }
-  await pause(300);
+  const inRegion = picks.filter(p => p.regionCode === region.code);
+  sightingsByRegion[region.code] = {
+    name: region.name,
+    count: inRegion.length,
+    sightings: inRegion.map(s => ({
+      code: s.code,
+      common: s.common,
+      lastSeenAt: s.lastSeenAt,
+      lastSeenLocation: s.lastSeenLocation
+    }))
+  };
 }
+for (const p of picks) uniqueRecentByCode.set(p.code, p);
 
 const uniqueRecentBirds = [...uniqueRecentByCode.values()];
-console.log(`Collected ${uniqueRecentBirds.length} unique species across ${REGIONS.length} countries.`);
+console.log(`Selected ${uniqueRecentBirds.length} species across ${REGIONS.length} regions.`);
 
 // 2. Enrich only new birds or incomplete birds present in today's sightings (unless explicitly skipped)
 const master = await readMaster();
@@ -459,9 +510,11 @@ await writeFile(OUTPUT, `${JSON.stringify(master, null, 2)}\n`);
 
 // 4. Write lightweight latest.json snapshot for game runtime
 const latestSummary = {
+  source: 'iNaturalist',
+  observationDate: day,
   updatedAt: master.updatedAt,
   lookbackDays: LOOKBACK_DAYS,
-  targetPerCountry: TARGET_PER_COUNTRY,
+  targetSpecies: TARGET_SPECIES,
   regions: sightingsByRegion
 };
 await writeFile(LATEST_OUTPUT, `${JSON.stringify(latestSummary, null, 2)}\n`);
@@ -499,7 +552,7 @@ const reviewQueue = Object.values(master.species).filter(
 );
 
 console.log(`Saved ${Object.keys(master.species).length} species to ${OUTPUT}.`);
-console.log(`Saved daily summary for ${REGIONS.length} countries to ${LATEST_OUTPUT}.`);
+console.log(`Saved daily summary for ${REGIONS.length} regions to ${LATEST_OUTPUT}.`);
 console.log(`Recorded ${failures.length} failures this run; ${failureLog.failures.length} unique failure records in ${FAILURES_OUTPUT}.`);
 if (reviewQueue.length) {
   console.log(`Species still incomplete after >=${MANUAL_REVIEW_THRESHOLD} attempts (${reviewQueue.length}):`);

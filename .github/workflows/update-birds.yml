@@ -26,7 +26,8 @@ jobs:
 
       - name: Update master bird list and daily summary
         env:
-          TARGET_PER_COUNTRY: '30'
+          TARGET_SPECIES: '100'
+          INAT_MAX_PAGES: '5'
           LOOKBACK_DAYS: '1'
           GLOBAL_COUNT_YEAR: '2025'
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
