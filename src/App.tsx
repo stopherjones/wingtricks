@@ -491,7 +491,7 @@ export default function App() {
       {/* Top Bar: warm walnut wood, 3 clean zones, zero pills */}
       <header className="flex items-center justify-between gap-2 sm:gap-6 px-3 sm:px-6 md:px-8 h-11 sm:h-12 md:h-14 border-b border-[#1E140E]/45 shrink-0 min-w-0">
         <h1 className="font-display text-[15px] sm:text-lg md:text-xl font-semibold tracking-tight text-[#F6EFE2] whitespace-nowrap shrink-0">
-          Five Feathers
+          Wingtricks
         </h1>
 
         <div className="flex items-center gap-1.5 sm:gap-3 text-[11px] sm:text-sm text-[#DECDB8] tabular-nums whitespace-nowrap min-w-0">
