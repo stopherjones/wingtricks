@@ -175,34 +175,22 @@ export function dealHand(
   if (options.fixedRestriction !== undefined) {
     restriction = options.fixedRestriction;
     encounterBird = options.fixedEncounterBird ?? null;
-  } else if (handNumber <= 1) {
-    if (options.fixedBiddingRewards) {
-      biddingRewards = options.fixedBiddingRewards;
-    } else if (dataset.all.length > 0) {
-      const l1 = drawBirdForLevel(dataset, 1, usedSet, new Set(), rng);
-      const l2 = drawBirdForLevel(
-        dataset,
-        2,
-        usedSet,
-        new Set([l1.code]),
-        rng
-      );
-      biddingRewards = { l1, l2 };
-    }
-    restriction = null;
-    encounterBird = null;
   } else {
     if (options.fixedEncounterBird) {
       encounterBird = options.fixedEncounterBird;
     } else if (dataset.all.length > 0) {
-      encounterBird = drawFuzzyEncounterBird(
-        dataset,
-        handNumber,
-        options.lastEncounterLevel ?? null,
-        usedSet,
-        new Set(),
-        rng
-      );
+      // Hand 1 always opens on an L1 restriction; later hands use the fuzzy curve.
+      encounterBird =
+        handNumber <= 1
+          ? drawBirdForLevel(dataset, 1, usedSet, new Set(), rng)
+          : drawFuzzyEncounterBird(
+              dataset,
+              handNumber,
+              options.lastEncounterLevel ?? null,
+              usedSet,
+              new Set(),
+              rng
+            );
     }
     restriction = encounterBird ? encounterBird.restriction : null;
   }
