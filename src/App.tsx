@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { BookOpen, Info, Shield } from 'lucide-react';
+import { SiteFooter } from './components/SiteFooter';
 import { BirdDetailModal } from './components/BirdDetailModal';
 import { BirdPhoto } from './components/BirdPhoto';
 import {
@@ -1304,6 +1305,8 @@ export default function App() {
           </section>
         </div>
       </main>
+
+      <SiteFooter />
 
       {lifeListOpen && (
         <LifeListModal

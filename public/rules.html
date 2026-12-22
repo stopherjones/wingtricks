@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rules · Five Feathers</title>
+  <meta name="description" content="How to play Five Feathers: hands, restrictions, reward powers, lives and bird levels." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#F3EDE0; --ink:#2E2016; --muted:#66564A; --accent:#B85021; --rule:#B8A58D; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:'DM Sans', system-ui, sans-serif; line-height:1.6; }
+    main { max-width:720px; margin:0 auto; padding:2rem 1.25rem 1rem; }
+    h1 { font-family:'Fraunces', Georgia, serif; font-size:2rem; margin:0 0 .25rem; }
+    h2 { font-family:'Fraunces', Georgia, serif; font-size:1.25rem; margin:2rem 0 .5rem; border-bottom:1px solid var(--rule); padding-bottom:.25rem; }
+    p, li { font-size:1rem; }
+    ul { padding-left:1.25rem; }
+    .back { font-size:.9rem; }
+    a { color:var(--accent); }
+    footer { max-width:720px; margin:0 auto; padding:1.5rem 1.25rem 2.5rem; font-size:.8rem; color:var(--muted); text-align:center; }
+    footer p { margin:.25rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="back"><a href="./">← Back to the game</a></p>
+    <h1>How to play</h1>
+    <p>Five Feathers is a five-card trick-taking game. Each hand is a short contest of tricks played with five cards each, and every hand is shaped by a bird you are facing.</p>
+
+    <h2>Cards and suits</h2>
+    <p>There are four suits: <strong>Nests</strong> and <strong>Feathers</strong> (brown), and <strong>Eggs</strong> and <strong>Chicks</strong> (orange). Cards rank from 2 (low) up to Ace (high).</p>
+
+    <h2>Playing a hand</h2>
+    <ul>
+      <li>Each player is dealt five cards. The top card of the remaining deck is turned up and sets the trump suit, which beats all other suits.</li>
+      <li>The computer leads first. You must follow the led suit if you can. Otherwise you may play any card.</li>
+      <li>The highest card wins the trick: trump beats the led suit, and the led suit beats everything else.</li>
+    </ul>
+
+    <h2>Restrictions</h2>
+    <p>Each hand is held against a restriction taken from the bird you are facing, such as "Win 1 or 2 tricks". Win the hand to clear it.</p>
+    <ul>
+      <li>Winning a hand earns a reward chip based on the bird, which carries a power you can use later.</li>
+      <li>Losing a hand costs one life.</li>
+    </ul>
+
+    <h2>Reward powers</h2>
+    <p>Chips are spent between tricks. Powers can redraw cards, draw and discard, glimpse a hidden card, or change who leads. Each chip is used once.</p>
+
+    <h2>Lives</h2>
+    <p>You start with three lives. The run ends when your lives reach zero. When you have more than one life, you can spend one life to redraw your hand or to swap the restriction for a different one.</p>
+
+    <h2>Bird levels</h2>
+    <p>Each bird has a level from L1 to L5, which sets how common and how difficult its restriction is:</p>
+    <ul>
+      <li><strong>L1 and L2</strong> are the most common birds, by how many sightings they had worldwide in 2025 (L1 at 250,000 or more, L2 at 50,000 or more).</li>
+      <li><strong>L3</strong> covers less common Least Concern birds.</li>
+      <li><strong>L4</strong> is Near Threatened.</li>
+      <li><strong>L5</strong> covers Vulnerable, Endangered, Critically Endangered, and extinct species.</li>
+    </ul>
+    <p>Each day's bird pool is built from yesterday's public bird sightings on iNaturalist, spread across regions of the world so that no single area dominates. Some days will offer more of one level than another, which is intended.</p>
+
+    <h2>Your life list</h2>
+    <p>Birds you have earned are recorded in your life list, which you can open from the game. Life list progress is stored only on your device (see the <a href="privacy.html">privacy page</a>).</p>
+  </main>
+
+  <footer>
+    <p>Open-source personal web project built by me, Chris Jones (stopherjones). For more information, see <a href="https://stopherjones.github.io/about.html">About Me</a></p>
+    <p><a href="privacy.html">Privacy</a></p>
+  </footer>
+</body>
+</html>

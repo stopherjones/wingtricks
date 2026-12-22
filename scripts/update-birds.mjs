@@ -431,7 +431,9 @@ for (const region of REGIONS) {
       code: s.code,
       common: s.common,
       lastSeenAt: s.lastSeenAt,
-      lastSeenLocation: s.lastSeenLocation
+      lastSeenLocation: s.lastSeenLocation,
+      lastSeenLat: s.lat,
+      lastSeenLng: s.lng
     }))
   };
 }
@@ -486,6 +488,8 @@ for (const region of REGIONS) {
       scientific: enrichment.scientific ?? previous.scientific ?? uniqueRecentByCode.get(s.code)?.scientific ?? null,
       lastSeenAt: isNewer ? s.lastSeenAt : previous.lastSeenAt,
       lastSeenLocation: isNewer ? s.lastSeenLocation : previous.lastSeenLocation,
+      lastSeenLat: isNewer ? s.lastSeenLat : previous.lastSeenLat,
+      lastSeenLng: isNewer ? s.lastSeenLng : previous.lastSeenLng,
       lastSeenRegion: isNewer ? region.code : previous.lastSeenRegion,
       countries
     };

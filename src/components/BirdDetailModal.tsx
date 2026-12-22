@@ -7,6 +7,7 @@ import {
   type BirdCard,
 } from '../game/birds';
 import { BirdPhoto } from './BirdPhoto';
+import { WorldMap } from './WorldMap';
 
 interface BirdDetailModalProps {
   bird: BirdCard;
@@ -176,6 +177,14 @@ export function BirdDetailModal({
                   : ''}
               </span>
             </div>
+          )}
+
+          {bird.lastSeenLat != null && bird.lastSeenLng != null && (
+            <WorldMap
+              lat={bird.lastSeenLat}
+              lng={bird.lastSeenLng}
+              label="Last seen"
+            />
           )}
 
           {/* Footer Actions */}

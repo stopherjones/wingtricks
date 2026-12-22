@@ -25,6 +25,8 @@ export interface RawBirdRecord {
   readonly lastSeenAt?: string | null;
   readonly lastSeenLocation?: string | null;
   readonly lastSeenRegion?: string | null;
+  readonly lastSeenLat?: number | null;
+  readonly lastSeenLng?: number | null;
   readonly countries?: Record<string, RawBirdCountryEntry>;
 }
 
@@ -69,6 +71,8 @@ export interface BirdCard {
   readonly lastSeenAt: string | null;
   readonly lastSeenLocation: string | null;
   readonly lastSeenRegion: string | null;
+  readonly lastSeenLat: number | null;
+  readonly lastSeenLng: number | null;
   readonly level: Tier;
   readonly inTodaySightings: boolean;
   readonly power: PowerDef;
@@ -353,6 +357,8 @@ export function buildBirdDataset(
       lastSeenAt: record.lastSeenAt?.trim() || null,
       lastSeenLocation: record.lastSeenLocation?.trim() || null,
       lastSeenRegion: record.lastSeenRegion?.trim() || null,
+      lastSeenLat: typeof record.lastSeenLat === 'number' ? record.lastSeenLat : null,
+      lastSeenLng: typeof record.lastSeenLng === 'number' ? record.lastSeenLng : null,
       level,
       inTodaySightings,
       power: bindPowerForBird(record.code, level),
