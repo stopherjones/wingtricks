@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bird Go — Data &amp; Failures</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #1c2430;
+      --muted: #5c6773;
+      --border: #dfe3e8;
+      --accent: #2b6cb0;
+      --danger: #b83227;
+      --danger-soft: #fdf0ef;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 650;
+    }
+
+    .pill-picker {
+      display: inline-flex;
+      gap: 0.35rem;
+      padding: 0.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+    }
+
+    .pill {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .pill:hover {
+      color: var(--text);
+      background: #eef1f4;
+    }
+
+    .pill[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .pill-count {
+      display: inline-block;
+      margin-left: 0.35rem;
+      font-size: 0.8em;
+      opacity: 0.85;
+    }
+
+    .data-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 1.25rem;
+      overflow: hidden;
+    }
+
+    .data-section[hidden] {
+      display: none;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.9rem 1.1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .section-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .section-body {
+      padding: 1rem 1.1rem;
+      overflow-x: auto;
+    }
+
+    .summary-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bird-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .bird-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.95rem 1rem;
+      background: #fcfcfd;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .bird-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+    }
+
+    .bird-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .bird-common {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 650;
+    }
+
+    .bird-scientific {
+      margin: 0.1rem 0 0;
+      font-size: 0.88rem;
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    .code-badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.75rem;
+      padding: 0.15rem 0.45rem;
+      border-radius: 999px;
+      background: #eef2f6;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .bird-meta {
+      margin: 0;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0.25rem 0.65rem;
+      font-size: 0.85rem;
+    }
+
+    .bird-meta dt {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .bird-meta dd {
+      margin: 0;
+    }
+
+    .bird-desc {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text);
+    }
+
+    .bird-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: auto;
+      padding-top: 0.35rem;
+      font-size: 0.84rem;
+    }
+
+    .bird-links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .bird-links a:hover {
+      text-decoration: underline;
+    }
+
+    .status {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    .status.error {
+      color: var(--danger);
+      background: var(--danger-soft);
+      padding: 0.65rem 0.85rem;
+      border-radius: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.55rem 0.7rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-weight: 600;
+      color: var(--muted);
+      background: #fafbfc;
+      white-space: nowrap;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    pre {
+      margin: 0;
+      padding: 0.85rem;
+      background: #f3f5f8;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Bird Go Data</h1>
+      <div class="pill-picker" role="group" aria-label="Filter sections">
+        <button class="pill" data-filter="all" aria-pressed="true">All</button>
+        <button class="pill" data-filter="birds" aria-pressed="false">
+          Birds<span class="pill-count" id="count-birds"></span>
+        </button>
+        <button class="pill" data-filter="failures" aria-pressed="false">
+          Failures<span class="pill-count" id="count-failures"></span>
+        </button>
+      </div>
+    </header>
+
+    <section class="data-section" id="section-birds" aria-labelledby="heading-birds">
+      <div class="section-header">
+        <h2 id="heading-birds">Birds (<code>birds.json</code>)</h2>
+        <span class="section-meta" id="meta-birds">Loading…</span>
+      </div>
+      <div class="section-body" id="body-birds">
+        <p class="status">Loading <code>birds.json</code>…</p>
+      </div>
+    </section>
+
+    <section class="data-section" id="section-failures" aria-labelledby="heading-failures">
+      <div class="section-header">
+        <h2 id="heading-failures">Failures (<code>failures.json</code>)</h2>
+        <span class="section-meta" id="meta-failures">Loading…</span>
+      </div>
+      <div class="section-body" id="body-failures">
+        <p class="status">Loading <code>failures.json</code>…</p>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function setFilter(filter) {
+      document.querySelectorAll('.pill').forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.filter === filter));
+      });
+      document.getElementById('section-birds').hidden = filter === 'failures';
+      document.getElementById('section-failures').hidden = filter === 'birds';
+    }
+
+    document.querySelectorAll('.pill').forEach((btn) => {
+      btn.addEventListener('click', () => setFilter(btn.dataset.filter));
+    });
+
+    function addMetaRow(dl, label, value) {
+      if (value === null || value === undefined || value === '') return;
+      const dt = document.createElement('dt');
+      dt.textContent = label;
+      const dd = document.createElement('dd');
+      dd.textContent = String(value);
+      dl.append(dt, dd);
+    }
+
+    function renderBirds(container, data) {
+      container.innerHTML = '';
+
+      const speciesMap = data && typeof data === 'object' && data.species && typeof data.species === 'object'
+        ? data.species
+        : null;
+
+      if (!speciesMap) {
+        const pre = document.createElement('pre');
+        pre.textContent = JSON.stringify(data, null, 2);
+        container.appendChild(pre);
+        return Array.isArray(data) ? data.length : Object.keys(data || {}).length;
+      }
+
+      const loc = data.location || {};
+      const summary = document.createElement('div');
+      summary.className = 'summary-strip';
+      const parts = [];
+      if (loc.name) {
+        parts.push(
+          loc.maxSearchRadiusKm
+            ? `Location: ${loc.name} (${loc.maxSearchRadiusKm} km radius)`
+            : `Location: ${loc.name}`
+        );
+      }
+      if (data.updatedAt) parts.push(`Updated: ${data.updatedAt}`);
+      summary.textContent = parts.join(' • ');
+      if (parts.length) container.appendChild(summary);
+
+      const entries = Object.entries(speciesMap);
+      if (entries.length === 0) {
+        container.innerHTML = '<p class="status">No species entries found.</p>';
+        return 0;
+      }
+
+      const grid = document.createElement('div');
+      grid.className = 'bird-grid';
+
+      for (const [key, bird] of entries) {
+        const card = document.createElement('article');
+        card.className = 'bird-card';
+
+        if (bird.imageUrl) {
+          const img = document.createElement('img');
+          img.src = bird.imageUrl;
+          img.alt = bird.common || key;
+          img.loading = 'lazy';
+          card.appendChild(img);
+        }
+
+        const top = document.createElement('div');
+        top.className = 'bird-top';
+
+        const titles = document.createElement('div');
+        const h3 = document.createElement('h3');
+        h3.className = 'bird-common';
+        h3.textContent = bird.common || key;
+        titles.appendChild(h3);
+
+        if (bird.scientific) {
+          const sci = document.createElement('p');
+          sci.className = 'bird-scientific';
+          sci.textContent = bird.scientific;
+          titles.appendChild(sci);
+        }
+
+        const badge = document.createElement('span');
+        badge.className = 'code-badge';
+        badge.textContent = bird.code || key;
+
+        top.append(titles, badge);
+        card.appendChild(top);
+
+        if (bird.description) {
+          const desc = document.createElement('p');
+          desc.className = 'bird-desc';
+          desc.textContent = bird.description;
+          card.appendChild(desc);
+        }
+
+        const dl = document.createElement('dl');
+        dl.className = 'bird-meta';
+        addMetaRow(dl, 'Family', bird.family);
+        addMetaRow(dl, 'Status', bird.status);
+        addMetaRow(dl, 'Last seen', bird.lastSeenLocation);
+        addMetaRow(dl, 'When', bird.lastSeenAt);
+        addMetaRow(
+          dl,
+          'Radius',
+          bird.lastSeenRadiusKm != null ? `${bird.lastSeenRadiusKm} km` : null
+        );
+        if (bird.globalCount != null) {
+          const countText = bird.globalCountYear
+            ? `${Number(bird.globalCount).toLocaleString('en-GB')} (${bird.globalCountYear})`
+            : Number(bird.globalCount).toLocaleString('en-GB');
+          addMetaRow(dl, 'Global count', countText);
+        }
+        card.appendChild(dl);
+
+        const links = document.createElement('div');
+        links.className = 'bird-links';
+        if (bird.wikipediaUrl) {
+          const a = document.createElement('a');
+          a.href = bird.wikipediaUrl;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.textContent = 'Wikipedia';
+          links.appendChild(a);
+        }
+        if (bird.wikidataUrl) {
+          const a = document.createElement('a');
+          a.href = bird.wikidataUrl;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          a.textContent = 'Wikidata';
+          links.appendChild(a);
+        }
+        if (links.childNodes.length) card.appendChild(links);
+
+        grid.appendChild(card);
+      }
+
+      container.appendChild(grid);
+      return entries.length;
+    }
+
+    function renderFailures(container, data) {
+      container.innerHTML = '';
+
+      const list = Array.isArray(data)
+        ? data
+        : data && Array.isArray(data.failures)
+          ? data.failures
+          : null;
+
+      if (!list) {
+        const pre = document.createElement('pre');
+        pre.textContent = JSON.stringify(data, null, 2);
+        container.appendChild(pre);
+        return data && typeof data === 'object' ? Object.keys(data).length : 0;
+      }
+
+      if (list.length === 0) {
+        container.innerHTML = '<p class="status">No failures recorded.</p>';
+        return 0;
+      }
+
+      const keys = Array.from(
+        list.reduce((set, item) => {
+          if (item && typeof item === 'object') {
+            Object.keys(item).forEach((k) => set.add(k));
+          }
+          return set;
+        }, new Set())
+      );
+
+      const table = document.createElement('table');
+      const thead = document.createElement('thead');
+      const trHead = document.createElement('tr');
+      keys.forEach((k) => {
+        const th = document.createElement('th');
+        th.textContent = k;
+        trHead.appendChild(th);
+      });
+      thead.appendChild(trHead);
+      table.appendChild(thead);
+
+      const tbody = document.createElement('tbody');
+      list.forEach((item) => {
+        const tr = document.createElement('tr');
+        keys.forEach((k) => {
+          const td = document.createElement('td');
+          const v = item?.[k];
+          td.textContent = v == null ? '' : typeof v === 'object' ? JSON.stringify(v) : String(v);
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+      container.appendChild(table);
+      return list.length;
+    }
+
+    async function loadSection(file, bodyId, metaId, countId, renderer, noun) {
+      const bodyEl = document.getElementById(bodyId);
+      const metaEl = document.getElementById(metaId);
+      const countEl = document.getElementById(countId);
+
+      try {
+        const res = await fetch(`./${file}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`);
+        const data = await res.json();
+        const count = renderer(bodyEl, data);
+        metaEl.textContent = `${count} ${noun}${count === 1 ? '' : 's'}`;
+        countEl.textContent = `(${count})`;
+      } catch (err) {
+        metaEl.textContent = 'Error';
+        bodyEl.innerHTML = '';
+        const p = document.createElement('p');
+        p.className = 'status error';
+        p.textContent = `Could not load ${file}: ${err.message}`;
+        bodyEl.appendChild(p);
+      }
+    }
+
+    loadSection('birds.json', 'body-birds', 'meta-birds', 'count-birds', renderBirds, 'species');
+    loadSection('failures.json', 'body-failures', 'meta-failures', 'count-failures', renderFailures, 'entry');
+  </script>
+</body>
+</html>
