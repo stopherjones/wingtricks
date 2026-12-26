@@ -1,7 +1,7 @@
 {
   "source": "iNaturalist",
-  "observationDate": "2026-12-24",
-  "updatedAt": "2026-12-25T12:12:31.726Z",
+  "observationDate": "2026-12-25",
+  "updatedAt": "2026-12-26T11:41:34.269Z",
   "lookbackDays": 1,
   "targetSpecies": 100,
   "regions": {
@@ -10,28 +10,28 @@
       "count": 3,
       "sightings": [
         {
-          "code": "1289591",
-          "common": "Imperial Shag",
-          "lastSeenAt": "2026-12-24T09:58:00-03:00",
-          "lastSeenLocation": "Antarctica",
-          "lastSeenLat": -62.9235066667,
-          "lastSeenLng": -60.6341333333
+          "code": "144433",
+          "common": "Black-browed Albatross",
+          "lastSeenAt": "2026-12-25T17:21:00-03:00",
+          "lastSeenLocation": "AQ",
+          "lastSeenLat": -64.3640564579,
+          "lastSeenLng": -62.815440515
         },
         {
-          "code": "3808",
-          "common": "Gentoo Penguin",
-          "lastSeenAt": "2026-12-24T09:57:00-03:00",
-          "lastSeenLocation": "Antarctica",
-          "lastSeenLat": -62.9233633333,
-          "lastSeenLng": -60.6340616667
+          "code": "3810",
+          "common": "Adelie Penguin",
+          "lastSeenAt": "2026-12-25T16:38:59-03:00",
+          "lastSeenLocation": "Antarctica (general), AQ",
+          "lastSeenLat": -69.9105393362,
+          "lastSeenLng": -75.0998964372
         },
         {
-          "code": "339921",
-          "common": "Brown Skua",
-          "lastSeenAt": "2026-12-24T08:36:00-03:00",
-          "lastSeenLocation": "Antarctica",
-          "lastSeenLat": -62.9216333333,
-          "lastSeenLng": -60.6399933333
+          "code": "72660",
+          "common": "Snowy Sheathbill",
+          "lastSeenAt": "2026-12-25T09:51:47-03:00",
+          "lastSeenLocation": "Antarctica (general), AQ",
+          "lastSeenLat": -64.751145,
+          "lastSeenLng": -62.6340916667
         }
       ]
     },
@@ -40,28 +40,28 @@
       "count": 3,
       "sightings": [
         {
+          "code": "4198",
+          "common": "Southern Giant Petrel",
+          "lastSeenAt": "2026-12-25T12:07:02-03:00",
+          "lastSeenLocation": "AQ",
+          "lastSeenLat": -62.096175,
+          "lastSeenLng": -57.923695
+        },
+        {
           "code": "54549",
           "common": "Chinstrap Penguin",
-          "lastSeenAt": "2026-12-24T14:38:03-04:00",
-          "lastSeenLocation": "Antarctica (general), AQ",
-          "lastSeenLat": -61.09595,
-          "lastSeenLng": -54.85625
-        },
-        {
-          "code": "4168",
-          "common": "Pintado Petrel",
-          "lastSeenAt": "2026-12-24T14:16:17-04:00",
-          "lastSeenLocation": "Antarctica (general), AQ",
-          "lastSeenLat": -61.1031028333,
-          "lastSeenLng": -54.8717083333
-        },
-        {
-          "code": "4184",
-          "common": "Southern Fulmar",
-          "lastSeenAt": "2026-12-24T12:00:44-04:00",
+          "lastSeenAt": "2026-12-25T11:51:19-03:00",
           "lastSeenLocation": "Antarktika",
-          "lastSeenLat": -61.1895755739,
-          "lastSeenLng": -55.0941285118
+          "lastSeenLat": -62.0561629021,
+          "lastSeenLng": -57.9111124948
+        },
+        {
+          "code": "3808",
+          "common": "Gentoo Penguin",
+          "lastSeenAt": "2026-12-25T11:47:39-03:00",
+          "lastSeenLocation": "Antarktika",
+          "lastSeenLat": -62.0598507337,
+          "lastSeenLng": -57.9232893884
         }
       ]
     },
@@ -70,28 +70,28 @@
       "count": 3,
       "sightings": [
         {
+          "code": "4867",
+          "common": "Southern Lapwing",
+          "lastSeenAt": "2026-12-25T20:49:42-03:00",
+          "lastSeenLocation": "Costanera de Ushuaia, Ushuaia, Tierra del Fuego, AR",
+          "lastSeenLat": -54.80658,
+          "lastSeenLng": -68.3000416667
+        },
+        {
+          "code": "12751",
+          "common": "Austral Thrush",
+          "lastSeenAt": "2026-12-25T20:42:53-03:00",
+          "lastSeenLocation": "Avenida San Martín, Ushuaia, Tierra del Fuego, AR",
+          "lastSeenLat": -54.8077188476,
+          "lastSeenLng": -68.3082893679
+        },
+        {
           "code": "980018",
           "common": "Black-faced Ibis",
-          "lastSeenAt": "2026-12-24T21:43:15-03:00",
-          "lastSeenLocation": "Gobernador Gregores, El Calafate, Santa Cruz, AR",
-          "lastSeenLat": -50.3373366667,
-          "lastSeenLng": -72.2686533333
-        },
-        {
-          "code": "8901",
-          "common": "Rufous-tailed Plantcutter",
-          "lastSeenAt": "2026-12-24T21:00:52-03:00",
-          "lastSeenLocation": "Los Lagos, Los Ríos, Chile",
-          "lastSeenLat": -39.7332284755,
-          "lastSeenLng": -72.5703473389
-        },
-        {
-          "code": "19349",
-          "common": "Monk Parakeet",
-          "lastSeenAt": "2026-12-24T19:46:04-03:00",
-          "lastSeenLocation": "Santa Fe, AR",
-          "lastSeenLat": -32.8986660667,
-          "lastSeenLng": -60.7505389465
+          "lastSeenAt": "2026-12-25T20:40:21-03:00",
+          "lastSeenLocation": "Los Vilos, Coquimbo, Chile",
+          "lastSeenLat": -31.954498,
+          "lastSeenLng": -71.4999629722
         }
       ]
     },
@@ -100,28 +100,28 @@
       "count": 3,
       "sightings": [
         {
-          "code": "4715",
-          "common": "Crested Caracara",
-          "lastSeenAt": "2026-12-24T19:49:03-03:00",
-          "lastSeenLocation": "Península, 20100 Punta del Este, Departamento de Maldonado, Uruguay",
-          "lastSeenLat": -34.9619097765,
-          "lastSeenLng": -54.9436914548
+          "code": "19349",
+          "common": "Monk Parakeet",
+          "lastSeenAt": "2026-12-25T19:47:01-03:00",
+          "lastSeenLocation": "6560 Obligado Rafael Av.costanera, C1426 Cdad. Autónoma de Buenos Aires, Argentina",
+          "lastSeenLat": -34.5481198745,
+          "lastSeenLng": -58.4308672696
         },
         {
-          "code": "10371",
-          "common": "Shiny Cowbird",
-          "lastSeenAt": "2026-12-24T19:45:53-03:00",
-          "lastSeenLocation": "Avenida Julio María Sosa, Montevideo, Montevideo, UY",
-          "lastSeenLat": -34.9190616641,
-          "lastSeenLng": -56.1676112551
+          "code": "2060",
+          "common": "Dusky-legged Guan",
+          "lastSeenAt": "2026-12-25T17:58:13-03:00",
+          "lastSeenLocation": "Tacuarembó, Tacuarembó, UY",
+          "lastSeenLat": -31.685995,
+          "lastSeenLng": -55.6409133333
         },
         {
-          "code": "16793",
-          "common": "Fork-tailed Flycatcher",
-          "lastSeenAt": "2026-12-24T19:41:51-03:00",
-          "lastSeenLocation": "Piriápolis",
-          "lastSeenLat": -34.8960151672,
-          "lastSeenLng": -55.2576713562
+          "code": "4756",
+          "common": "Turkey Vulture",
+          "lastSeenAt": "2026-12-25T17:50:51-03:00",
+          "lastSeenLocation": "Tacuarembó, Tacuarembó, UY",
+          "lastSeenLat": -31.6861083333,
+          "lastSeenLng": -55.6409416667
         }
       ]
     },
@@ -130,58 +130,50 @@
       "count": 3,
       "sightings": [
         {
-          "code": "72486",
-          "common": "Egyptian Goose",
-          "lastSeenAt": "2026-12-24T23:51:42+02:00",
-          "lastSeenLocation": "11th Street, St Helena Bay, Western Cape, ZA",
-          "lastSeenLat": -32.7036270634,
-          "lastSeenLng": 17.9714424027
+          "code": "204470",
+          "common": "Spotted Eagle-Owl",
+          "lastSeenAt": "2026-12-25T20:42:41+02:00",
+          "lastSeenLocation": "Prince Albert Rural, Prins Albert, Western Cape, ZA",
+          "lastSeenLat": -33.2097702552,
+          "lastSeenLng": 21.9101015703
         },
         {
-          "code": "4733",
-          "common": "White Stork",
-          "lastSeenAt": "2026-12-24T19:36:53+02:00",
-          "lastSeenLocation": "Piet -My-Vrou Road, Stellenbosch, Western Cape, ZA",
-          "lastSeenLat": -33.9391033333,
-          "lastSeenLng": 18.8285966667
+          "code": "3813",
+          "common": "African Penguin",
+          "lastSeenAt": "2026-12-25T19:56:16+02:00",
+          "lastSeenLocation": "St Helena Bay, Western Cape, ZA",
+          "lastSeenLat": -32.7041291173,
+          "lastSeenLng": 17.9809264494
         },
         {
-          "code": "5077",
-          "common": "Verreaux's Eagle",
-          "lastSeenAt": "2026-12-24T19:35:00+02:00",
-          "lastSeenLocation": "Cape Winelands District Municipality, South Africa",
-          "lastSeenLat": -33.6252139656,
-          "lastSeenLng": 19.9355037527
+          "code": "13251",
+          "common": "Fiscal Flycatcher",
+          "lastSeenAt": "2026-12-25T19:30:32+02:00",
+          "lastSeenLocation": "Plettenberg Bay, South Africa",
+          "lastSeenLat": -34.0719590504,
+          "lastSeenLng": 23.3632451668
         }
       ]
     },
     "1,7": {
       "name": "45°S, 45°E",
-      "count": 3,
+      "count": 2,
       "sightings": [
         {
-          "code": "1505776",
-          "common": "White-fronted Plover",
-          "lastSeenAt": "2026-12-24T17:03:27+02:00",
-          "lastSeenLocation": "Southbroom, 4277, South Africa",
-          "lastSeenLat": -30.9182442,
-          "lastSeenLng": 30.3192258
+          "code": "3704",
+          "common": "Speckled Mousebird",
+          "lastSeenAt": "2026-12-25T11:54:00+02:00",
+          "lastSeenLocation": "Margate, South Africa",
+          "lastSeenLat": -30.8562516086,
+          "lastSeenLng": 30.3630603789
         },
         {
-          "code": "804",
-          "common": "Common Quail",
-          "lastSeenAt": "2026-12-24T11:35:39+02:00",
-          "lastSeenLocation": "Ray Nkonyeni Local Municipality, South Africa",
-          "lastSeenLat": -30.7856978,
-          "lastSeenLng": 30.3858004997
-        },
-        {
-          "code": "2988",
-          "common": "Red-eyed Dove",
-          "lastSeenAt": "2026-12-24T10:53:00+02:00",
-          "lastSeenLocation": "Scottburgh South, Scottburgh, 4180, South Africa",
-          "lastSeenLat": -30.2957898709,
-          "lastSeenLng": 30.7526367415
+          "code": "72486",
+          "common": "Egyptian Goose",
+          "lastSeenAt": "2026-12-25T08:25:00+02:00",
+          "lastSeenLocation": "TC Robertson NR, Ugu District Municipality, South Africa",
+          "lastSeenLat": -30.2802052717,
+          "lastSeenLng": 30.752505157
         }
       ]
     },
@@ -190,28 +182,28 @@
       "count": 3,
       "sightings": [
         {
-          "code": "3335",
-          "common": "Common Bronzewing",
-          "lastSeenAt": "2026-12-24T19:12:37+08:00",
-          "lastSeenLocation": "Coodanup WA 6210, Australia",
-          "lastSeenLat": -32.5452307605,
-          "lastSeenLng": 115.7555573434
+          "code": "6987",
+          "common": "Pacific Black Duck",
+          "lastSeenAt": "2026-12-25T21:03:00+08:00",
+          "lastSeenLocation": "Lake Richmond, Western Australia, Australia",
+          "lastSeenLat": -32.2853703677,
+          "lastSeenLng": 115.717235236
         },
         {
-          "code": "14091",
-          "common": "Red-eared Firetail",
-          "lastSeenAt": "2026-12-24T19:03:34+08:00",
-          "lastSeenLocation": "Western Australia, AU",
-          "lastSeenLat": -34.8671270159,
-          "lastSeenLng": 117.394130582
+          "code": "4832",
+          "common": "Pied Stilt",
+          "lastSeenAt": "2026-12-25T21:01:00+08:00",
+          "lastSeenLocation": "Perth WA, Australia",
+          "lastSeenLat": -32.2848121852,
+          "lastSeenLng": 115.7173950148
         },
         {
-          "code": "4988",
-          "common": "Nankeen Night Heron",
-          "lastSeenAt": "2026-12-24T18:45:22+08:00",
-          "lastSeenLocation": "Bovell Platform, Busselton, WA, AU",
-          "lastSeenLat": -33.64398,
-          "lastSeenLng": 115.3446583333
+          "code": "4936",
+          "common": "White-faced Heron",
+          "lastSeenAt": "2026-12-25T20:59:00+08:00",
+          "lastSeenLocation": "Lake Richmond, Western Australia, Australia",
+          "lastSeenLat": -32.2852252454,
+          "lastSeenLng": 115.7178360508
         }
       ]
     },
@@ -220,28 +212,28 @@
       "count": 3,
       "sightings": [
         {
-          "code": "18920",
-          "common": "Eastern Rosella",
-          "lastSeenAt": "2026-12-24T21:33:00+11:00",
-          "lastSeenLocation": "420 Cape Schanck Rd, Cape Schanck VIC 3939, Australia",
-          "lastSeenLat": -38.4927542,
-          "lastSeenLng": 144.8865198
+          "code": "204497",
+          "common": "Grey Butcherbird",
+          "lastSeenAt": "2026-12-25T23:52:00+11:00",
+          "lastSeenLocation": "Mount Martha VIC 3934, Australia",
+          "lastSeenLat": -38.2711993175,
+          "lastSeenLng": 145.0418102867
         },
         {
-          "code": "19009",
-          "common": "Red-rumped Parrot",
-          "lastSeenAt": "2026-12-24T20:52:02+11:00",
-          "lastSeenLocation": "Gibson St, Rupanyup, VIC, AU",
-          "lastSeenLat": -36.62687,
-          "lastSeenLng": 142.6387166667
+          "code": "12700",
+          "common": "Superb Lyrebird",
+          "lastSeenAt": "2026-12-25T23:51:08+11:00",
+          "lastSeenLocation": "Donna Buang Rd, Warburton, VIC, AU",
+          "lastSeenLat": -37.7291834126,
+          "lastSeenLng": 145.7119797209
         },
         {
-          "code": "18922",
-          "common": "Green Rosella",
-          "lastSeenAt": "2026-12-24T20:35:16+11:00",
-          "lastSeenLocation": "Port Arthur TAS 7182, Australia",
-          "lastSeenLat": -43.1316194444,
-          "lastSeenLng": 147.8596027778
+          "code": "4872",
+          "common": "Masked Lapwing",
+          "lastSeenAt": "2026-12-25T23:47:00+11:00",
+          "lastSeenLocation": "Coningham TAS 7054, Australia",
+          "lastSeenLat": -43.0799885816,
+          "lastSeenLng": 147.284336169
         }
       ]
     },
@@ -250,72 +242,72 @@
       "count": 3,
       "sightings": [
         {
-          "code": "20491",
-          "common": "Little Spotted Kiwi",
-          "lastSeenAt": "2026-12-24T23:52:38+13:00",
-          "lastSeenLocation": "New Zealand",
-          "lastSeenLat": -41.262261206,
-          "lastSeenLng": 174.6056912511
+          "code": "4833",
+          "common": "Black Stilt",
+          "lastSeenAt": "2026-12-25T23:59:55+13:00",
+          "lastSeenLocation": "Mackenzie, NZ-CA, NZ",
+          "lastSeenLat": -43.9065141125,
+          "lastSeenLng": 170.0226214907
         },
         {
-          "code": "19361",
-          "common": "Australian Owlet-nightjar",
-          "lastSeenAt": "2026-12-24T23:06:25+11:00",
-          "lastSeenLocation": "Blackbutt Rd, Mondayong, NSW, AU",
-          "lastSeenLat": -35.20317,
-          "lastSeenLng": 150.4784083333
+          "code": "144538",
+          "common": "Black-fronted Tern",
+          "lastSeenAt": "2026-12-25T23:52:00+13:00",
+          "lastSeenLocation": "Lake Tekapo, Canterbury, NZ",
+          "lastSeenLat": -43.9091263387,
+          "lastSeenLng": 170.1371486291
         },
         {
-          "code": "4848",
-          "common": "Variable Oystercatcher",
-          "lastSeenAt": "2026-12-24T21:22:24+13:00",
-          "lastSeenLocation": "Auckland 0630, New Zealand",
-          "lastSeenLat": -36.6891078901,
-          "lastSeenLng": 174.7529862821
+          "code": "3817",
+          "common": "Little Penguin",
+          "lastSeenAt": "2026-12-25T21:47:08+13:00",
+          "lastSeenLocation": "South Island, Oamaru, Otago, NZ",
+          "lastSeenLat": -45.1091083333,
+          "lastSeenLng": 170.9763633333
         }
       ]
     },
     "2,1": {
       "name": "15°S, 135°W",
-      "count": 1,
+      "count": 2,
       "sightings": [
         {
-          "code": "1649784",
-          "common": "Blue-billed White-Tern",
-          "lastSeenAt": "2026-12-24T18:43:29-10:00",
+          "code": "14593",
+          "common": "Red-vented Bulbul",
+          "lastSeenAt": "2026-12-25T09:02:04-10:00",
           "lastSeenLocation": "Moorea, Tiahura, French Polynesia, PF",
-          "lastSeenLat": -17.5024416667,
-          "lastSeenLng": -149.9158166667
+          "lastSeenLat": -17.5026033333,
+          "lastSeenLng": -149.9158033333
+        },
+        {
+          "code": "3607",
+          "common": "Zebra Dove",
+          "lastSeenAt": "2026-12-25T09:02:04-10:00",
+          "lastSeenLocation": "Moorea, Tiahura, French Polynesia, PF",
+          "lastSeenLat": -17.5026033333,
+          "lastSeenLng": -149.9158033333
         }
       ]
     },
     "2,2": {
       "name": "15°S, 105°W",
-      "count": 3,
+      "count": 2,
       "sightings": [
         {
-          "code": "4149",
-          "common": "Elliot's Storm-Petrel",
-          "lastSeenAt": "2026-12-24T21:54:01-06:00",
-          "lastSeenLocation": "Ecuador",
-          "lastSeenLat": -0.401842578,
-          "lastSeenLng": -90.2889473364
+          "code": "3815",
+          "common": "Galápagos Penguin",
+          "lastSeenAt": "2026-12-25T15:43:55-06:00",
+          "lastSeenLocation": "Parque Nacional Galápagos, Fernandina, Galápagos, EC",
+          "lastSeenLat": -0.2759666667,
+          "lastSeenLng": -91.4394833333
         },
         {
-          "code": "1578502",
-          "common": "American Barn Owl",
-          "lastSeenAt": "2026-12-24T15:50:35-06:00",
-          "lastSeenLocation": "Santa Cruz, Galapagos, EC",
-          "lastSeenLat": -0.6652633333,
-          "lastSeenLng": -90.42405
-        },
-        {
-          "code": "9480",
-          "common": "Common Cactus-Finch",
-          "lastSeenAt": "2026-12-24T12:56:41-06:00",
-          "lastSeenLocation": "Puerto Ayora, Ecuador",
-          "lastSeenLat": -0.7419816667,
-          "lastSeenLng": -90.30391
+          "code": "4535",
+          "common": "Brown Noddy",
+          "lastSeenAt": "2026-12-25T11:34:09-06:00",
+          "lastSeenLocation": "Isabela, Galapagos, EC",
+          "lastSeenLat": -1.0457778333,
+          "lastSeenLng": -91.1667033333
         }
       ]
     },
@@ -324,28 +316,28 @@
       "count": 3,
       "sightings": [
         {
-          "code": "4999",
-          "common": "Yellow-crowned Night Heron",
-          "lastSeenAt": "2026-12-24T21:10:59-06:00",
-          "lastSeenLocation": "San Cristóbal, EC-GA, EC",
-          "lastSeenLat": -0.8996583333,
-          "lastSeenLng": -89.6286616667
+          "code": "10723",
+          "common": "Chopí Blackbird",
+          "lastSeenAt": "2026-12-25T21:42:04-04:00",
+          "lastSeenLocation": "Calle Bibosi, Santa Cruz de la Sierra, Santa Cruz, BO",
+          "lastSeenLat": -17.7617913952,
+          "lastSeenLng": -63.1731500777
         },
         {
-          "code": "9864",
-          "common": "Saffron Finch",
-          "lastSeenAt": "2026-12-24T17:07:03-05:00",
-          "lastSeenLocation": "El Chaquiñán, Tumbaco, Pichincha, EC",
-          "lastSeenLat": -0.2045938918,
-          "lastSeenLng": -78.4178013839
+          "code": "4765",
+          "common": "Black Vulture",
+          "lastSeenAt": "2026-12-25T18:42:04-05:00",
+          "lastSeenLocation": "Plaza De Armas De Barranco, Barranco 15063, Perú",
+          "lastSeenLat": -12.149705,
+          "lastSeenLng": -77.0235019722
         },
         {
-          "code": "3567",
-          "common": "Ecuadorian Ground Dove",
-          "lastSeenAt": "2026-12-24T16:47:47-05:00",
-          "lastSeenLocation": "W4P4+5W5, Guayaquil, Ecuador",
-          "lastSeenLat": -2.064565013,
-          "lastSeenLng": -79.8924607784
+          "code": "144491",
+          "common": "Willet",
+          "lastSeenAt": "2026-12-25T18:21:38-05:00",
+          "lastSeenLocation": "Lima, PE",
+          "lastSeenLat": -12.755745,
+          "lastSeenLng": -76.6212783333
         }
       ]
     },
@@ -354,42 +346,58 @@
       "count": 3,
       "sightings": [
         {
-          "code": "1559",
-          "common": "Black-fronted Nunbird",
-          "lastSeenAt": "2026-12-24T22:46:03-04:00",
-          "lastSeenLocation": "Chapada Dos Guimarães, MT, BR",
-          "lastSeenLat": -14.9463321681,
-          "lastSeenLng": -55.7880927496
+          "code": "558468",
+          "common": "Striped Owl",
+          "lastSeenAt": "2026-12-25T20:10:02-03:00",
+          "lastSeenLocation": "2525 - Q. 105 - Águas Claras, Brasília - DF, 71906-500, Brasil",
+          "lastSeenLat": -15.8319398129,
+          "lastSeenLng": -48.0289502442
         },
         {
-          "code": "20512",
-          "common": "Greater Rhea",
-          "lastSeenAt": "2026-12-24T22:45:50-04:00",
-          "lastSeenLocation": "Chapada Dos Guimarães, MT, BR",
-          "lastSeenLat": -14.9463182716,
-          "lastSeenLng": -55.7880116257
+          "code": "6581",
+          "common": "Sick's Swift",
+          "lastSeenAt": "2026-12-25T20:06:10-03:00",
+          "lastSeenLocation": "Centro, Ijuí - RS, 98700-000, Brasil",
+          "lastSeenLat": -28.3939548992,
+          "lastSeenLng": -53.9279275015
         },
         {
-          "code": "18581",
-          "common": "Chestnut-eared Aracari",
-          "lastSeenAt": "2026-12-24T22:45:27-04:00",
-          "lastSeenLocation": "Chapada Dos Guimarães, MT, BR",
-          "lastSeenLat": -14.9463450697,
-          "lastSeenLng": -55.7880656489
+          "code": "4981",
+          "common": "Black-crowned Night Heron",
+          "lastSeenAt": "2026-12-25T19:58:44-03:00",
+          "lastSeenLocation": "Av. São Paulo, 1536 - Centro, Mongaguá - SP, 11730-000, Brazil",
+          "lastSeenLat": -24.0944593,
+          "lastSeenLng": -46.6200866
         }
       ]
     },
     "2,5": {
       "name": "15°S, 15°W",
-      "count": 1,
+      "count": 3,
       "sightings": [
         {
-          "code": "8010",
-          "common": "Common Raven",
-          "lastSeenAt": "2026-12-24T09:08:07-01:00",
+          "code": "4739",
+          "common": "Oriental Stork",
+          "lastSeenAt": "2026-12-25T08:00:00+00:00",
           "lastSeenLocation": null,
-          "lastSeenLat": -8.6072692918,
-          "lastSeenLng": -16.1996763668
+          "lastSeenLat": -12.2372714714,
+          "lastSeenLng": -1.6462455935
+        },
+        {
+          "code": "472778",
+          "common": "Chinese Blackbird",
+          "lastSeenAt": "2026-12-25T08:00:00+00:00",
+          "lastSeenLocation": null,
+          "lastSeenLat": -12.2213651293,
+          "lastSeenLng": -1.6599677183
+        },
+        {
+          "code": "2662",
+          "common": "Pied Kingfisher",
+          "lastSeenAt": "2026-12-25T08:00:00+00:00",
+          "lastSeenLocation": null,
+          "lastSeenLat": -12.2850083496,
+          "lastSeenLng": -1.6452499107
         }
       ]
     },
@@ -398,28 +406,28 @@
       "count": 3,
       "sightings": [
         {
-          "code": "144592",
-          "common": "Southern White-faced Owl",
-          "lastSeenAt": "2026-12-24T21:33:58+02:00",
-          "lastSeenLocation": "Bela-Bela Local Municipality, South Africa",
-          "lastSeenLat": -24.7387064199,
-          "lastSeenLng": 27.8834670782
+          "code": "1428",
+          "common": "Helmeted Guineafowl",
+          "lastSeenAt": "2026-12-25T19:20:14+02:00",
+          "lastSeenLocation": "Pilanesberg National Park, South Africa",
+          "lastSeenLat": -25.3432766667,
+          "lastSeenLng": 27.05484
         },
         {
-          "code": "116950",
-          "common": "Black-collared Barbet",
-          "lastSeenAt": "2026-12-24T17:03:00+02:00",
-          "lastSeenLocation": "South East, Botswana",
-          "lastSeenLat": -24.7069731039,
-          "lastSeenLng": 25.8586369533
+          "code": "144469",
+          "common": "Wahlberg's Eagle",
+          "lastSeenAt": "2026-12-25T18:34:46+02:00",
+          "lastSeenLocation": "Thabazimbi, Limpopo, ZA",
+          "lastSeenLat": -24.0470305,
+          "lastSeenLng": 27.0807221667
         },
         {
-          "code": "67434",
-          "common": "Southern Carmine Bee-eater",
-          "lastSeenAt": "2026-12-24T16:38:36+02:00",
-          "lastSeenLocation": "Blouberg Local Municipality, South Africa",
-          "lastSeenLat": -22.5551715515,
-          "lastSeenLng": 28.6556700245
+          "code": "3405",
+          "common": "African Green-Pigeon",
+          "lastSeenAt": "2026-12-25T18:24:08+02:00",
+          "lastSeenLocation": "Olympus Boulevard Drive, Pretoria, Gauteng, ZA",
+          "lastSeenLat": -25.8055083333,
+          "lastSeenLng": 28.3465883333
         }
       ]
     },
@@ -428,28 +436,28 @@
       "count": 3,
       "sightings": [
         {
-          "code": "204472",
-          "common": "Common Buzzard",
-          "lastSeenAt": "2026-12-24T17:34:45+02:00",
-          "lastSeenLocation": "Mhlume, SZ-LU, SZ",
-          "lastSeenLat": -26.1540042031,
-          "lastSeenLng": 31.9881784386
+          "code": "19447",
+          "common": "Square-tailed Nightjar",
+          "lastSeenAt": "2026-12-25T19:02:36+02:00",
+          "lastSeenLocation": "Doreen, Phalaborwa, Limpopo, ZA",
+          "lastSeenLat": -24.0672695,
+          "lastSeenLng": 31.0779083333
         },
         {
-          "code": "522887",
-          "common": "Pale Flycatcher",
-          "lastSeenAt": "2026-12-24T17:22:44+03:00",
-          "lastSeenLocation": "Singwaya, Kenya",
-          "lastSeenLat": -3.07532281,
-          "lastSeenLng": 39.9051865563
-        },
-        {
-          "code": "13701",
-          "common": "African Pied Wagtail",
-          "lastSeenAt": "2026-12-24T17:11:35+03:00",
+          "code": "8296",
+          "common": "Black-backed Puffback",
+          "lastSeenAt": "2026-12-25T18:40:00+03:00",
           "lastSeenLocation": "Kipili, Tanzania",
-          "lastSeenLat": -7.4343595997,
-          "lastSeenLng": 30.5905972997
+          "lastSeenLat": -7.4328693195,
+          "lastSeenLng": 30.5905914679
+        },
+        {
+          "code": "6898",
+          "common": "White-faced Whistling-Duck",
+          "lastSeenAt": "2026-12-25T18:39:00+03:00",
+          "lastSeenLocation": "Kipili, Tanzania",
+          "lastSeenLat": -7.4329514368,
+          "lastSeenLng": 30.590329282
         }
       ]
     },
@@ -458,20 +466,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "204523",
-          "common": "Black-naped Monarch",
-          "lastSeenAt": "2026-12-24T22:33:51+08:00",
-          "lastSeenLocation": "8G89+FHG, Ped, Kec. Nusa Penida, Kabupaten Klungkung, Bali 80771, Indonesia",
-          "lastSeenLat": -8.6837416667,
-          "lastSeenLng": 115.5190233333
+          "code": "1578578",
+          "common": "Pacific Swallow",
+          "lastSeenAt": "2026-12-25T18:17:04+08:00",
+          "lastSeenLocation": "Kabupaten Badung, Bali, ID",
+          "lastSeenLat": -8.8122,
+          "lastSeenLng": 115.2262633333
         },
         {
-          "code": "472078",
-          "common": "Collared Kingfisher",
-          "lastSeenAt": "2026-12-24T20:43:44+08:00",
+          "code": "8078",
+          "common": "White-breasted Woodswallow",
+          "lastSeenAt": "2026-12-25T18:12:48+08:00",
           "lastSeenLocation": "Kabupaten Badung, Bali, ID",
-          "lastSeenLat": -8.7961354507,
-          "lastSeenLng": 115.2307834382
+          "lastSeenLat": -8.8122216667,
+          "lastSeenLng": 115.2262416667
         }
       ]
     },
@@ -480,20 +488,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "8064",
-          "common": "Leaden Flycatcher",
-          "lastSeenAt": "2026-12-24T23:57:01+10:00",
-          "lastSeenLocation": "Yungaburra QLD 4884, Australia",
-          "lastSeenLat": -17.2717389991,
-          "lastSeenLng": 145.5798433721
+          "code": "14626",
+          "common": "Sooty-headed Bulbul",
+          "lastSeenAt": "2026-12-25T20:07:00+09:00",
+          "lastSeenLocation": "Dili, Timor-Leste",
+          "lastSeenLat": -8.5595170509,
+          "lastSeenLng": 125.5841008216
         },
         {
-          "code": "14967",
-          "common": "Metallic Starling",
-          "lastSeenAt": "2026-12-24T23:03:00+10:00",
-          "lastSeenLocation": "Queensland, AU",
-          "lastSeenLat": -17.5774750279,
-          "lastSeenLng": 145.9168653513
+          "code": "1940",
+          "common": "Channel-billed Cuckoo",
+          "lastSeenAt": "2026-12-25T18:43:14+10:00",
+          "lastSeenLocation": "Carbine Creek, QLD, AU",
+          "lastSeenLat": -23.1199361667,
+          "lastSeenLng": 147.7972716667
         }
       ]
     },
@@ -502,20 +510,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "19721",
-          "common": "Tawny Frogmouth",
-          "lastSeenAt": "2026-12-24T23:43:08+10:00",
-          "lastSeenLocation": "Barnsdale Pl, Greenslopes, QLD, AU",
-          "lastSeenLat": -27.5104201244,
-          "lastSeenLng": 153.0400233924
+          "code": "12231",
+          "common": "Noisy Miner",
+          "lastSeenAt": "2026-12-25T23:17:57+10:00",
+          "lastSeenLocation": "Queensland, AU",
+          "lastSeenLat": -27.2031766898,
+          "lastSeenLng": 152.8871009821
         },
         {
-          "code": "4925",
-          "common": "Bush Stone-curlew",
-          "lastSeenAt": "2026-12-24T20:57:28+10:00",
-          "lastSeenLocation": "Habitat Noosa, Como, QLD, AU",
-          "lastSeenLat": -26.2543533333,
-          "lastSeenLng": 152.9984133333
+          "code": "8423",
+          "common": "Pied Currawong",
+          "lastSeenAt": "2026-12-25T22:47:49+10:00",
+          "lastSeenLocation": "Queensland, AU",
+          "lastSeenLat": -27.2808886579,
+          "lastSeenLng": 152.8758913919
         }
       ]
     },
@@ -524,20 +532,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "4981",
-          "common": "Black-crowned Night Heron",
-          "lastSeenAt": "2026-12-24T18:35:57-10:00",
-          "lastSeenLocation": "Ko Olina, HI, US",
-          "lastSeenLat": 21.3319842221,
-          "lastSeenLng": -158.1214193232
+          "code": "980262",
+          "common": "Warbling White-eye",
+          "lastSeenAt": "2026-12-25T18:06:42-10:00",
+          "lastSeenLocation": "Hawaii, US",
+          "lastSeenLat": 21.9408131541,
+          "lastSeenLng": -159.4425187997
         },
         {
-          "code": "10254",
-          "common": "Red-crested Cardinal",
-          "lastSeenAt": "2026-12-24T17:13:34-10:00",
-          "lastSeenLocation": "Kamole Rd, Kapaa, HI, US",
-          "lastSeenLat": 22.1001528333,
-          "lastSeenLng": -159.3031
+          "code": "7104",
+          "common": "Hawaiian Goose",
+          "lastSeenAt": "2026-12-25T15:22:45-10:00",
+          "lastSeenLocation": "Waikoloa, HI, US",
+          "lastSeenLat": 19.9266333333,
+          "lastSeenLng": -155.793275
         }
       ]
     },
@@ -546,20 +554,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "11901",
-          "common": "Barn Swallow",
-          "lastSeenAt": "2026-12-24T21:49:00-07:00",
-          "lastSeenLocation": "Mazatlán, Sin., MX",
-          "lastSeenLat": 23.1117945,
-          "lastSeenLng": -106.3084033333
+          "code": "8010",
+          "common": "Common Raven",
+          "lastSeenAt": "2026-12-25T22:39:05-06:00",
+          "lastSeenLocation": "42397 Hgo., México",
+          "lastSeenLat": 20.4506863877,
+          "lastSeenLng": -99.399045445
         },
         {
-          "code": "4756",
-          "common": "Turkey Vulture",
-          "lastSeenAt": "2026-12-24T21:24:47-07:00",
-          "lastSeenLocation": "La Peñita de Jaltemba, Nay., MX",
-          "lastSeenLat": 21.0499695,
-          "lastSeenLng": -105.2423083333
+          "code": "8695",
+          "common": "Gray-collared Becard",
+          "lastSeenAt": "2026-12-25T21:03:03-06:00",
+          "lastSeenLocation": "Abasolo y Libertad, Leandro Valle, 48290 Puerto Vallarta, Jal., México",
+          "lastSeenLat": 20.6490313795,
+          "lastSeenLng": -105.2211901546
         }
       ]
     },
@@ -570,18 +578,18 @@
         {
           "code": "4956",
           "common": "Great Blue Heron",
-          "lastSeenAt": "2026-12-24T23:20:07-05:00",
-          "lastSeenLocation": "FL, US",
-          "lastSeenLat": 25.4349731133,
-          "lastSeenLng": -80.30958287
+          "lastSeenAt": "2026-12-25T22:37:25-05:00",
+          "lastSeenLocation": "Providenciales And West Caicos, TC",
+          "lastSeenLat": 21.8004577675,
+          "lastSeenLng": -72.169914758
         },
         {
-          "code": "4631",
-          "common": "Magnificent Frigatebird",
-          "lastSeenAt": "2026-12-24T23:20:06-05:00",
-          "lastSeenLocation": "FL, US",
-          "lastSeenLat": 25.4314369453,
-          "lastSeenLng": -80.2995816273
+          "code": "3093",
+          "common": "White-crowned Pigeon",
+          "lastSeenAt": "2026-12-25T20:52:41-05:00",
+          "lastSeenLocation": "Bimini, The Bahamas",
+          "lastSeenLat": 25.7050860997,
+          "lastSeenLng": -79.2987906
         }
       ]
     },
@@ -590,20 +598,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "20766",
-          "common": "Guianan Violaceous Trogon",
-          "lastSeenAt": "2026-12-24T22:18:00-03:00",
-          "lastSeenLocation": "Roura 97352, Guyane française",
-          "lastSeenLat": 4.6034181004,
-          "lastSeenLng": -52.2762055812
+          "code": "9183",
+          "common": "Rufous-collared Sparrow",
+          "lastSeenAt": "2026-12-25T13:34:00-03:00",
+          "lastSeenLocation": "Vila Brasil, Camopi 97330, Guyane française",
+          "lastSeenLat": 3.171781207,
+          "lastSeenLng": -52.3347801484
         },
         {
-          "code": "18799",
-          "common": "White-throated Toucan",
-          "lastSeenAt": "2026-12-24T17:21:23-03:00",
-          "lastSeenLocation": "Remire-Montjoly 97354, Guyane française",
-          "lastSeenLat": 4.8813645,
-          "lastSeenLng": -52.2615868997
+          "code": "4631",
+          "common": "Magnificent Frigatebird",
+          "lastSeenAt": "2026-12-25T12:40:55-03:00",
+          "lastSeenLocation": "Cayenne 97300, Guyane française",
+          "lastSeenLat": 4.9396987337,
+          "lastSeenLng": -52.2850007191
         }
       ]
     },
@@ -612,20 +620,34 @@
       "count": 2,
       "sightings": [
         {
-          "code": "472766",
-          "common": "Eurasian Kestrel",
-          "lastSeenAt": "2026-12-24T19:28:22+00:00",
-          "lastSeenLocation": "Recta El Casino B, 38780, Santa Cruz de Tenerife, Spanien",
-          "lastSeenLat": 28.6896776659,
-          "lastSeenLng": -17.9469149932
+          "code": "201282",
+          "common": "Eurasian Moorhen",
+          "lastSeenAt": "2026-12-25T18:13:35+00:00",
+          "lastSeenLocation": "38727 Barlovento, Santa Cruz de Tenerife, España",
+          "lastSeenLat": 28.8084808888,
+          "lastSeenLng": -17.8031043336
         },
         {
-          "code": "12716",
-          "common": "Eurasian Blackbird",
-          "lastSeenAt": "2026-12-24T18:14:00+00:00",
-          "lastSeenLocation": "Calle la Corredera, La Frontera, Santa Cruz de Tenerife, ES",
-          "lastSeenLat": 27.7541716667,
-          "lastSeenLng": -18.01060555
+          "code": "5426",
+          "common": "Hooded Vulture",
+          "lastSeenAt": "2026-12-25T17:46:27+00:00",
+          "lastSeenLocation": "76GH+G3, Sanyang, The Gambia",
+          "lastSeenLat": 13.2750542173,
+          "lastSeenLng": -16.7697635293
+        }
+      ]
+    },
+    "3,6": {
+      "name": "15°N, 15°E",
+      "count": 1,
+      "sightings": [
+        {
+          "code": "14051",
+          "common": "Red-billed Firefinch",
+          "lastSeenAt": "2026-12-25T13:45:41+01:00",
+          "lastSeenLocation": "XHFQ+5CC, Katsina 820101, Katsina, Nigeria",
+          "lastSeenLat": 12.9750965904,
+          "lastSeenLng": 7.5869111717
         }
       ]
     },
@@ -634,20 +656,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "4327",
-          "common": "Great White Pelican",
-          "lastSeenAt": "2026-12-24T21:25:35+02:00",
-          "lastSeenLocation": "3V3F+83M, Sheyakhah Thaneyah, Aswan, Aswan Governorate 1240562, Egypte",
-          "lastSeenLat": 24.05477221,
-          "lastSeenLng": 32.87144893
+          "code": "20969",
+          "common": "Common Hoopoe",
+          "lastSeenAt": "2026-12-25T22:03:48+03:00",
+          "lastSeenLocation": "RHJQ+XRW, Juba, South Sudan",
+          "lastSeenLat": 4.8353189555,
+          "lastSeenLng": 31.5887064859
         },
         {
-          "code": "20040",
-          "common": "Pharaoh Eagle-Owl",
-          "lastSeenAt": "2026-12-24T20:08:00+02:00",
-          "lastSeenLocation": null,
-          "lastSeenLat": 29.5618038274,
-          "lastSeenLng": 34.9187277735
+          "code": "4860",
+          "common": "White-tailed Lapwing",
+          "lastSeenAt": "2026-12-25T17:22:50+04:00",
+          "lastSeenLocation": "Dubai, Dubai, AE",
+          "lastSeenLat": 24.8405034192,
+          "lastSeenLng": 55.2613225401
         }
       ]
     },
@@ -656,20 +678,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "145146",
-          "common": "Purple-rumped Sunbird",
-          "lastSeenAt": "2026-12-24T22:32:28+05:30",
-          "lastSeenLocation": "Gandhi Nagar, Mumbai, MH, IN",
-          "lastSeenLat": 19.0563838746,
-          "lastSeenLng": 72.8475049482
+          "code": "15347",
+          "common": "Common Tailorbird",
+          "lastSeenAt": "2026-12-25T21:17:47+05:30",
+          "lastSeenLocation": "Nishigandha Society, Lonavala, MH, IN",
+          "lastSeenLat": 18.744975,
+          "lastSeenLng": 73.4138416667
         },
         {
-          "code": "1789",
-          "common": "Pied Cuckoo",
-          "lastSeenAt": "2026-12-24T22:32:04+05:30",
-          "lastSeenLocation": "Santa Inez, Chimbel, GA, IN",
-          "lastSeenLat": 15.4821186555,
-          "lastSeenLng": 73.8198711739
+          "code": "13687",
+          "common": "Citrine Wagtail",
+          "lastSeenAt": "2026-12-25T19:35:11+05:30",
+          "lastSeenLocation": "M8J8+C5F tatulpata last shop, Makhla, Basipota, West Bengal 712245, India",
+          "lastSeenLat": 22.6810731154,
+          "lastSeenLng": 88.3154268935
         }
       ]
     },
@@ -678,20 +700,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "5406",
-          "common": "Brahminy Kite",
-          "lastSeenAt": "2026-12-24T23:37:00+07:00",
-          "lastSeenLocation": "ม.2 ตะกั่วป่า คึกคัก Chang Wat Phang-nga 82220, Thailand",
-          "lastSeenLat": 8.737339,
-          "lastSeenLng": 98.242541
+          "code": "12993",
+          "common": "Daurian Redstart",
+          "lastSeenAt": "2026-12-25T23:01:04+08:00",
+          "lastSeenLocation": "Mai Po, Yuen Long, New Territories, HK",
+          "lastSeenLat": 22.4987524112,
+          "lastSeenLng": 114.0499727119
         },
         {
-          "code": "7710",
-          "common": "Plain Prinia",
-          "lastSeenAt": "2026-12-24T21:22:55+07:00",
-          "lastSeenLocation": "Soi On Nut 66 Yaek 19-12-1-4, Prawet District, Bangkok, TH",
-          "lastSeenLat": 13.7007966667,
-          "lastSeenLng": 100.66845
+          "code": "13724",
+          "common": "Olive-backed Pipit",
+          "lastSeenAt": "2026-12-25T23:01:04+08:00",
+          "lastSeenLocation": "Mai Po, Yuen Long, New Territories, HK",
+          "lastSeenLat": 22.4979865141,
+          "lastSeenLng": 114.04990186
         }
       ]
     },
@@ -700,42 +722,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "12993",
-          "common": "Daurian Redstart",
-          "lastSeenAt": "2026-12-24T18:32:21+08:00",
-          "lastSeenLocation": "臺灣島, 壽豐鄉, 花蓮縣, TW",
-          "lastSeenLat": 23.8190383333,
-          "lastSeenLng": 121.4864366667
+          "code": "14619",
+          "common": "Styan's Bulbul",
+          "lastSeenAt": "2026-12-25T20:44:27+08:00",
+          "lastSeenLocation": "Taiwan, TW",
+          "lastSeenLat": 22.2959555214,
+          "lastSeenLng": 120.8960744351
         },
         {
-          "code": "145098",
-          "common": "Black-collared Starling",
-          "lastSeenAt": "2026-12-24T17:55:00+08:00",
-          "lastSeenLocation": "대만 타이베이",
-          "lastSeenLat": 25.071246846,
-          "lastSeenLng": 121.5224055102
-        }
-      ]
-    },
-    "4,0": {
-      "name": "45°N, 165°W",
-      "count": 2,
-      "sightings": [
-        {
-          "code": "145088",
-          "common": "Varied Thrush",
-          "lastSeenAt": "2026-12-24T21:42:51-09:00",
-          "lastSeenLocation": "Kodiak",
-          "lastSeenLat": 57.8173789978,
-          "lastSeenLng": -152.3633270264
-        },
-        {
-          "code": "145304",
-          "common": "Pine Siskin",
-          "lastSeenAt": "2026-12-24T12:37:00-09:00",
-          "lastSeenLocation": "Anchor Point, AK, USA",
-          "lastSeenLat": 59.7951582808,
-          "lastSeenLng": -151.8470700867
+          "code": "204491",
+          "common": "Oriental Magpie-Robin",
+          "lastSeenAt": "2026-12-25T17:04:19+08:00",
+          "lastSeenLocation": "國立臺灣大學, 大安區, 臺北市, TW",
+          "lastSeenLat": 25.0176195,
+          "lastSeenLng": 121.5397866667
         }
       ]
     },
@@ -744,20 +744,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "4621",
-          "common": "Pacific Loon",
-          "lastSeenAt": "2026-12-24T22:58:00-08:00",
-          "lastSeenLocation": "Monterey, CA, USA",
-          "lastSeenLat": 36.6061200599,
-          "lastSeenLng": -121.8898641615
+          "code": "6317",
+          "common": "Anna's Hummingbird",
+          "lastSeenAt": "2026-12-25T23:59:00-09:00",
+          "lastSeenLocation": "Ketchikan Gateway Borough, AK, USA",
+          "lastSeenLat": 55.4262467603,
+          "lastSeenLng": -131.7828057849
         },
         {
-          "code": "4234",
-          "common": "Clark's Grebe",
-          "lastSeenAt": "2026-12-24T22:50:00-08:00",
-          "lastSeenLocation": "Monterey, CA, USA",
-          "lastSeenLat": 36.6039967076,
-          "lastSeenLng": -121.8897405689
+          "code": "145088",
+          "common": "Varied Thrush",
+          "lastSeenAt": "2026-12-25T23:55:00-09:00",
+          "lastSeenLocation": "Ketchikan Gateway Borough, AK, USA",
+          "lastSeenLat": 55.4264026256,
+          "lastSeenLng": -131.7826620455
         }
       ]
     },
@@ -766,20 +766,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "5305",
-          "common": "Bald Eagle",
-          "lastSeenAt": "2026-12-24T23:51:00-08:00",
-          "lastSeenLocation": "Burns",
-          "lastSeenLat": 43.2825660706,
-          "lastSeenLng": -118.8476028442
+          "code": "199839",
+          "common": "Cassin's Finch",
+          "lastSeenAt": "2026-12-25T23:15:00-06:00",
+          "lastSeenLocation": "Travis County, TX, USA",
+          "lastSeenLat": 30.5818203879,
+          "lastSeenLng": -98.0627574538
         },
         {
-          "code": "6917",
-          "common": "Tundra Swan",
-          "lastSeenAt": "2026-12-24T22:05:02-08:00",
-          "lastSeenLocation": "Princeton",
-          "lastSeenLat": 43.2571334839,
-          "lastSeenLng": -118.9577331543
+          "code": "1579017",
+          "common": "Cooper's Hawk",
+          "lastSeenAt": "2026-12-25T21:27:37-06:00",
+          "lastSeenLocation": "N-Floral Leaf Cir, Spring, TX, US",
+          "lastSeenLat": 30.2041625926,
+          "lastSeenLng": -95.5170715066
         }
       ]
     },
@@ -788,42 +788,34 @@
       "count": 2,
       "sightings": [
         {
-          "code": "3017",
-          "common": "Rock Pigeon",
-          "lastSeenAt": "2026-12-24T19:12:21-05:00",
-          "lastSeenLocation": "Ionia Ave SW, Grand Rapids, MI, US",
-          "lastSeenLat": 42.9546888049,
-          "lastSeenLng": -85.6705397908
+          "code": "199840",
+          "common": "House Finch",
+          "lastSeenAt": "2026-12-25T22:22:00-05:00",
+          "lastSeenLocation": "State College, PA, US",
+          "lastSeenLat": 40.8056197707,
+          "lastSeenLng": -77.8696561123
         },
         {
-          "code": "6930",
-          "common": "Mallard",
-          "lastSeenAt": "2026-12-24T18:18:46-05:00",
-          "lastSeenLocation": "Ellicott City, MD, USA",
-          "lastSeenLat": 39.2407142115,
-          "lastSeenLng": -76.8594124541
+          "code": "5305",
+          "common": "Bald Eagle",
+          "lastSeenAt": "2026-12-25T21:22:52-05:00",
+          "lastSeenLocation": "Williamsburg, VA, US",
+          "lastSeenLat": 37.2362466667,
+          "lastSeenLng": -76.64843
         }
       ]
     },
     "4,4": {
       "name": "45°N, 45°W",
-      "count": 2,
+      "count": 1,
       "sightings": [
         {
-          "code": "1650411",
-          "common": "Evening Grosbeak",
-          "lastSeenAt": "2026-12-24T12:42:00-03:30",
-          "lastSeenLocation": "Central St. John's, St. John's, NL, Canada",
-          "lastSeenLat": 47.5665774679,
-          "lastSeenLng": -52.7441878508
-        },
-        {
-          "code": "10423",
-          "common": "White-winged Crossbill",
-          "lastSeenAt": "2026-12-24",
-          "lastSeenLocation": "Paradise",
-          "lastSeenLat": 47.546749115,
-          "lastSeenLng": -52.8796005249
+          "code": "144455",
+          "common": "Great Egret",
+          "lastSeenAt": "2026-12-25T15:38:06-02:00",
+          "lastSeenLocation": null,
+          "lastSeenLat": 59.4066276904,
+          "lastSeenLng": -32.5622690879
         }
       ]
     },
@@ -832,20 +824,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "12748",
-          "common": "Song Thrush",
-          "lastSeenAt": "2026-12-24T22:32:00+00:00",
-          "lastSeenLocation": "United Kingdom",
-          "lastSeenLat": 51.4003524017,
-          "lastSeenLng": -3.3277318467
+          "code": "3731",
+          "common": "Eurasian Spoonbill",
+          "lastSeenAt": "2026-12-25T22:12:59+01:00",
+          "lastSeenLocation": "Guissény, France",
+          "lastSeenLat": 48.6338533839,
+          "lastSeenLng": -4.4352827221
         },
         {
-          "code": "13094",
-          "common": "European Robin",
-          "lastSeenAt": "2026-12-24T22:32:00+00:00",
-          "lastSeenLocation": "United Kingdom",
-          "lastSeenLat": 51.4264616398,
-          "lastSeenLng": -3.2740296815
+          "code": "13770",
+          "common": "Common Waxbill",
+          "lastSeenAt": "2026-12-25T21:58:00+01:00",
+          "lastSeenLocation": "Cádiz, España",
+          "lastSeenLat": 36.8497100246,
+          "lastSeenLng": -6.3240873263
         }
       ]
     },
@@ -854,20 +846,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "4801",
-          "common": "Common Ringed Plover",
-          "lastSeenAt": "2026-12-24T21:42:00+01:00",
-          "lastSeenLocation": "Leucate, France",
-          "lastSeenLat": 42.8626261455,
-          "lastSeenLng": 3.0289044622
+          "code": "336399",
+          "common": "Eurasian Jackdaw",
+          "lastSeenAt": "2026-12-25T22:56:00+01:00",
+          "lastSeenLocation": "Gamla staden, Malmö, Sweden",
+          "lastSeenLat": 55.6034,
+          "lastSeenLng": 12.9865133333
         },
         {
-          "code": "4892",
-          "common": "Black-bellied Plover",
-          "lastSeenAt": "2026-12-24T21:41:00+01:00",
-          "lastSeenLocation": "Leucate, France",
-          "lastSeenLat": 42.8714414716,
-          "lastSeenLng": 3.0343116826
+          "code": "10069",
+          "common": "Brambling",
+          "lastSeenAt": "2026-12-25T21:43:48+01:00",
+          "lastSeenLocation": "Kleines Amt, Aspang-Markt, Niederösterreich, AT",
+          "lastSeenLat": 47.5774386869,
+          "lastSeenLng": 16.1195492387
         }
       ]
     },
@@ -876,20 +868,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "4943",
-          "common": "Little Egret",
-          "lastSeenAt": "2026-12-24T23:40:46+02:00",
-          "lastSeenLocation": "Israel",
-          "lastSeenLat": 32.1807850208,
-          "lastSeenLng": 34.8346858565
+          "code": "13851",
+          "common": "Eurasian Tree Sparrow",
+          "lastSeenAt": "2026-12-25T17:09:31+05:00",
+          "lastSeenLocation": "Респ. Башкортостан, Россия, 452209",
+          "lastSeenLat": 54.973577204,
+          "lastSeenLng": 54.5506217703
         },
         {
-          "code": "144510",
-          "common": "Black-headed Gull",
-          "lastSeenAt": "2026-12-24T17:20:38+04:00",
-          "lastSeenLocation": "Батуми",
-          "lastSeenLat": 41.6422805786,
-          "lastSeenLng": 41.6154518127
+          "code": "203153",
+          "common": "Great Tit",
+          "lastSeenAt": "2026-12-25T17:08:15+05:00",
+          "lastSeenLocation": "Респ. Башкортостан, Россия, 452209",
+          "lastSeenLat": 54.9735487239,
+          "lastSeenLng": 54.5506224409
         }
       ]
     },
@@ -898,20 +890,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "145103",
-          "common": "Chestnut-tailed Starling",
-          "lastSeenAt": "2026-12-24T20:00:00+05:00",
-          "lastSeenLocation": "LAKE VIEW PARK, Islamabad, Pakistan",
-          "lastSeenLat": 33.7154975,
-          "lastSeenLng": 73.1305349
+          "code": "7429",
+          "common": "Bohemian Waxwing",
+          "lastSeenAt": "2026-12-25T15:50:00+07:00",
+          "lastSeenLocation": "Новосибирск, Новосибирская обл., Россия, 630084",
+          "lastSeenLat": 55.0738754185,
+          "lastSeenLng": 82.9813707992
         },
         {
-          "code": "199",
-          "common": "White-breasted Waterhen",
-          "lastSeenAt": "2026-12-24T17:30:01+05:30",
-          "lastSeenLocation": "Jammu, IN-JK, IN",
-          "lastSeenLat": 32.6114633333,
-          "lastSeenLng": 74.77747
+          "code": "5106",
+          "common": "Eurasian Sparrowhawk",
+          "lastSeenAt": "2026-12-25T15:24:00+05:00",
+          "lastSeenLocation": "Курчатовский р-н, Челябинск, Челябинская обл., Россия",
+          "lastSeenLat": 55.2079712222,
+          "lastSeenLng": 61.3497088625
         }
       ]
     },
@@ -920,20 +912,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "144812",
-          "common": "Willow Tit",
-          "lastSeenAt": "2026-12-24T15:46:40+08:00",
-          "lastSeenLocation": "Xinhua West Street, Hohhot, Nei Mongol Zizhiqu, CN",
-          "lastSeenLat": 40.814084416,
-          "lastSeenLng": 111.6442704077
+          "code": "12043",
+          "common": "Chinese Grey Shrike",
+          "lastSeenAt": "2026-12-25T18:04:00+08:00",
+          "lastSeenLocation": "中国四川省阿坝藏族羌族自治州若尔盖县",
+          "lastSeenLat": 33.5342086117,
+          "lastSeenLng": 103.1282302783
         },
         {
-          "code": "13695",
-          "common": "White Wagtail",
-          "lastSeenAt": "2026-12-24T15:31:37+08:00",
-          "lastSeenLocation": "溧阳市, 常州市, 江苏省, CN",
-          "lastSeenLat": 31.1766033333,
-          "lastSeenLng": 119.5016783333
+          "code": "73224",
+          "common": "White-winged Redstart",
+          "lastSeenAt": "2026-12-25T17:46:00+08:00",
+          "lastSeenLocation": "中国四川省阿坝藏族羌族自治州若尔盖县",
+          "lastSeenLat": 33.4482067802,
+          "lastSeenLng": 103.1787373816
         }
       ]
     },
@@ -942,34 +934,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "7019",
-          "common": "Greater White-fronted Goose",
-          "lastSeenAt": "2026-12-24T17:01:00+09:00",
-          "lastSeenLocation": "Yeongi-myeon, Sejong-si, South Korea",
-          "lastSeenLat": 36.5115716667,
-          "lastSeenLng": 127.3073258333
+          "code": "12035",
+          "common": "Long-tailed Shrike",
+          "lastSeenAt": "2026-12-25T22:47:51+08:00",
+          "lastSeenLocation": "No.1111, Longwu Road, Shanghai, CN",
+          "lastSeenLat": 31.1474778333,
+          "lastSeenLng": 121.4442716667
         },
         {
-          "code": "827401",
-          "common": "Oriental Magpie",
-          "lastSeenAt": "2026-12-24T16:50:47+09:00",
-          "lastSeenLocation": "Hwaseong, KR-KG, KR",
-          "lastSeenLat": 37.1752869582,
-          "lastSeenLng": 127.0493058488
-        }
-      ]
-    },
-    "4,11": {
-      "name": "45°N, 165°E",
-      "count": 1,
-      "sightings": [
-        {
-          "code": "6916",
-          "common": "Whooper Swan",
-          "lastSeenAt": "2026-12-24",
-          "lastSeenLocation": "Петропавловск-Камчатский, Камчатская область, Россия",
-          "lastSeenLat": 53.0308117818,
-          "lastSeenLng": 158.7468444896
+          "code": "482",
+          "common": "Eurasian Coot",
+          "lastSeenAt": "2026-12-25T22:37:28+08:00",
+          "lastSeenLocation": "No.1111, Longwu Road, Shanghai, CN",
+          "lastSeenLat": 31.1474778333,
+          "lastSeenLng": 121.4442716667
         }
       ]
     },
@@ -978,20 +956,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "7429",
-          "common": "Bohemian Waxwing",
-          "lastSeenAt": "2026-12-24T16:46:14-07:00",
-          "lastSeenLocation": "12th Avenue & Hemlock Street, Whitehorse, YT Y1A 4K2, Canada",
-          "lastSeenLat": 60.7672393694,
-          "lastSeenLng": -135.1190129668
+          "code": "974",
+          "common": "White-tailed Ptarmigan",
+          "lastSeenAt": "2026-12-25T15:53:07-07:00",
+          "lastSeenLocation": "Yukon, CA-YT-YT, CA",
+          "lastSeenLat": 60.7169420672,
+          "lastSeenLng": -135.2841965347
         },
         {
-          "code": "1241",
-          "common": "Dusky Grouse",
-          "lastSeenAt": "2026-12-24T15:11:29-07:00",
-          "lastSeenLocation": "Yukon, CA-YT-YT, CA",
-          "lastSeenLat": 60.7772926363,
-          "lastSeenLng": -135.2564393771
+          "code": "6930",
+          "common": "Mallard",
+          "lastSeenAt": "2026-12-25T15:17:00-09:00",
+          "lastSeenLocation": "Meadow Lakes, AK 99654, USA",
+          "lastSeenLat": 61.5727382574,
+          "lastSeenLng": -149.6972509664
         }
       ]
     },
@@ -1002,24 +980,32 @@
         {
           "code": "9771",
           "common": "Pine Grosbeak",
-          "lastSeenAt": "2026-12-24T13:41:20-06:00",
+          "lastSeenAt": "2026-12-25T12:33:39-06:00",
           "lastSeenLocation": "Calder Ave, Fort Smith, NT, CA",
-          "lastSeenLat": 60.0126101853,
-          "lastSeenLng": -111.9068772922
+          "lastSeenLat": 60.0125999805,
+          "lastSeenLng": -111.9068997253
         }
       ]
     },
     "5,5": {
       "name": "75°N, 15°W",
-      "count": 1,
+      "count": 2,
       "sightings": [
         {
-          "code": "12749",
-          "common": "Redwing",
-          "lastSeenAt": "2026-12-24T11:36:00+00:00",
-          "lastSeenLocation": "Laugavegur, Reykjavík, Greater Reykjavík, IS",
-          "lastSeenLat": 64.1448666667,
-          "lastSeenLng": -21.9244416667
+          "code": "3856",
+          "common": "Purple Sandpiper",
+          "lastSeenAt": "2026-12-25T15:44:53+00:00",
+          "lastSeenLocation": "Iceland, Seltjarnarnes, Greater Reykjavík, IS",
+          "lastSeenLat": 64.1624529461,
+          "lastSeenLng": -22.0156346813
+        },
+        {
+          "code": "145300",
+          "common": "Redpoll",
+          "lastSeenAt": "2026-12-25T13:58:59+00:00",
+          "lastSeenLocation": "805 Selfoss, Iceland",
+          "lastSeenLat": 63.9995986735,
+          "lastSeenLng": -20.7694838382
         }
       ]
     },
@@ -1028,20 +1014,20 @@
       "count": 2,
       "sightings": [
         {
-          "code": "9462",
-          "common": "Eurasian Bullfinch",
-          "lastSeenAt": "2026-12-24T14:51:00+02:00",
-          "lastSeenLocation": "Kokkola, Suomi",
-          "lastSeenLat": 63.829921342,
-          "lastSeenLng": 23.1353884932
+          "code": "7004",
+          "common": "Common Merganser",
+          "lastSeenAt": "2026-12-25T15:33:54+02:00",
+          "lastSeenLocation": "Katajanokanlaituri, Helsinki, Uusimaa, FI",
+          "lastSeenLat": 60.167775,
+          "lastSeenLng": 24.9576966667
         },
         {
-          "code": "6990",
-          "common": "Common Goldeneye",
-          "lastSeenAt": "2026-12-24T14:50:47+02:00",
-          "lastSeenLocation": "Helsinki, Uusimaa, FI",
-          "lastSeenLat": 60.1526963936,
-          "lastSeenLng": 24.9444828001
+          "code": "9462",
+          "common": "Eurasian Bullfinch",
+          "lastSeenAt": "2026-12-25T14:02:30+01:00",
+          "lastSeenLocation": "Ringsaker, NO-HE, NO",
+          "lastSeenLat": 60.8230364279,
+          "lastSeenLng": 10.7277813414
         }
       ]
     },
@@ -1050,34 +1036,42 @@
       "count": 2,
       "sightings": [
         {
-          "code": "6933",
-          "common": "Northern Pintail",
-          "lastSeenAt": "2026-12-24T15:31:56+03:00",
-          "lastSeenLocation": "Респ. Карелия, Россия, 185014",
-          "lastSeenLat": 61.7738277778,
-          "lastSeenLng": 34.30685
+          "code": "12707",
+          "common": "Fieldfare",
+          "lastSeenAt": "2026-12-25T15:20:00+03:00",
+          "lastSeenLocation": "Всеволожский р-н, Ленинградская обл., Россия",
+          "lastSeenLat": 60.2364342736,
+          "lastSeenLng": 30.5424371386
         },
         {
-          "code": "144849",
-          "common": "Eurasian Blue Tit",
-          "lastSeenAt": "2026-12-24T12:52:25+03:00",
-          "lastSeenLocation": "Респ. Карелия, Россия, 185013",
-          "lastSeenLat": 61.8026770773,
-          "lastSeenLng": 34.2914991081
+          "code": "17669",
+          "common": "Eurasian Three-toed Woodpecker",
+          "lastSeenAt": "2026-12-25T13:43:00+03:00",
+          "lastSeenLocation": "Перевалка, Петрозаводск, Респ. Карелия, Россия",
+          "lastSeenLat": 61.7781712959,
+          "lastSeenLng": 34.3163265963
         }
       ]
     },
     "5,8": {
       "name": "75°N, 75°E",
-      "count": 1,
+      "count": 2,
       "sightings": [
         {
-          "code": "203153",
-          "common": "Great Tit",
-          "lastSeenAt": "2026-12-24T09:44:36+05:00",
-          "lastSeenLocation": "микрорайон 11А, Сургут, Ханты-Мансийский автономный округ, Россия",
-          "lastSeenLat": 61.2654888889,
-          "lastSeenLng": 73.3891055556
+          "code": "891696",
+          "common": "Eurasian Magpie",
+          "lastSeenAt": "2026-12-25T15:16:13+05:00",
+          "lastSeenLocation": "Сургут, Ханты-Мансийский автономный округ, Россия, 628403",
+          "lastSeenLat": 61.243425,
+          "lastSeenLng": 73.4179333333
+        },
+        {
+          "code": "144823",
+          "common": "Coal Tit",
+          "lastSeenAt": "2026-12-25T12:44:00+05:00",
+          "lastSeenLocation": "Когалым, Ханты-Мансийский автономный округ, Россия",
+          "lastSeenLat": 62.2534954704,
+          "lastSeenLng": 74.5168439504
         }
       ]
     }
