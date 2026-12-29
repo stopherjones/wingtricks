@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:32:09.874Z",
+  "updatedAt": "2026-12-29T13:32:36.384110Z",
   "regions": [
     {
       "code": "0,4",
@@ -273,7 +273,7 @@
       "common": "Hawaiian Coot",
       "scientific": "Fulica alai",
       "family": null,
-      "description": "The ʻAlae keʻokeʻo, also known as the Hawaiian coot in English, is a bird in the rail family, Rallidae, that is endemic to Hawaii. In Hawaiian, ʻalae is a noun and means mud hen. Keʻo is an adjective for clear or white. It is similar to the American coot at 33–40.6 cm (13–16 in) in length and weighing around 700 g. It has black plumage and a prominent white frontal shield. Its natural habitats are freshwater lakes, freshwater marshes, coastal saline lagoons, and water storage areas. The bird was federally listed in October 1970 as an endangered species and is considered both endemic and endangered by the state of Hawaiʻi. It is threatened by habitat loss and introduced predators such as the small Asian mongoose. The Makalawena Marsh on the Big Island of Hawaiʻi has been listed as a National Natural Landmark to preserve one of its last nesting areas.",
+      "description": "The endangered Hawaiian coot is an endemic mud hen with black plumage and a prominent white frontal shield, inhabiting Hawaiian freshwater wetlands.",
       "globalCount": 3971,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hawaiian%20Coot%20RWD1.jpg?width=900",
@@ -297,7 +297,11 @@
           "lastSeenAt": "2026-12-28T17:33:12-10:00",
           "lastSeenLocation": "Kahului"
         }
-      }
+      },
+      "sourceDescription": "The ʻAlae keʻokeʻo, also known as the Hawaiian coot in English, is a bird in the rail family, Rallidae, that is endemic to Hawaii. In Hawaiian, ʻalae is a noun and means mud hen. Keʻo is an adjective for clear or white. It is similar to the American coot at 33–40.6 cm (13–16 in) in length and weighing around 700 g. It has black plumage and a prominent white frontal shield. Its natural habitats are freshwater lakes, freshwater marshes, coastal saline lagoons, and water storage areas. The bird was federally listed in October 1970 as an endangered species and is considered both endemic and endangered by the state of Hawaiʻi. It is threatened by habitat loss and introduced predators such as the small Asian mongoose. The Makalawena Marsh on the Big Island of Hawaiʻi has been listed as a National Natural Landmark to preserve one of its last nesting areas.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "1fef7eac319988ff",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "482": {
       "code": "482",
@@ -1283,7 +1287,7 @@
       "common": "European Roller",
       "scientific": "Coracias garrulus",
       "family": null,
-      "description": "The European roller is the only member of the roller family Coraciidae breeding in Europe. Its range extends into the Maghreb, West Asia and Central Asia. It winters in southern Africa, primarily in dry wooded savanna and bushy plains. It occurs in a wide variety of habitats, but avoids treeless plains. It usually nests in tree holes.",
+      "description": "The European roller breeds in Europe, West and Central Asia, and the Maghreb, wintering in southern Africa's dry wooded savannas.",
       "globalCount": 16607,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Coracias%20garrulus%20-%20European%20roller%2002.jpg?width=900",
@@ -1307,7 +1311,11 @@
           "lastSeenAt": "2026-12-28T18:53:47+02:00",
           "lastSeenLocation": "Bela-Bela Local Municipality, South Africa"
         }
-      }
+      },
+      "sourceDescription": "The European roller is the only member of the roller family Coraciidae breeding in Europe. Its range extends into the Maghreb, West Asia and Central Asia. It winters in southern Africa, primarily in dry wooded savanna and bushy plains. It occurs in a wide variety of habitats, but avoids treeless plains. It usually nests in tree holes.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "20b496dec0db8448",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "2293": {
       "code": "2293",
@@ -1579,7 +1587,7 @@
       "common": "Eurasian Collared-Dove",
       "scientific": "Streptopelia decaocto",
       "family": null,
-      "description": "The Eurasian collared dove, often called the collared dove, is a dove species from the genus Streptopelia. It is grey-buff to pinkish-grey, and has a black half-collar edged with white on its nape, alluding to the name. It is native to Europe, Asia, and North Africa. It has also been introduced to Japan, North and Central America, and select Caribbean islands.",
+      "description": "The Eurasian collared-dove is a grey-buff to pinkish-grey bird featuring a black half-collar edged with white, native to Europe, Asia, and North Africa.",
       "globalCount": 941976,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Streptopelia%20decaocto%2C%20H%C4%83rman%2C%20Rom%C3%A2nia%20(34881606270).jpg?width=900",
@@ -1603,7 +1611,11 @@
           "lastSeenAt": "2026-12-28T17:02:30+02:00",
           "lastSeenLocation": "Jomala 22150, Åland"
         }
-      }
+      },
+      "sourceDescription": "The Eurasian collared dove, often called the collared dove, is a dove species from the genus Streptopelia. It is grey-buff to pinkish-grey, and has a black half-collar edged with white on its nape, alluding to the name. It is native to Europe, Asia, and North Africa. It has also been introduced to Japan, North and Central America, and select Caribbean islands.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "9f12594c7d7314dc",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "2988": {
       "code": "2988",
@@ -1819,7 +1831,7 @@
       "common": "White-bellied Green-Pigeon",
       "scientific": "Treron sieboldii",
       "family": null,
-      "description": "The white-bellied green pigeon, also known as Siebold's green pigeon and Japanese green pigeon, is a species of bird in the family Columbidae. It is found in East, and Southeast Asia. Its natural habitat is temperate forests and woodlands. Its population has increased significantly since 2000. It is one of the few green pigeons that migrates.",
+      "description": "The white-bellied green pigeon is a rare migratory green pigeon inhabiting temperate forests and woodlands across East and Southeast Asia.",
       "globalCount": 3638,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2018-01-22%20Treron%20sieboldii%2C%20Osaka%2C%20Japan%201.jpg?width=900",
@@ -1843,7 +1855,11 @@
           "lastSeenAt": "2026-12-28T22:12:00+09:00",
           "lastSeenLocation": "Japan"
         }
-      }
+      },
+      "sourceDescription": "The white-bellied green pigeon, also known as Siebold's green pigeon and Japanese green pigeon, is a species of bird in the family Columbidae. It is found in East, and Southeast Asia. Its natural habitat is temperate forests and woodlands. Its population has increased significantly since 2000. It is one of the few green pigeons that migrates.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "706278096f9f3848",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "3454": {
       "code": "3454",
@@ -2158,7 +2174,7 @@
       "common": "Scarlet Ibis",
       "scientific": "Eudocimus ruber",
       "family": null,
-      "description": "The scarlet ibis, sometimes called red ibis, is a species of ibis in the bird family Threskiornithidae. It inhabits tropical South America and part of the Caribbean. In form, it resembles most of the other twenty-seven extant species of ibis, but its remarkably brilliant scarlet coloration makes it unmistakable. It is one of the two national birds of Trinidad and Tobago, and its Tupi–Guarani name, guará, is part of the name of several municipalities along the coast of Brazil.",
+      "description": "The scarlet ibis inhabits tropical South America and parts of the Caribbean, instantly recognisable by its remarkably brilliant scarlet plumage.",
       "globalCount": 4181,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eudocimus%20ruber%20Corocora%20Scarlet%20Ibis%20(6264848783).jpg?width=900",
@@ -2182,7 +2198,11 @@
           "lastSeenAt": "2026-12-28T15:45:28-04:00",
           "lastSeenLocation": "City of Georgetown, GY-DE, GY"
         }
-      }
+      },
+      "sourceDescription": "The scarlet ibis, sometimes called red ibis, is a species of ibis in the bird family Threskiornithidae. It inhabits tropical South America and part of the Caribbean. In form, it resembles most of the other twenty-seven extant species of ibis, but its remarkably brilliant scarlet coloration makes it unmistakable. It is one of the two national birds of Trinidad and Tobago, and its Tupi–Guarani name, guará, is part of the name of several municipalities along the coast of Brazil.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "ab446d2f74caffd9",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "3808": {
       "code": "3808",
@@ -2547,7 +2567,7 @@
       "common": "Common Greenshank",
       "scientific": "Tringa nebularia",
       "family": null,
-      "description": "The common greenshank is a wader in the large family Scolopacidae, the typical waders. The genus name Tringa is the Neo-Latin name given to the green sandpiper by Aldrovandus in 1599 based on Ancient Greek trungas, a thrush-sized, white-rumped, tail-bobbing wading bird mentioned by Aristotle. The specific nebularia is from Latin nebula \"mist\". Like the Norwegian Skoddefoll, this refers to the greenshank's damp marshy habitat.",
+      "description": "The common greenshank is a wader in the family Scolopacidae that favours damp marshy habitats.",
       "globalCount": 118581,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Greenshank%20(Tringa%20nebularia).jpg?width=900",
@@ -2571,7 +2591,11 @@
           "lastSeenAt": "2026-12-28T18:54:00+00:00",
           "lastSeenLocation": "Santa Cruz de Tenerife, España"
         }
-      }
+      },
+      "sourceDescription": "The common greenshank is a wader in the large family Scolopacidae, the typical waders. The genus name Tringa is the Neo-Latin name given to the green sandpiper by Aldrovandus in 1599 based on Ancient Greek trungas, a thrush-sized, white-rumped, tail-bobbing wading bird mentioned by Aristotle. The specific nebularia is from Latin nebula \"mist\". Like the Norwegian Skoddefoll, this refers to the greenshank's damp marshy habitat.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "efe6db457994f56d",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "3881": {
       "code": "3881",
@@ -2701,7 +2725,8 @@
           "lastSeenAt": "2026-12-28T18:53:00+00:00",
           "lastSeenLocation": "Santa Cruz de Tenerife, España"
         }
-      }
+      },
+      "sourceDescription": "The lesser yellowlegs is a medium-sized shorebird. It breeds in the boreal forest region of North America, and winters from the south of North America, to the far south of South America."
     },
     "3901": {
       "code": "3901",
@@ -2902,14 +2927,15 @@
           "lastSeenAt": "2026-12-28T17:56:18-03:00",
           "lastSeenLocation": "Elqui, CL-CO, CL"
         }
-      }
+      },
+      "sourceDescription": "The Peruvian diving petrel is a small seabird that feeds in offshore waters in the Humboldt Current off Peru and Chile."
     },
     "4136": {
       "code": "4136",
       "common": "White-chinned Petrel",
       "scientific": "Procellaria aequinoctialis",
       "family": null,
-      "description": "The white-chinned petrel also known as the Cape hen and shoemaker, is a large petrel in the family Procellariidae. It ranges around the Southern Ocean as far north as southern Australia, Peru and Namibia, and breeds colonially on scattered islands. The white-chinned petrel was formerly considered to be conspecific with the spectacled petrel.",
+      "description": "The white-chinned petrel is a large petrel ranging across the Southern Ocean and breeding colonially on scattered islands.",
       "globalCount": 6174,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Procellaria%20aequinoctialis%20off%20Kaikoura.jpg?width=900",
@@ -2933,7 +2959,11 @@
           "lastSeenAt": "2026-12-28T20:56:56-04:00",
           "lastSeenLocation": null
         }
-      }
+      },
+      "sourceDescription": "The white-chinned petrel also known as the Cape hen and shoemaker, is a large petrel in the family Procellariidae. It ranges around the Southern Ocean as far north as southern Australia, Peru and Namibia, and breeds colonially on scattered islands. The white-chinned petrel was formerly considered to be conspecific with the spectacled petrel.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "d1c48353afa7cd14",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "4146": {
       "code": "4146",
@@ -3567,7 +3597,7 @@
       "common": "Kelp Gull",
       "scientific": "Larus dominicanus",
       "family": null,
-      "description": "The  kelp gull, also known as the Dominican gull, is a gull that breeds on coasts and islands through much of the Southern Hemisphere. The nominate L. d. dominicanus is the subspecies found around South America, parts of Australia, and New Zealand. L. d. vetula is a subspecies occurring around Southern Africa.",
+      "description": "The kelp gull is a coastal seabird that breeds on coasts and islands throughout much of the Southern Hemisphere.",
       "globalCount": 100617,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Larus%20dominicanus%20-Tavares%2C%20Rio%20Grande%20do%20Sul%2C%20Brazil%20-eating-8.jpg?width=900",
@@ -3591,14 +3621,18 @@
           "lastSeenAt": "2026-12-28T21:28:31-03:00",
           "lastSeenLocation": "Tierra del Fuego, AR"
         }
-      }
+      },
+      "sourceDescription": "The  kelp gull, also known as the Dominican gull, is a gull that breeds on coasts and islands through much of the Southern Hemisphere. The nominate L. d. dominicanus is the subspecies found around South America, parts of Australia, and New Zealand. L. d. vetula is a subspecies occurring around Southern Africa.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "de0042240f2385db",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "4390": {
       "code": "4390",
       "common": "Pacific Gull",
       "scientific": "Larus pacificus",
       "family": null,
-      "description": "The Pacific gull is a gull, native to the coasts of Australia. It is moderately common in a band along the coast between Carnarvon, Western Australia, in the west, and Sydney in the east, as well as Tasmania and other islands off the continent's southern coast. Despite concern that Pacific gulls are being displaced by kelp gulls in the southwest portion of its range, recent evidence from Tasmania has found no evidence of a reduction in Pacific gull breeding numbers.",
+      "description": "The Pacific gull is a moderately common seabird native to the coastal regions and islands of southern Australia.",
       "globalCount": 12093,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Larus%20pacificus%20-%20Derwent%20River%20Estuary.jpg?width=900",
@@ -3622,7 +3656,11 @@
           "lastSeenAt": "2026-12-28T23:21:07+11:00",
           "lastSeenLocation": "Davey St, Hobart, TAS, AU"
         }
-      }
+      },
+      "sourceDescription": "The Pacific gull is a gull, native to the coasts of Australia. It is moderately common in a band along the coast between Carnarvon, Western Australia, in the west, and Sydney in the east, as well as Tasmania and other islands off the continent's southern coast. Despite concern that Pacific gulls are being displaced by kelp gulls in the southwest portion of its range, recent evidence from Tasmania has found no evidence of a reduction in Pacific gull breeding numbers.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "3d9f2d341344b771",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "4399": {
       "code": "4399",
@@ -3661,7 +3699,7 @@
       "common": "Black Guillemot",
       "scientific": "Cepphus grylle",
       "family": null,
-      "description": "The black guillemot or tystie, is a medium-sized seabird of the Alcidae family. It is found across northern Europe, the North Atlantic and parts of the Arctic, including the coasts of Canada, Greenland, Iceland, the British Isles, Scandinavia and Russia. It inhabits marine environments, including coastal and intertidal waters as well as offshore ocean habitats. The bird is resident in much of its range, but large populations from the high arctic migrate southwards in winter. The bird can be seen in and around its breeding habitat of rocky shores, cliffs and islands in single or small groups of pairs. They feed mainly by diving towards the sea floor feeding on fish, crustaceans or other benthic invertebrates. They are listed on the IUCN red list as a species of least concern.",
+      "description": "The black guillemot is a medium-sized seabird inhabiting marine environments, rocky shores, and islands across northern Europe, the North Atlantic, and the Arctic.",
       "globalCount": 35863,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tystie1.jpg?width=900",
@@ -3685,7 +3723,11 @@
           "lastSeenAt": "2026-12-28T15:31:46-03:30",
           "lastSeenLocation": "Front Rd, Division No. 1, Subdivision E, NL, CA"
         }
-      }
+      },
+      "sourceDescription": "The black guillemot or tystie, is a medium-sized seabird of the Alcidae family. It is found across northern Europe, the North Atlantic and parts of the Arctic, including the coasts of Canada, Greenland, Iceland, the British Isles, Scandinavia and Russia. It inhabits marine environments, including coastal and intertidal waters as well as offshore ocean habitats. The bird is resident in much of its range, but large populations from the high arctic migrate southwards in winter. The bird can be seen in and around its breeding habitat of rocky shores, cliffs and islands in single or small groups of pairs. They feed mainly by diving towards the sea floor feeding on fish, crustaceans or other benthic invertebrates. They are listed on the IUCN red list as a species of least concern.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "9110cb657fb553ad",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "4449": {
       "code": "4449",
@@ -3727,7 +3769,7 @@
       "common": "Common Tern",
       "scientific": "Sterna hirundo",
       "family": null,
-      "description": "The common tern is a seabird in the family Laridae. This bird has a circumpolar distribution, its four subspecies breeding in temperate and subarctic regions of Europe, Asia and North America. It is strongly migratory, wintering in coastal tropical and subtropical regions. Breeding adults have light grey upperparts, white to very light grey underparts, a black cap, orange-red legs, and a narrow pointed bill. Depending on the subspecies, the bill may be mostly red with a black tip or all black. There are several similar species, including the partly sympatric Arctic tern, which can be separated on plumage details, leg and bill colour, or vocalisations.",
+      "description": "The common tern is a strongly migratory seabird with a circumpolar distribution, breeding in temperate and subarctic regions and wintering in tropical and subtropical coastal areas.",
       "globalCount": 179432,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20tern%202025%2007%2008%2008.jpg?width=900",
@@ -3751,7 +3793,11 @@
           "lastSeenAt": "2026-12-28T19:35:34-03:00",
           "lastSeenLocation": "Mar de Cobo, Buenos Aires Province, AR"
         }
-      }
+      },
+      "sourceDescription": "The common tern is a seabird in the family Laridae. This bird has a circumpolar distribution, its four subspecies breeding in temperate and subarctic regions of Europe, Asia and North America. It is strongly migratory, wintering in coastal tropical and subtropical regions. Breeding adults have light grey upperparts, white to very light grey underparts, a black cap, orange-red legs, and a narrow pointed bill. Depending on the subspecies, the bill may be mostly red with a black tip or all black. There are several similar species, including the partly sympatric Arctic tern, which can be separated on plumage details, leg and bill colour, or vocalisations.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "1ed44c91da262aad",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "4470": {
       "code": "4470",
@@ -4213,7 +4259,8 @@
           "lastSeenAt": "2026-12-28T22:59:22+10:30",
           "lastSeenLocation": "Unincorp. Flinders Ranges, AU-SA, AU"
         }
-      }
+      },
+      "sourceDescription": "The brown falcon is a relatively large falcon native to Australia and New Guinea."
     },
     "4715": {
       "code": "4715",
@@ -5468,7 +5515,7 @@
       "common": "Boat-billed Heron",
       "scientific": "Cochlearius cochlearius",
       "family": null,
-      "description": "The boat-billed heron, colloquially known as the boatbill, is an atypical member of the heron family. It is the only member of the genus Cochlearius and was formerly placed in a monotypic family, the Cochleariidae. It lives in mangrove swamps from Mexico south to Peru and Brazil. It is a nocturnal bird, and breeds semi-colonially in mangrove trees, laying two to four bluish-white eggs in a twig nest.",
+      "description": "The nocturnal boat-billed heron is an atypical heron that lives and breeds in the mangrove swamps of Mexico, Central America, and South America.",
       "globalCount": 7402,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cochlearius%20cochleariaPCCA20071227-8443B.jpg?width=900",
@@ -5492,7 +5539,11 @@
           "lastSeenAt": "2026-12-28T23:48:00-06:00",
           "lastSeenLocation": "3QF7+XC, Provincia de Alajuela, Poás, Costa Rica"
         }
-      }
+      },
+      "sourceDescription": "The boat-billed heron, colloquially known as the boatbill, is an atypical member of the heron family. It is the only member of the genus Cochlearius and was formerly placed in a monotypic family, the Cochleariidae. It lives in mangrove swamps from Mexico south to Peru and Brazil. It is a nocturnal bird, and breeds semi-colonially in mangrove trees, laying two to four bluish-white eggs in a twig nest.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "0f663f453985e498",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "5043": {
       "code": "5043",
@@ -5718,7 +5769,7 @@
       "common": "Jackal Buzzard",
       "scientific": "Buteo rufofuscus",
       "family": null,
-      "description": "The jackal buzzard is a fairly large African bird of prey. The taxonomy of this species has caused some confusion in the past and it almost certainly belongs in a species complex with other African Buteo species. Some taxonomists have considered this species, the Archer's buzzard, and the augur buzzard to be the same superspecies. Many taxonomists consider them all to be distinct, having different calls, different home ranges and variations in plumage. The species is resident and non-migratory throughout its range.",
+      "description": "The jackal buzzard is a fairly large, resident and non-migratory African bird of prey found across specific southern African ranges.",
       "globalCount": 4756,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jackal%20buzzard%2C%20Buteo%20rufofuscus%2C%20at%20Kgalagadi%20Transfrontier%20Park%2C%20Northern%20Cape%2C%20South%20Africa%20(34291072000).jpg?width=900",
@@ -5742,7 +5793,11 @@
           "lastSeenAt": "2026-12-28T19:12:00+02:00",
           "lastSeenLocation": "Garden Route District Municipality, South Africa"
         }
-      }
+      },
+      "sourceDescription": "The jackal buzzard is a fairly large African bird of prey. The taxonomy of this species has caused some confusion in the past and it almost certainly belongs in a species complex with other African Buteo species. Some taxonomists have considered this species, the Archer's buzzard, and the augur buzzard to be the same superspecies. Many taxonomists consider them all to be distinct, having different calls, different home ranges and variations in plumage. The species is resident and non-migratory throughout its range.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "773f53f277bb0cd5",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "5212": {
       "code": "5212",
@@ -6165,7 +6220,7 @@
       "common": "Southern Yellow-billed Hornbill",
       "scientific": "Tockus leucomelas",
       "family": null,
-      "description": "The southern yellow-billed hornbill is a hornbill found in southern Africa. Yellow-billed hornbills feed mainly on the ground, where they forage for seeds, small insects, spiders and scorpions. This hornbill species is a common and widespread resident of dry thornveldt and broad-leafed woodlands. They can often be seen along roads and water courses.",
+      "description": "The southern yellow-billed hornbill is a common resident of southern African dry thornveldt and broad-leafed woodlands, foraging mainly on the ground.",
       "globalCount": 7758,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tockus%20leucomelas%20-Kalahari%20Desert%2C%20Botswana%20-8.jpg?width=900",
@@ -6189,7 +6244,11 @@
           "lastSeenAt": "2026-12-28T21:42:07+02:00",
           "lastSeenLocation": "Balule Nature Reserve and adjacent areas, ZA"
         }
-      }
+      },
+      "sourceDescription": "The southern yellow-billed hornbill is a hornbill found in southern Africa. Yellow-billed hornbills feed mainly on the ground, where they forage for seeds, small insects, spiders and scorpions. This hornbill species is a common and widespread resident of dry thornveldt and broad-leafed woodlands. They can often be seen along roads and water courses.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "fd66d3d7439ea3b6",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "5672": {
       "code": "5672",
@@ -7522,7 +7581,7 @@
       "common": "Red-crested Pochard",
       "scientific": "Netta rufina",
       "family": null,
-      "description": "The red-crested pochard is a large diving duck. The scientific name is derived from Greek Netta \"duck\", and Latin rufina, \"golden-red\". Its breeding habitat is lowland marshes and lakes in southern Europe and it extends from the steppe and semi-desert areas on the Black Sea to Central Asia and Mongolia, wintering in the Indian subcontinent and Africa. It is somewhat migratory, and northern birds winter further south into north Africa.",
+      "description": "The red-crested pochard is a large diving duck that breeds in southern European lowland marshes and Central Asian steppes, wintering in Africa and the Indian subcontinent.",
       "globalCount": 34741,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nette%20rousse%20(Netta%20rufina)%2C%20m%C3%A2le%2C%20au%20bord%20du%20L%C3%A9man.jpg?width=900",
@@ -7546,7 +7605,11 @@
           "lastSeenAt": "2026-12-28T21:11:00+08:00",
           "lastSeenLocation": "Chongqing, Chongqing, CN"
         }
-      }
+      },
+      "sourceDescription": "The red-crested pochard is a large diving duck. The scientific name is derived from Greek Netta \"duck\", and Latin rufina, \"golden-red\". Its breeding habitat is lowland marshes and lakes in southern Europe and it extends from the steppe and semi-desert areas on the Black Sea to Central Asia and Mongolia, wintering in the Indian subcontinent and Africa. It is somewhat migratory, and northern birds winter further south into north Africa.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "78e24d95bdd07494",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "7150": {
       "code": "7150",
@@ -7577,7 +7640,8 @@
           "lastSeenAt": "2026-12-28T22:32:47+11:00",
           "lastSeenLocation": "Lara, VIC, AU"
         }
-      }
+      },
+      "sourceDescription": "The Cape Barren goose, sometimes also known as the pig goose, is a species of goose endemic to southern Australia. It is a distinctive large, grey bird that is mostly terrestrial and is not closely related to other extant members of the subfamily Anserinae."
     },
     "7192": {
       "code": "7192",
@@ -8385,7 +8449,7 @@
       "common": "Crested Drongo",
       "scientific": "Dicrurus forficatus",
       "family": null,
-      "description": "The crested drongo is a passerine bird in the family Dicruridae. It is black with a bluish-green sheen, a distinctive crest on the forehead and a forked tail. There are two subspecies; D. f. forficatus is endemic to Madagascar and D. f. potior, which is larger, is found on the Comoro Islands. Its habitat is lowland forests, both dry and humid, and open savannah country. It is a common bird and the IUCN has listed it as \"least concern\".",
+      "description": "The crested drongo is a black, glossy bird with a distinct forehead crest and forked tail, inhabiting dry and humid lowland forests and open savannahs in Madagascar and the Comoro Islands.",
       "globalCount": 1791,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Crested%20Drongo%2C%20Ankarafantsika%20National%20Park%2C%20Madagascar.jpg?width=900",
@@ -8409,7 +8473,11 @@
           "lastSeenAt": "2026-12-28T19:20:13+03:00",
           "lastSeenLocation": "Toamasina, MG"
         }
-      }
+      },
+      "sourceDescription": "The crested drongo is a passerine bird in the family Dicruridae. It is black with a bluish-green sheen, a distinctive crest on the forehead and a forked tail. There are two subspecies; D. f. forficatus is endemic to Madagascar and D. f. potior, which is larger, is found on the Comoro Islands. Its habitat is lowland forests, both dry and humid, and open savannah country. It is a common bird and the IUCN has listed it as \"least concern\".",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "9de39852c4172bd1",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "8296": {
       "code": "8296",
@@ -8545,7 +8613,8 @@
           "lastSeenAt": "2026-12-28T20:37:57+08:00",
           "lastSeenLocation": "Xinyi District, Taipei City, TW"
         }
-      }
+      },
+      "sourceDescription": "The Taiwan blue magpie, also called the Taiwan magpie, Formosan blue magpie, or the \"long-tailed mountain lady\", is a bird species in the crow family. It is endemic to Taiwan."
     },
     "8423": {
       "code": "8423",
@@ -8626,7 +8695,7 @@
       "common": "Magpie-lark",
       "scientific": "Grallina cyanoleuca",
       "family": null,
-      "description": "The magpie-lark, also known as wee magpie, peewee, peewit, mudlark or Murray magpie, is a passerine bird native to Australia, Timor, and southern New Guinea. The male and female both have black and white plumage, though with different patterns. John Latham described the species in 1801. Long thought to be a member of the mudnest builder family Corcoracidae, it has been reclassified in the family Monarchidae. Two subspecies are recognized.",
+      "description": "The magpie-lark is a distinctive black and white passerine bird native to Australia, Timor, and southern New Guinea.",
       "globalCount": 170082,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grallina%20cyanoleuca%20Female.jpg?width=900",
@@ -8650,7 +8719,11 @@
           "lastSeenAt": "2026-12-28T22:25:28+11:00",
           "lastSeenLocation": "Medowie NSW 2318, Australien"
         }
-      }
+      },
+      "sourceDescription": "The magpie-lark, also known as wee magpie, peewee, peewit, mudlark or Murray magpie, is a passerine bird native to Australia, Timor, and southern New Guinea. The male and female both have black and white plumage, though with different patterns. John Latham described the species in 1801. Long thought to be a member of the mudnest builder family Corcoracidae, it has been reclassified in the family Monarchidae. Two subspecies are recognized.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "2efe944a825fa5c7",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "8695": {
       "code": "8695",
@@ -9522,7 +9595,8 @@
           "lastSeenAt": "2026-12-28T19:00:00+05:00",
           "lastSeenLocation": "Бостандыкский район, Алматы, Казахстан"
         }
-      }
+      },
+      "sourceDescription": "The white-winged grosbeak is a species of finch in the family Fringillidae."
     },
     "10253": {
       "code": "10253",
@@ -9735,7 +9809,7 @@
       "common": "Diuca Finch",
       "scientific": "Diuca diuca",
       "family": null,
-      "description": "The diuca finch is a species of bird in the tanager family Thraupidae. It is the only member of the genus Diuca. It is found in Argentina, Bolivia, Brazil, Chile, and Uruguay. Its natural habitats are subtropical or tropical dry shrubland, subtropical or tropical high-altitude shrubland, and heavily degraded former forest.",
+      "description": "The diuca finch is the sole member of its genus, inhabiting dry, high-altitude, and subtropical shrublands across several South American countries including Argentina, Chile, and Brazil.",
       "globalCount": 14257,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diuca%20diuca%20diuca.jpg?width=900",
@@ -9759,7 +9833,11 @@
           "lastSeenAt": "2026-12-28T20:22:52-05:00",
           "lastSeenLocation": "Policarpo Toro, Easter Island, Valparaíso Region, CL"
         }
-      }
+      },
+      "sourceDescription": "The diuca finch is a species of bird in the tanager family Thraupidae. It is the only member of the genus Diuca. It is found in Argentina, Bolivia, Brazil, Chile, and Uruguay. Its natural habitats are subtropical or tropical dry shrubland, subtropical or tropical high-altitude shrubland, and heavily degraded former forest.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "6512ae014c10ad67",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "10723": {
       "code": "10723",
@@ -11130,7 +11208,8 @@
           "lastSeenAt": "2026-12-28T17:54:38+03:00",
           "lastSeenLocation": "Laikipia, Laikipia, KE"
         }
-      }
+      },
+      "sourceDescription": "Speke's weaver is a familiar East African songbird."
     },
     "13801": {
       "code": "13801",
@@ -11161,7 +11240,8 @@
           "lastSeenAt": "2026-12-28T20:39:44+02:00",
           "lastSeenLocation": "Betty's Bay, 7141, South Africa"
         }
-      }
+      },
+      "sourceDescription": "The Cape weaver is a species of bird in the weaver family, Ploceidae, found in southern Africa."
     },
     "13804": {
       "code": "13804",
@@ -11318,7 +11398,7 @@
       "common": "Scaly-breasted Munia",
       "scientific": "Lonchura punctulata",
       "family": null,
-      "description": "The scaly-breasted munia or spotted munia, known in the pet trade as nutmeg mannikin or spice finch, is a sparrow-sized estrildid finch native to tropical Asia. A species of the genus Lonchura, it was formally described and named by Carl Linnaeus in 1758. Its name is based on the distinct scale-like feather markings on the breast and belly. The adult is brown above and has a dark conical bill. The species has 11 subspecies across its range, which differ slightly in size and colour.",
+      "description": "The scaly-breasted munia is a sparrow-sized brown finch with a dark conical bill and distinct scale-like breast markings, native to tropical Asia.",
       "globalCount": 129142,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scaly%20Brested%20Munia.jpg?width=900",
@@ -11342,7 +11422,11 @@
           "lastSeenAt": "2026-12-28T19:09:09+08:00",
           "lastSeenLocation": "830台灣高雄市鳳山區協和里"
         }
-      }
+      },
+      "sourceDescription": "The scaly-breasted munia or spotted munia, known in the pet trade as nutmeg mannikin or spice finch, is a sparrow-sized estrildid finch native to tropical Asia. A species of the genus Lonchura, it was formally described and named by Carl Linnaeus in 1758. Its name is based on the distinct scale-like feather markings on the breast and belly. The adult is brown above and has a dark conical bill. The species has 11 subspecies across its range, which differ slightly in size and colour.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "f835922a81afe4a4",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "13916": {
       "code": "13916",
@@ -11517,7 +11601,8 @@
           "lastSeenAt": "2026-12-28T18:56:00+02:00",
           "lastSeenLocation": "Kafue, ZM-LS, ZM"
         }
-      }
+      },
+      "sourceDescription": "The pin-tailed whydah is a small songbird with a conspicuous pennant-like tail in breeding males. It is a resident breeding bird in most of Africa south of the Sahara Desert."
     },
     "14051": {
       "code": "14051",
@@ -11733,7 +11818,7 @@
       "common": "Chestnut-crowned Babbler",
       "scientific": "Pomatostomus ruficeps",
       "family": null,
-      "description": "The chestnut-crowned babbler is a medium-sized bird that is endemic to arid and semi-arid areas of south-eastern Australia. It is a member of the family Pomatostomidae, which comprises five species of Australo-Papuan babblers. All are boisterous and highly social, living in groups of up to 23 individuals that forage and breed communally. Other names include red-capped babbler, rufous-crowned babbler and chatterer.",
+      "description": "The chestnut-crowned babbler is a boisterous, highly social medium-sized bird that lives in communal breeding groups and is endemic to arid and semi-arid south-eastern Australia.",
       "globalCount": 874,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chestnut-crowned%20Babbler%20bowra%20apr07.jpg?width=900",
@@ -11757,7 +11842,11 @@
           "lastSeenAt": "2026-12-28T21:03:43+11:00",
           "lastSeenLocation": "Australia"
         }
-      }
+      },
+      "sourceDescription": "The chestnut-crowned babbler is a medium-sized bird that is endemic to arid and semi-arid areas of south-eastern Australia. It is a member of the family Pomatostomidae, which comprises five species of Australo-Papuan babblers. All are boisterous and highly social, living in groups of up to 23 individuals that forage and breed communally. Other names include red-capped babbler, rufous-crowned babbler and chatterer.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "03440b52083cc70b",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "14563": {
       "code": "14563",
@@ -12343,7 +12432,8 @@
           "lastSeenAt": "2026-12-28T21:33:27-05:00",
           "lastSeenLocation": "Archidona, Napo, EC"
         }
-      }
+      },
+      "sourceDescription": "The ochre-bellied flycatcher is a small bird of the tyrant flycatcher family. It is found in Mexico, Central America, Trinidad and Tobago, and northern South America."
     },
     "16714": {
       "code": "16714",
@@ -12559,7 +12649,8 @@
           "lastSeenAt": "2026-12-28T20:53:00-06:00",
           "lastSeenLocation": "Cuatro Ciénegas, Coahuila, Mexique"
         }
-      }
+      },
+      "sourceDescription": "Say's phoebe is a passerine bird in the tyrant flycatcher family, Tyrannidae. A common bird across western North America, it prefers dry, desolate areas. It was named for Thomas Say, an American naturalist."
     },
     "17013": {
       "code": "17013",
@@ -13613,7 +13704,7 @@
       "common": "Nacunda Nighthawk",
       "scientific": "Chordeiles nacunda",
       "family": null,
-      "description": "The nacunda nighthawk is a species of nightjar in the family Caprimulgidae. It is found in Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, French Guiana, Guyana, Paraguay, Peru, Suriname, Trinidad and Tobago, Uruguay, and Venezuela. Its natural habitats are dry savanna, subtropical or tropical seasonally wet or flooded lowland grassland, and heavily degraded former forest.",
+      "description": "The nacunda nighthawk is a nightjar species inhabiting dry savannahs, flooded lowland grasslands, and degraded forests across a wide range of South America and Trinidad.",
       "globalCount": 1938,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nacunda%20nighthawk.jpg?width=900",
@@ -13637,7 +13728,11 @@
           "lastSeenAt": "2026-12-28T20:12:26-03:00",
           "lastSeenLocation": "Elias Fausto, SP, 13350, Brasil"
         }
-      }
+      },
+      "sourceDescription": "The nacunda nighthawk is a species of nightjar in the family Caprimulgidae. It is found in Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, French Guiana, Guyana, Paraguay, Peru, Suriname, Trinidad and Tobago, Uruguay, and Venezuela. Its natural habitats are dry savanna, subtropical or tropical seasonally wet or flooded lowland grassland, and heavily degraded former forest.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "6e726d39e6ec5af3",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "19721": {
       "code": "19721",
@@ -13783,7 +13878,8 @@
           "lastSeenAt": "2026-12-28T21:31:44-05:00",
           "lastSeenLocation": "17500, Peru"
         }
-      }
+      },
+      "sourceDescription": "The tawny-bellied screech owl is a species of owl in the family Strigidae. It is found in Bolivia, Brazil, Colombia, Ecuador, French Guiana, Guyana, Peru, Suriname, and Venezuela."
     },
     "19788": {
       "code": "19788",
@@ -13940,7 +14036,7 @@
       "common": "Mottled Wood-Owl",
       "scientific": "Strix ocellata",
       "family": null,
-      "description": "The mottled wood owl is a species of large owl found in India and Nepal. They are found in gardens and thin deciduous forests adjacent to dry thorn forests or farmland. They are easily detected by their distinctive tremulous, eerie calls at dawn and dusk. The characteristic call is a duet of the male and female, while other notes include a low hoot and a screech. Their large size, lack of \"ear\" tufts and the concentric barring on the face make them easy to identify.",
+      "description": "The mottled wood-owl is a large, ear-tuftless owl found in India and Nepal, easily identified by its distinctive, eerie duetting calls at dawn and dusk.",
       "globalCount": 2881,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mottled%20Wood-Owl%20in%20Bhigwan%20August%202025%20by%20Tisha%20Mukherjee%2009.jpg?width=900",
@@ -13964,7 +14060,11 @@
           "lastSeenAt": "2026-12-28T23:53:37+05:30",
           "lastSeenLocation": "GV6J+R36 Anamalaiyagam, Sethumadai, Vettaikaranpudur, Tamil Nadu 642133, India"
         }
-      }
+      },
+      "sourceDescription": "The mottled wood owl is a species of large owl found in India and Nepal. They are found in gardens and thin deciduous forests adjacent to dry thorn forests or farmland. They are easily detected by their distinctive tremulous, eerie calls at dawn and dusk. The characteristic call is a duet of the male and female, while other notes include a low hoot and a screech. Their large size, lack of \"ear\" tufts and the concentric barring on the face make them easy to identify.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "9535c89feecec483",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "19975": {
       "code": "19975",
@@ -14109,7 +14209,8 @@
           "lastSeenAt": "2026-12-28T23:43:00+01:00",
           "lastSeenLocation": "Altstadt, 65343 Eltville am Rhein, Deutschland"
         }
-      }
+      },
+      "sourceDescription": "The Eurasian eagle-owl is a species of eagle-owl, a type of bird that resides much over Eurasia. It is often just called the eagle-owl in Europe and Asia."
     },
     "20115": {
       "code": "20115",
@@ -14151,7 +14252,7 @@
       "common": "Barking Owl",
       "scientific": "Ninox connivens",
       "family": null,
-      "description": "The barking owl or barking boobook, also known as the winking owl, is a nocturnal bird species native to mainland Australia and parts of New Guinea and the Moluccas. They are medium-sized brown owls and have a characteristic voice with calls ranging from a barking dog noise to an intense human-like howl.",
+      "description": "The barking owl is a medium-sized brown nocturnal bird native to mainland Australia, New Guinea, and the Moluccas, known for calls resembling a barking dog or human-like howl.",
       "globalCount": 1282,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Barking%20Owl%20(Ninox%20connivens).jpg?width=900",
@@ -14175,7 +14276,11 @@
           "lastSeenAt": "2026-12-28T21:46:55+10:00",
           "lastSeenLocation": "Tangelo Cr, Jensen, QLD, AU"
         }
-      }
+      },
+      "sourceDescription": "The barking owl or barking boobook, also known as the winking owl, is a nocturnal bird species native to mainland Australia and parts of New Guinea and the Moluccas. They are medium-sized brown owls and have a characteristic voice with calls ranging from a barking dog noise to an intense human-like howl.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "65f04c8b4895e1b0",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "20307": {
       "code": "20307",
@@ -14961,7 +15066,8 @@
           "lastSeenAt": "2026-12-28T11:32:17-04:00",
           "lastSeenLocation": "Harrison's Cave, Saint Thomas Barbados"
         }
-      }
+      },
+      "sourceDescription": "The Barbados bullfinch is a seedeater bird that is found only on the Caribbean island-nation of Barbados, where it is the only endemic bird species."
     },
     "73051": {
       "code": "73051",
@@ -14992,7 +15098,8 @@
           "lastSeenAt": "2026-12-28T09:39:28-06:00",
           "lastSeenLocation": "Bellavista, Ecuador"
         }
-      }
+      },
+      "sourceDescription": "The Galápagos mockingbird is a species of bird in the family Mimidae. It is endemic to the Galápagos Islands, Ecuador."
     },
     "73192": {
       "code": "73192",
@@ -15034,7 +15141,7 @@
       "common": "Greater Flamingo",
       "scientific": "Phoenicopterus roseus",
       "family": null,
-      "description": "The greater flamingo is the largest and most widespread flamingo species. Common in the Old World, they are found in Northern (coastal) and Sub-Saharan Africa, the Indian subcontinent, Central Asia, the Middle East, the Levant, the Persian Gulf, the Gulf of Aden, the Red Sea, and the Mediterranean countries of Southern Europe.",
+      "description": "The greater flamingo is the largest and most widespread flamingo species, found across Africa, the Indian subcontinent, the Middle East, Central Asia, and southern Europe.",
       "globalCount": 54505,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flamant%20rose%20Thyna009.jpg?width=900",
@@ -15058,7 +15165,11 @@
           "lastSeenAt": "2026-12-28T23:59:41+01:00",
           "lastSeenLocation": "Alcázar de San Juan, Ciudad Real, ES"
         }
-      }
+      },
+      "sourceDescription": "The greater flamingo is the largest and most widespread flamingo species. Common in the Old World, they are found in Northern (coastal) and Sub-Saharan Africa, the Indian subcontinent, Central Asia, the Middle East, the Levant, the Persian Gulf, the Gulf of Aden, the Red Sea, and the Mediterranean countries of Southern Europe.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "bdee734f061397d4",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "73224": {
       "code": "73224",
@@ -16204,7 +16315,8 @@
           "lastSeenAt": "2026-12-28T19:27:28+03:00",
           "lastSeenLocation": "Toamasina, MG"
         }
-      }
+      },
+      "sourceDescription": "The Madagascar pygmy kingfisher is a species of bird in the family Alcedinidae. It is endemic to Madagascar and found in western dry deciduous forests."
     },
     "144737": {
       "code": "144737",
@@ -16526,7 +16638,7 @@
       "common": "Crested Tit",
       "scientific": "Lophophanes cristatus",
       "family": null,
-      "description": "The crested tit or European crested tit is a passerine bird in the tit family Paridae. It is a widespread and common resident breeder in coniferous forests throughout central and northern Europe and in deciduous woodland in France and the Iberian Peninsula. In Great Britain, it is mainly restricted to the ancient pinewoods of Inverness and Strathspey in Scotland, and rarely strays far from its haunts. A few vagrant crested tits have been seen in England. It is resident, and most individuals do not migrate.",
+      "description": "The crested tit is a resident passerine bird recognisable by its prominent crest, inhabiting coniferous and deciduous forests across central and northern Europe, with a small Scottish population.",
       "globalCount": 49783,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/T%C3%B6yht%C3%B6tiainen%20orrella.jpg?width=900",
@@ -16550,7 +16662,11 @@
           "lastSeenAt": "2026-12-28T21:52:55+01:00",
           "lastSeenLocation": "21100 Punta Umbría, Huelva, España"
         }
-      }
+      },
+      "sourceDescription": "The crested tit or European crested tit is a passerine bird in the tit family Paridae. It is a widespread and common resident breeder in coniferous forests throughout central and northern Europe and in deciduous woodland in France and the Iberian Peninsula. In Great Britain, it is mainly restricted to the ancient pinewoods of Inverness and Strathspey in Scotland, and rarely strays far from its haunts. A few vagrant crested tits have been seen in England. It is resident, and most individuals do not migrate.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "7ce2bf65c9cfee64",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "144844": {
       "code": "144844",
@@ -16715,7 +16831,8 @@
           "lastSeenAt": "2026-12-28T18:14:46+08:00",
           "lastSeenLocation": "Beijing, Beijing, CN"
         }
-      }
+      },
+      "sourceDescription": "The black-throated thrush is a passerine bird in the thrush family. It is sometimes regarded as one subspecies of a polytypic species, \"dark-throated thrush\", red-throated thrush then being the other subspecies. More recent treatments regard the two as separate species."
     },
     "145088": {
       "code": "145088",
@@ -17742,7 +17859,8 @@
           "lastSeenAt": "2026-12-28T19:30:58+02:00",
           "lastSeenLocation": "Unnamed Road, Western Cape, ZA"
         }
-      }
+      },
+      "sourceDescription": "The Karoo long-billed lark or Karoo longbill is a species of lark in the family Alaudidae. It is found in southern Africa in its natural habitat of subtropical or tropical dry shrubland."
     },
     "204490": {
       "code": "204490",
@@ -17823,7 +17941,7 @@
       "common": "Carrion Crow",
       "scientific": "Corvus corone",
       "family": null,
-      "description": "The carrion crow is a passerine bird of the family Corvidae, native to western Europe and the eastern Palearctic. Along with the hooded crow, the carrion crow occupies a similar ecological niche in Eurasia to the American crow in North America. The two species look very similar to one another, but can be differentiated by size, as the carrion crow is larger and of a stockier build compared to the American crow.",
+      "description": "The carrion crow is a stocky, black passerine bird belonging to the Corvidae family, native to western Europe and the eastern Palearctic.",
       "globalCount": 529220,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion%20crow%202022%2004%2005%2005%2002.jpg?width=900",
@@ -17847,7 +17965,11 @@
           "lastSeenAt": "2026-12-28T19:00:00+05:00",
           "lastSeenLocation": "Бостандыкский район, Алматы, Казахстан"
         }
-      }
+      },
+      "sourceDescription": "The carrion crow is a passerine bird of the family Corvidae, native to western Europe and the eastern Palearctic. Along with the hooded crow, the carrion crow occupies a similar ecological niche in Eurasia to the American crow in North America. The two species look very similar to one another, but can be differentiated by size, as the carrion crow is larger and of a stockier build compared to the American crow.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "7853d47757ee6e83",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "204497": {
       "code": "204497",
@@ -18655,7 +18777,8 @@
           "lastSeenAt": "2026-12-28T16:30:11-10:00",
           "lastSeenLocation": "Mauna Kea Access Road, Honokaa, HI, US"
         }
-      }
+      },
+      "sourceDescription": "Erckel's spurfowl, also known as Erckel's francolin, is a species of game bird in the family Phasianidae."
     },
     "495994": {
       "code": "495994",
@@ -18822,7 +18945,8 @@
           "lastSeenAt": "2026-12-28T17:46:21+09:00",
           "lastSeenLocation": "Ikebukurohoncho 2-Chōme, Toshima, Tokyo, JP"
         }
-      }
+      },
+      "sourceDescription": "The white-cheeked starling or grey starling is a passerine bird of the starling family. It is native to eastern Asia where it is a common and well-known bird in much of its range."
     },
     "558438": {
       "code": "558438",
@@ -19033,7 +19157,8 @@
           "lastSeenAt": "2026-12-28T21:51:19+10:00",
           "lastSeenLocation": "Maleny, QLD, AU"
         }
-      }
+      },
+      "sourceDescription": "The Australian rufous fantail is a small passerine bird, most commonly known also as the black-breasted rufous-fantail or rufous-fronted fantail, which can be found in Australia."
     },
     "792988": {
       "code": "792988",
@@ -19307,7 +19432,8 @@
           "lastSeenAt": "2026-12-28T19:26:00+03:00",
           "lastSeenLocation": "Карасунский округ, Краснодар, Краснодарский край, Россия"
         }
-      }
+      },
+      "sourceDescription": "The pygmy cormorant is a member of the Phalacrocoracidae (cormorant) family of seabirds. It breeds in south-eastern Europe and south-western Asia. It is partially migratory, with northern populations wintering further south, mostly within its breeding range. It is a rare vagrant to western Europe."
     },
     "979816": {
       "code": "979816",
@@ -19763,7 +19889,8 @@
           "lastSeenAt": "2026-12-28T17:26:58-10:00",
           "lastSeenLocation": "Pilia Pl, Kailua Kona, HI, US"
         }
-      }
+      },
+      "sourceDescription": "species of bird"
     },
     "1289697": {
       "code": "1289697",
@@ -20133,7 +20260,8 @@
           "lastSeenAt": "2026-12-28T20:01:00+08:00",
           "lastSeenLocation": "Lyndon, WA, AU"
         }
-      }
+      },
+      "sourceDescription": "The red-capped plover, also known as the red-capped dotterel, is a small species of plover."
     },
     "1505776": {
       "code": "1505776",
@@ -20396,7 +20524,7 @@
       "common": "Eurasian Goshawk",
       "scientific": "Astur gentilis",
       "family": null,
-      "description": "The Eurasian goshawk is a species of medium-large bird of prey in the family Accipitridae, a family which also includes other extant diurnal raptors, such as eagles, buzzards and harriers. It was formerly placed in the genus Accipiter. It is a widespread species that inhabits many of the temperate parts of Eurasia. Except in a small portion of southern Asia, it is the only species of \"goshawk\" in its range and it is thus often referred to, both officially and unofficially, as simply goshawk. It is mainly resident, but birds from colder regions migrate south for the winter. As of 2023, goshawks found in North America are no longer considered to be conspecific, but are now designated as the American goshawk.",
+      "description": "The Eurasian goshawk is a medium-large bird of prey widespread across the temperate regions of Eurasia, mainly resident but occasionally migrating south for the winter.",
       "globalCount": 0,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Goshawk%20ad%20M2.jpg?width=900",
@@ -20420,7 +20548,11 @@
           "lastSeenAt": "2026-12-28T20:26:03+02:00",
           "lastSeenLocation": "Uusimaa, FI-ES, FI"
         }
-      }
+      },
+      "sourceDescription": "The Eurasian goshawk is a species of medium-large bird of prey in the family Accipitridae, a family which also includes other extant diurnal raptors, such as eagles, buzzards and harriers. It was formerly placed in the genus Accipiter. It is a widespread species that inhabits many of the temperate parts of Eurasia. Except in a small portion of southern Asia, it is the only species of \"goshawk\" in its range and it is thus often referred to, both officially and unofficially, as simply goshawk. It is mainly resident, but birds from colder regions migrate south for the winter. As of 2023, goshawks found in North America are no longer considered to be conspecific, but are now designated as the American goshawk.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "e2c09e435068e7c5",
+      "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
     "1579017": {
       "code": "1579017",
