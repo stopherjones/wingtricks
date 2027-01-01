@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:39:44.586Z",
+  "updatedAt": "2027-01-01T13:39:55.203404Z",
   "regions": [
     {
       "code": "0,3",
@@ -955,7 +955,7 @@
       "common": "Greater Coucal",
       "scientific": "Centropus sinensis",
       "family": null,
-      "description": "The greater coucal or crow pheasant, is a large non-parasitic member of the cuckoo order of birds, the Cuculiformes. A widespread resident in the Indian subcontinent and Southeast Asia, it is divided into several subspecies, some being treated as full species. They are large, crow-like with a long tail and coppery brown wings and found in a wide range of habitats from jungle to cultivation and urban gardens. They are weak fliers, and are often seen clambering about in vegetation or walking on the ground as they forage for insects, eggs and nestlings of other birds. They have a familiar deep resonant call which is associated with omens in many parts of its range.",
+      "description": "The greater coucal is a large, crow-like bird with coppery brown wings and a long tail, widely resident in the Indian subcontinent and Southeast Asia across habitats ranging from jungles to urban gardens.",
       "globalCount": 169854,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Greater%20Coucal%20I%20IMG%207775.jpg?width=900",
@@ -979,7 +979,11 @@
           "lastSeenAt": "2026-12-31T22:25:00+05:30",
           "lastSeenLocation": "32PQ+VHV, Bhausahebnagar, Kasabe Sukene, Maharashtra 422301, India"
         }
-      }
+      },
+      "sourceDescription": "The greater coucal or crow pheasant, is a large non-parasitic member of the cuckoo order of birds, the Cuculiformes. A widespread resident in the Indian subcontinent and Southeast Asia, it is divided into several subspecies, some being treated as full species. They are large, crow-like with a long tail and coppery brown wings and found in a wide range of habitats from jungle to cultivation and urban gardens. They are weak fliers, and are often seen clambering about in vegetation or walking on the ground as they forage for insects, eggs and nestlings of other birds. They have a familiar deep resonant call which is associated with omens in many parts of its range.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "82dccfc2dac1ad95",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "1692": {
       "code": "1692",
@@ -1112,7 +1116,8 @@
           "lastSeenAt": "2026-12-31T23:34:00+11:00",
           "lastSeenLocation": "Wellington Park TAS 7054, Australia"
         }
-      }
+      },
+      "sourceDescription": "The fan-tailed cuckoo is a species of cuckoo in the family Cuculidae.\nIt is found in Australia, Fiji, New Caledonia, New Guinea, Solomon Islands, and Vanuatu."
     },
     "1903": {
       "code": "1903",
@@ -1355,7 +1360,7 @@
       "common": "Great Curassow",
       "scientific": "Crax rubra",
       "family": null,
-      "description": "The great curassow is a large, pheasant-like bird from the Neotropical rainforests, its range extending from eastern Mexico, through Central America to western Colombia and northwestern Ecuador. Male birds are black with curly crests and yellow beaks; females come in three colour morphs, barred, rufous and black. These birds form small groups, foraging mainly on the ground for fruits and arthropods, and the occasional small vertebrate, but they roost and nest in trees. This species is monogamous, the male usually building the rather small nest of leaves in which two eggs are laid. This species is threatened by loss of habitat and hunting, and the International Union for Conservation of Nature has rated its conservation status as \"vulnerable\".",
+      "description": "The great curassow is a large, vulnerable pheasant-like bird from Neotropical rainforests, characterised by males with black plumage, curly crests, and yellow beaks.",
       "globalCount": 8719,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20curassow%20arenal%20observatory%20lodge%203.25.24%20DSC%204518-topaz-denoiseraw.jpg?width=900",
@@ -1379,7 +1384,11 @@
           "lastSeenAt": "2026-12-31T21:55:37-06:00",
           "lastSeenLocation": "Guanacaste, CR"
         }
-      }
+      },
+      "sourceDescription": "The great curassow is a large, pheasant-like bird from the Neotropical rainforests, its range extending from eastern Mexico, through Central America to western Colombia and northwestern Ecuador. Male birds are black with curly crests and yellow beaks; females come in three colour morphs, barred, rufous and black. These birds form small groups, foraging mainly on the ground for fruits and arthropods, and the occasional small vertebrate, but they roost and nest in trees. This species is monogamous, the male usually building the rather small nest of leaves in which two eggs are laid. This species is threatened by loss of habitat and hunting, and the International Union for Conservation of Nature has rated its conservation status as \"vulnerable\".",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "81a5a7a7217ede0b",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "2060": {
       "code": "2060",
@@ -1453,7 +1462,7 @@
       "common": "Asian Green Bee-eater",
       "scientific": "Merops orientalis",
       "family": null,
-      "description": "The Asian green bee-eater, also known as the little green bee-eater, and just green bee-eater, is a bird species in the bee-eater family. It is resident or with short-distance seasonal movements, and is found widely distributed across Asia from coastal southern Iran east through the Indian subcontinent to Vietnam. Populations in Africa and the Arabian Peninsula that were formerly assigned to this species are now considered to be distinct species, the African green bee-eater and the Arabian green bee-eater. They are mainly insect eaters and they are found in grassland, thin scrub and forest often quite far from water. Several regional plumage variations are known and several subspecies have been named.",
+      "description": "The Asian green bee-eater is an insect-eating bird found widely across Asia in grasslands, thin scrub, and forests, known for its regional plumage variations.",
       "globalCount": 128976,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20Bee-eater%20(Merops%20orientalis)%20%40%20Madayippara.jpg?width=900",
@@ -1477,7 +1486,11 @@
           "lastSeenAt": "2026-12-31T23:23:51+07:00",
           "lastSeenLocation": "Mueang Buriram District, Buri Ram, TH"
         }
-      }
+      },
+      "sourceDescription": "The Asian green bee-eater, also known as the little green bee-eater, and just green bee-eater, is a bird species in the bee-eater family. It is resident or with short-distance seasonal movements, and is found widely distributed across Asia from coastal southern Iran east through the Indian subcontinent to Vietnam. Populations in Africa and the Arabian Peninsula that were formerly assigned to this species are now considered to be distinct species, the African green bee-eater and the Arabian green bee-eater. They are mainly insect eaters and they are found in grassland, thin scrub and forest often quite far from water. Several regional plumage variations are known and several subspecies have been named.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "7868de470e108172",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "2238": {
       "code": "2238",
@@ -2065,7 +2078,7 @@
       "common": "Speckled Pigeon",
       "scientific": "Columba guinea",
       "family": null,
-      "description": "The speckled pigeon, also known as the African rock pigeon or Guinea pigeon, is a pigeon that is a resident breeding bird in much of Africa south of the Sahara. It is a common and widespread species in open habitats over much of its range, although there are sizable gaps in its distribution.",
+      "description": "The speckled pigeon is a resident breeding bird common in open habitats across much of Africa south of the Sahara.",
       "globalCount": 20006,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Speckledpigeon.JPG?width=900",
@@ -2089,14 +2102,18 @@
           "lastSeenAt": "2026-12-31T18:29:34+03:00",
           "lastSeenLocation": "2G6Q+RQM, Арба-Мынч, Эфиопия"
         }
-      }
+      },
+      "sourceDescription": "The speckled pigeon, also known as the African rock pigeon or Guinea pigeon, is a pigeon that is a resident breeding bird in much of Africa south of the Sahara. It is a common and widespread species in open habitats over much of its range, although there are sizable gaps in its distribution.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "fe62d29811a26b45",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "3048": {
       "code": "3048",
       "common": "Common Wood-Pigeon",
       "scientific": "Columba palumbus",
       "family": null,
-      "description": "The common wood pigeon, also known simply as the wood pigeon, is a large pigeon (Columbidae) native to the Western Palaearctic. It belongs to the genus Columba, which includes closely related species such as the rock dove though unlike the rock dove, it prefers woodland and commonly perches in trees. The species has a flexible diet, feeding mainly on plant material, including cereals, and is therefore considered an agricultural pest. Wood pigeons are extensively hunted over much of their range, but this does not appear to have a major impact on their population numbers.",
+      "description": "The common wood-pigeon is a large pigeon native to the Western Palaearctic that prefers woodland habitats, perches in trees, and feeds flexibly on plant material including cereals.",
       "globalCount": 763508,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Columba%20palumbus%20ssp.%20palumbus.jpg?width=900",
@@ -2120,7 +2137,11 @@
           "lastSeenAt": "2026-12-31T22:34:00+01:00",
           "lastSeenLocation": "Budapest"
         }
-      }
+      },
+      "sourceDescription": "The common wood pigeon, also known simply as the wood pigeon, is a large pigeon (Columbidae) native to the Western Palaearctic. It belongs to the genus Columba, which includes closely related species such as the rock dove though unlike the rock dove, it prefers woodland and commonly perches in trees. The species has a flexible diet, feeding mainly on plant material, including cereals, and is therefore considered an agricultural pest. Wood pigeons are extensively hunted over much of their range, but this does not appear to have a major impact on their population numbers.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "62f4a8768be9d828",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "3093": {
       "code": "3093",
@@ -2735,7 +2756,7 @@
       "common": "Blue-footed Booby",
       "scientific": "Sula nebouxii",
       "family": null,
-      "description": "The blue-footed booby is a species of marine bird in the family Sulidae. The species, native to subtropical and tropical regions of the eastern Pacific Ocean, is one of six species of the genus Sula, commonly known as boobies. It is easily recognizable by its distinctive bright blue feet, which is a sexually selected trait and a product of its diet. The male displays his feet in an elaborate mating ritual by lifting them up and down while strutting before the female. Females are slightly larger than males and can measure up to 90 cm (35 in) long with a wingspan up to 1.5 m (5 ft).",
+      "description": "The blue-footed booby is an eastern Pacific marine bird easily recognised by its distinctive bright blue feet, which males display during elaborate mating rituals.",
       "globalCount": 6496,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alcatraz%20Patiazul.jpg?width=900",
@@ -2759,7 +2780,11 @@
           "lastSeenAt": "2026-12-31T17:42:36-06:00",
           "lastSeenLocation": "Isabela, Galapagos, EC"
         }
-      }
+      },
+      "sourceDescription": "The blue-footed booby is a species of marine bird in the family Sulidae. The species, native to subtropical and tropical regions of the eastern Pacific Ocean, is one of six species of the genus Sula, commonly known as boobies. It is easily recognizable by its distinctive bright blue feet, which is a sexually selected trait and a product of its diet. The male displays his feet in an elaborate mating ritual by lifting them up and down while strutting before the female. Females are slightly larger than males and can measure up to 90 cm (35 in) long with a wingspan up to 1.5 m (5 ft).",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "efb7cf022351d099",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "3808": {
       "code": "3808",
@@ -3112,7 +3137,8 @@
           "lastSeenAt": "2026-12-31T23:58:00-08:00",
           "lastSeenLocation": "Marin County, CA, USA"
         }
-      }
+      },
+      "sourceDescription": "The dunlin is a small wader in the genus Calidris. The English name is a dialect form of \"dunling\", first recorded in 1531–1532. It derives from dun, \"dull brown\", with the suffix -ling, meaning a person or thing with the given quality."
     },
     "3864": {
       "code": "3864",
@@ -4164,7 +4190,7 @@
       "common": "Horned Grebe",
       "scientific": "Podiceps auritus",
       "family": null,
-      "description": "The horned grebe or Slavonian grebe is a relatively small and threatened species of waterbird in the family Podicipedidae. There are two subspecies, P. a. auritus, which breeds in Eurasia, and P. a. cornutus, which breeds in North America. The Eurasian subspecies is distributed over most of northern Europe and northern Asia, breeding from Iceland east to the Russian Far East. The North American subspecies spans most of Canada and some of the United States. A small population was cited in Greenland in 1973, but is not mapped or further mentioned by subsequent authors.",
+      "description": "The horned grebe is a small waterbird with separate Eurasian and North American subspecies that breed across northern regions of the Northern Hemisphere.",
       "globalCount": 107863,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Podiceps%20auritus%20(13909575538)%20(cropped).jpg?width=900",
@@ -4188,7 +4214,11 @@
           "lastSeenAt": "2026-12-31T23:56:00-08:00",
           "lastSeenLocation": "Larkspur, CA, USA"
         }
-      }
+      },
+      "sourceDescription": "The horned grebe or Slavonian grebe is a relatively small and threatened species of waterbird in the family Podicipedidae. There are two subspecies, P. a. auritus, which breeds in Eurasia, and P. a. cornutus, which breeds in North America. The Eurasian subspecies is distributed over most of northern Europe and northern Asia, breeding from Iceland east to the Russian Far East. The North American subspecies spans most of Canada and some of the United States. A small population was cited in Greenland in 1973, but is not mapped or further mentioned by subsequent authors.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "3095739ddfe46a5f",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "4229": {
       "code": "4229",
@@ -4259,7 +4289,7 @@
       "common": "Little Grebe",
       "scientific": "Tachybaptus ruficollis",
       "family": null,
-      "description": "The little grebe, also known as the dabchick, is a member of the grebe family of water birds. The genus name is from Ancient Greek takhus \"fast\" and bapto \"to sink under\". The specific ruficollis is from Latin rufus \"red\" and Modern Latin -collis, \"-necked\", itself derived from Latin collum \"neck\".",
+      "description": "The little grebe, also known as the dabchick, is a member of the grebe family of water birds.",
       "globalCount": 251005,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zwergtaucher%20060319%203.jpg?width=900",
@@ -4283,7 +4313,11 @@
           "lastSeenAt": "2026-12-31T17:15:15+09:00",
           "lastSeenLocation": "Motomachi, Hiroshima, Hiroshima, JP"
         }
-      }
+      },
+      "sourceDescription": "The little grebe, also known as the dabchick, is a member of the grebe family of water birds. The genus name is from Ancient Greek takhus \"fast\" and bapto \"to sink under\". The specific ruficollis is from Latin rufus \"red\" and Modern Latin -collis, \"-necked\", itself derived from Latin collum \"neck\".",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "70ff90c5fe7511a7",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "4246": {
       "code": "4246",
@@ -4392,7 +4426,7 @@
       "common": "Pied Cormorant",
       "scientific": "Phalacrocorax varius",
       "family": null,
-      "description": "The Australian pied cormorant, also known as the pied cormorant, pied shag, or great pied cormorant, is a medium-sized member of the cormorant family. It is found around the coasts of Australasia. In New Zealand, it is usually known either as the pied shag or by its Māori name of kāruhiruhi. Older sources may refer to it as the \"yellow-faced cormorant\".",
+      "description": "The Australian pied cormorant is a medium-sized member of the cormorant family found around the coastal regions of Australasia.",
       "globalCount": 34112,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pied%20Shag%2002.jpg?width=900",
@@ -4416,7 +4450,11 @@
           "lastSeenAt": "2026-12-31T23:53:25+13:00",
           "lastSeenLocation": "Waikato, NZ"
         }
-      }
+      },
+      "sourceDescription": "The Australian pied cormorant, also known as the pied cormorant, pied shag, or great pied cormorant, is a medium-sized member of the cormorant family. It is found around the coasts of Australasia. In New Zealand, it is usually known either as the pied shag or by its Māori name of kāruhiruhi. Older sources may refer to it as the \"yellow-faced cormorant\".",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "db13e753b19609b0",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "4327": {
       "code": "4327",
@@ -4565,7 +4603,7 @@
       "common": "Iceland Gull",
       "scientific": "Larus glaucoides",
       "family": null,
-      "description": "The Iceland gull is a medium-sized gull that breeds in the Arctic regions of Canada and Greenland, but not in Iceland, where it is only seen during winter. The genus name is from Latin larus, which appears to have referred to a gull or other large seabird. The specific name glaucoides denotes its resemblance to Larus glaucus, a synonym of Larus hyperboreus, the glaucous gull; -oides is Ancient Greek and means \"resembling\".",
+      "description": "The Iceland gull is a medium-sized gull that breeds in the Arctic regions of Canada and Greenland, visiting Iceland only during the winter months.",
       "globalCount": 30284,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adult%20Larus%20glaucoides%2C%20Swallow%20Pond%201.jpg?width=900",
@@ -4589,7 +4627,11 @@
           "lastSeenAt": "2026-12-31T18:36:53-03:30",
           "lastSeenLocation": "Park St, Corner Brook, NL, CA"
         }
-      }
+      },
+      "sourceDescription": "The Iceland gull is a medium-sized gull that breeds in the Arctic regions of Canada and Greenland, but not in Iceland, where it is only seen during winter. The genus name is from Latin larus, which appears to have referred to a gull or other large seabird. The specific name glaucoides denotes its resemblance to Larus glaucus, a synonym of Larus hyperboreus, the glaucous gull; -oides is Ancient Greek and means \"resembling\".",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "81589eb25c1b73fb",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "4364": {
       "code": "4364",
@@ -4920,7 +4962,7 @@
       "common": "Black Skimmer",
       "scientific": "Rynchops niger",
       "family": null,
-      "description": "The black skimmer is a tern-like seabird, one of three similar bird species in the skimmer genus Rynchops in the gull family Laridae. It breeds in North and South America. Northern populations winter in the warmer waters of the Caribbean and the tropical and subtropical Pacific and Atlantic coasts, but South American populations make only shorter movements in response to annual floods which extend their feeding areas in the river shallows.",
+      "description": "The black skimmer is a tern-like seabird breeding in North and South America, with northern populations migrating to warmer waters for the winter.",
       "globalCount": 54806,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20Skimmer%20Close%20Flying.jpg?width=900",
@@ -4944,7 +4986,11 @@
           "lastSeenAt": "2026-12-31T20:03:16-03:00",
           "lastSeenLocation": "Iquique, Tarapacá Region, CL"
         }
-      }
+      },
+      "sourceDescription": "The black skimmer is a tern-like seabird, one of three similar bird species in the skimmer genus Rynchops in the gull family Laridae. It breeds in North and South America. Northern populations winter in the warmer waters of the Caribbean and the tropical and subtropical Pacific and Atlantic coasts, but South American populations make only shorter movements in response to annual floods which extend their feeding areas in the river shallows.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "3976f0f717fe35b8",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "4516": {
       "code": "4516",
@@ -6589,7 +6635,8 @@
           "lastSeenAt": "2026-12-31T23:46:26+02:00",
           "lastSeenLocation": "Mossel Bay, Western Cape, ZA"
         }
-      }
+      },
+      "sourceDescription": "The black-headed heron is a wading bird of the heron family Ardeidae, common throughout much of sub-Saharan Africa and Madagascar. It is mainly resident, but some west African birds move further north in the rainy season."
     },
     "4981": {
       "code": "4981",
@@ -7227,7 +7274,7 @@
       "common": "Red-shouldered Hawk",
       "scientific": "Buteo lineatus",
       "family": null,
-      "description": "The red-shouldered hawk is a medium-sized buteo. Its breeding range spans eastern North America, along the coast of California and northern to northeastern-central Mexico. It is a permanent resident throughout most of its range, though northern birds do migrate, mostly to central Mexico. The main conservation threat to the widespread species is deforestation.",
+      "description": "The red-shouldered hawk is a medium-sized buteo with a breeding range spanning eastern North America, coastal California, and Mexico, primarily threatened by deforestation.",
       "globalCount": 592816,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Red-shouldered%20Hawk%20(Buteo%20lineatus)%20(15454317283).jpg?width=900",
@@ -7251,7 +7298,11 @@
           "lastSeenAt": "2026-12-31T20:55:18-06:00",
           "lastSeenLocation": "Mountain View Rd, Whitehouse, TX, US"
         }
-      }
+      },
+      "sourceDescription": "The red-shouldered hawk is a medium-sized buteo. Its breeding range spans eastern North America, along the coast of California and northern to northeastern-central Mexico. It is a permanent resident throughout most of its range, though northern birds do migrate, mostly to central Mexico. The main conservation threat to the widespread species is deforestation.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "5e774c27b1414647",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "5212": {
       "code": "5212",
@@ -7718,7 +7769,7 @@
       "common": "Plumbeous Kite",
       "scientific": "Ictinia plumbea",
       "family": null,
-      "description": "The plumbeous kite is a bird of prey in the family Accipitridae that is resident in much of northern South America. It is migratory in the northern part of its range which extends north to Mexico. It feeds on insects which it catches either from a perch or while in flight.",
+      "description": "The plumbeous kite is a bird of prey resident in northern South America and parts of Mexico, feeding on insects caught from a perch or in flight.",
       "globalCount": 12184,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ictinia%20plumbea%20-Mato%20Grosso%20do%20Sul%2C%20Brazil-8.jpg?width=900",
@@ -7742,7 +7793,11 @@
           "lastSeenAt": "2026-12-31T19:18:00-03:00",
           "lastSeenLocation": "San Ignacio, Misiones, Argentina"
         }
-      }
+      },
+      "sourceDescription": "The plumbeous kite is a bird of prey in the family Accipitridae that is resident in much of northern South America. It is migratory in the northern part of its range which extends north to Mexico. It feeds on insects which it catches either from a perch or while in flight.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "9f6f7ea94790639b",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "5426": {
       "code": "5426",
@@ -7808,7 +7863,8 @@
           "lastSeenAt": "2026-12-31T18:19:00+00:00",
           "lastSeenLocation": "Tambacounda, SN-TB, SN"
         }
-      }
+      },
+      "sourceDescription": "The Abyssinian ground hornbill or northern ground hornbill is an African bird, found north of the equator, and is one of two species of ground hornbill. It is the second largest species of African hornbill, only surpassed by the slightly larger southern ground hornbill."
     },
     "5479": {
       "code": "5479",
@@ -9693,7 +9749,7 @@
       "common": "Eurasian Treecreeper",
       "scientific": "Certhia familiaris",
       "family": null,
-      "description": "The Eurasian treecreeper or common treecreeper is a small passerine bird also known in the British Isles, where it is the only living member of its genus, simply as treecreeper. It is similar to other treecreepers, and has a curved bill, patterned brown upperparts, whitish underparts, and long stiff tail feathers which help it creep up tree trunks. It can be most easily distinguished from the similar short-toed treecreeper, which shares much of its European range, by its different song.",
+      "description": "The Eurasian treecreeper is a small passerine bird with a curved bill, patterned brown upperparts, and long stiff tail feathers that assist it in creeping up tree trunks.",
       "globalCount": 62834,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9E%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B8%D1%89%D1%83%D1%85%D0%B0%20(Certhia%20familiaris).jpg?width=900",
@@ -9717,7 +9773,11 @@
           "lastSeenAt": "2026-12-31T13:18:00+03:00",
           "lastSeenLocation": "Вожегодский р-н, Вологодская обл., Россия"
         }
-      }
+      },
+      "sourceDescription": "The Eurasian treecreeper or common treecreeper is a small passerine bird also known in the British Isles, where it is the only living member of its genus, simply as treecreeper. It is similar to other treecreepers, and has a curved bill, patterned brown upperparts, whitish underparts, and long stiff tail feathers which help it creep up tree trunks. It can be most easily distinguished from the similar short-toed treecreeper, which shares much of its European range, by its different song.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "2f1edc63bcd90b52",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "7643": {
       "code": "7643",
@@ -10013,7 +10073,8 @@
           "lastSeenAt": "2026-12-31T23:50:09+10:00",
           "lastSeenLocation": "Landsborough, QLD, AU"
         }
-      }
+      },
+      "sourceDescription": "The black-faced cuckooshrike is a common omnivorous passerine bird native to Australia and southern New Guinea. It has a protected status in New South Wales, under the National Parks and Wildlife Act, 1974."
     },
     "8004": {
       "code": "8004",
@@ -10659,7 +10720,7 @@
       "common": "Black Drongo",
       "scientific": "Dicrurus macrocercus",
       "family": null,
-      "description": "The  black drongo is a small Asian passerine bird of the drongo family Dicruridae. It is a common resident breeder in much of tropical southern Asia from southwest Iran through Pakistan, India, Bangladesh and Sri Lanka east to southern China and Indonesia and accidental visitor of Japan. It is an all black bird with a distinctive forked tail and measures 28 cm (11 in) in length. It feeds on insects, and is common in open agricultural areas and light forest throughout its range, perching conspicuously on a bare perch or along power or telephone lines.",
+      "description": "The black drongo is a small, all-black Asian passerine bird with a distinctive forked tail, commonly found perching conspicuously in open agricultural areas and light forests.",
       "globalCount": 212448,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20Drongo%20in%20Purulia%20June%202025%20by%20Tisha%20Mukherjee%2002.jpg?width=900",
@@ -10683,7 +10744,11 @@
           "lastSeenAt": "2026-12-31T21:33:22+05:30",
           "lastSeenLocation": "Devidas road Near sai 2 building, Punit Nagar, Juna Palghar, Palghar, Maharashtra 401404, India"
         }
-      }
+      },
+      "sourceDescription": "The  black drongo is a small Asian passerine bird of the drongo family Dicruridae. It is a common resident breeder in much of tropical southern Asia from southwest Iran through Pakistan, India, Bangladesh and Sri Lanka east to southern China and Indonesia and accidental visitor of Japan. It is an all black bird with a distinctive forked tail and measures 28 cm (11 in) in length. It feeds on insects, and is common in open agricultural areas and light forest throughout its range, perching conspicuously on a bare perch or along power or telephone lines.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "eb5fb9cd58c16e5b",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "8296": {
       "code": "8296",
@@ -11063,7 +11128,8 @@
           "lastSeenAt": "2026-12-31T20:51:08-03:00",
           "lastSeenLocation": "Saül 97314, Guyane française"
         }
-      }
+      },
+      "sourceDescription": "The spangled cotinga is a species of bird in the family Cotingidae, the cotingas. It is found in the canopy of the Amazon rainforest in South America."
     },
     "9083": {
       "code": "9083",
@@ -11248,7 +11314,7 @@
       "common": "Island Canary",
       "scientific": "Serinus canaria",
       "family": null,
-      "description": "The Atlantic canary, known worldwide simply as the wild canary and also called the island canary, common canary, or canary, is a small passerine bird belonging to the genus Serinus in the true finch family, Fringillidae. It is native to the Canary Islands, the Azores, and Madeira. Wild birds are mostly yellow-green, with brownish streaking on the back. The species is common in captivity and a number of colour varieties have been bred.",
+      "description": "The wild Atlantic canary is a small, yellow-green finch with brownish back streaking, native to the Canary Islands, the Azores, and Madeira.",
       "globalCount": 9908,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serinus%20canaria%20-Parque%20Rural%20del%20Nublo%2C%20Gran%20Canaria%2C%20Spain%20-male-8a.jpg?width=900",
@@ -11272,7 +11338,11 @@
           "lastSeenAt": "2026-12-31T22:23:57+08:00",
           "lastSeenLocation": "Hohhot, CN-NM, CN"
         }
-      }
+      },
+      "sourceDescription": "The Atlantic canary, known worldwide simply as the wild canary and also called the island canary, common canary, or canary, is a small passerine bird belonging to the genus Serinus in the true finch family, Fringillidae. It is native to the Canary Islands, the Azores, and Madeira. Wild birds are mostly yellow-green, with brownish streaking on the back. The species is common in captivity and a number of colour varieties have been bred.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "a21ef1f2b10125c4",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "9292": {
       "code": "9292",
@@ -12901,7 +12971,8 @@
           "lastSeenAt": "2026-12-31T23:49:00+11:00",
           "lastSeenLocation": "Wellington Park TAS 7054, Australia"
         }
-      }
+      },
+      "sourceDescription": "The strong-billed honeyeater is a species of bird in the family Meliphagidae.\nIt is one of two species of the genus Melithreptus endemic to Tasmania.\nIts natural habitat is temperate forest."
     },
     "12526": {
       "code": "12526",
@@ -13676,7 +13747,7 @@
       "common": "White-throated Robin",
       "scientific": "Irania gutturalis",
       "family": null,
-      "description": "The white-throated robin or irania is a small, migratory passerine bird in the Old World flycatcher family Muscicapidae, and the only member of the genus Irania. It breeds on high-altitude mountain slopes with dense scrub in western Asia and winters in East Africa. Males have lead-grey upperparts and bright orange underparts with a namesake white throat patch. Females are duller, with greyer underparts, orange sides, and a fainter white throat compared to the males.",
+      "description": "The white-throated robin is a migratory Old World flycatcher that breeds in western Asian mountain scrub and winters in East Africa.",
       "globalCount": 649,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Berkute%20(cropped).jpg?width=900",
@@ -13700,7 +13771,11 @@
           "lastSeenAt": "2026-12-31T19:17:20+03:00",
           "lastSeenLocation": "Meatu, TZ"
         }
-      }
+      },
+      "sourceDescription": "The white-throated robin or irania is a small, migratory passerine bird in the Old World flycatcher family Muscicapidae, and the only member of the genus Irania. It breeds on high-altitude mountain slopes with dense scrub in western Asia and winters in East Africa. Males have lead-grey upperparts and bright orange underparts with a namesake white throat patch. Females are duller, with greyer underparts, orange sides, and a fainter white throat compared to the males.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "e38c97452118c67f",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "13251": {
       "code": "13251",
@@ -14510,7 +14585,8 @@
           "lastSeenAt": "2026-12-31T19:15:24+03:00",
           "lastSeenLocation": "Meatu, TZ"
         }
-      }
+      },
+      "sourceDescription": "The green-winged pytilia is a small colourful seed-eating bird in the family Estrildidae. It is widespread throughout Sub-Saharan Africa, though it is more rarely seen in central, far southern and coastal western parts of the continent."
     },
     "14010": {
       "code": "14010",
@@ -14608,7 +14684,8 @@
           "lastSeenAt": "2026-12-31T18:29:22+02:00",
           "lastSeenLocation": "67C9+FV, Kazungula, Zambia"
         }
-      }
+      },
+      "sourceDescription": "The blue waxbill, also called southern blue waxbill, blue-breasted waxbill, southern cordon-bleu, blue-cheeked cordon-bleu, blue-breasted cordon-bleu and Angola cordon-bleu, is a common species of estrildid finch found in Southern Africa. It is also relatively commonly kept as an aviary bird."
     },
     "14051": {
       "code": "14051",
@@ -14887,7 +14964,8 @@
           "lastSeenAt": "2026-12-31T18:42:00+08:00",
           "lastSeenLocation": "Exmouth WA 6707, Australia"
         }
-      }
+      },
+      "sourceDescription": "The western bowerbird is a species of bird in the family Ptilonorhynchidae. The species is a common endemic of Australia. It has a disjunct distribution, occurring in Central Australia and the Pilbara region of Western Australia."
     },
     "14563": {
       "code": "14563",
@@ -15366,7 +15444,7 @@
       "common": "Northern Crombec",
       "scientific": "Sylvietta brachyura",
       "family": null,
-      "description": "The northern crombec is a species of African warbler, formerly placed in the family Sylviidae.\nIt is found in Benin, Burkina Faso, Cameroon, Central African Republic, Chad, Democratic Republic of the Congo, Ivory Coast, Djibouti, Eritrea, Ethiopia, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, Somalia, Sudan, Tanzania, Togo, and Uganda.\nIts natural habitat is dry savanna.",
+      "description": "The northern crombec is an African warbler species whose natural habitat is dry savanna across numerous countries in sub-Saharan Africa.",
       "globalCount": 1486,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Crombec%20-%20Meru%20Kenya%2006%208244%20(19081332909).jpg?width=900",
@@ -15390,7 +15468,11 @@
           "lastSeenAt": "2026-12-31T18:36:22+00:00",
           "lastSeenLocation": "Diamniadio, Senegal"
         }
-      }
+      },
+      "sourceDescription": "The northern crombec is a species of African warbler, formerly placed in the family Sylviidae.\nIt is found in Benin, Burkina Faso, Cameroon, Central African Republic, Chad, Democratic Republic of the Congo, Ivory Coast, Djibouti, Eritrea, Ethiopia, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, Somalia, Sudan, Tanzania, Togo, and Uganda.\nIts natural habitat is dry savanna.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "7e15d83a6ba7e71f",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "15347": {
       "code": "15347",
@@ -16906,7 +16988,7 @@
       "common": "Rufous-cheeked Nightjar",
       "scientific": "Caprimulgus rufigena",
       "family": null,
-      "description": "The rufous-cheeked nightjar is a species of nightjar in the family Caprimulgidae. It is an intra-African migrant that breeds in the south of its range. It spends the non-breeding season in eastern Nigeria, Cameroon, southern Chad and Sudan, the Republic of the Congo, the D.R.C. and western Central African Republic. Throughout the year it can be found in Southern Africa. It is a nocturnal species that feeds on flying insects, mainly hunting at dusk and the early night. They can hunt at night thanks to their large eyes that are adept at seeing in the dark. They cannot see in complete darkness and most likely cannot see colours either. The rufous-cheeked nightjar forms monogamous pairs and the egg laying period is from September to November. It looks very similar to other African nightjars and they are frequently misidentified during research and studies.",
+      "description": "The rufous-cheeked nightjar is a nocturnal, insect-hunting intra-African migrant equipped with large eyes adapted for seeing in the dark.",
       "globalCount": 307,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caprimulgus%20rufigena%201838.jpg?width=900",
@@ -16930,7 +17012,11 @@
           "lastSeenAt": "2026-12-31T19:39:49+02:00",
           "lastSeenLocation": "Mogwase, North West, ZA"
         }
-      }
+      },
+      "sourceDescription": "The rufous-cheeked nightjar is a species of nightjar in the family Caprimulgidae. It is an intra-African migrant that breeds in the south of its range. It spends the non-breeding season in eastern Nigeria, Cameroon, southern Chad and Sudan, the Republic of the Congo, the D.R.C. and western Central African Republic. Throughout the year it can be found in Southern Africa. It is a nocturnal species that feeds on flying insects, mainly hunting at dusk and the early night. They can hunt at night thanks to their large eyes that are adept at seeing in the dark. They cannot see in complete darkness and most likely cannot see colours either. The rufous-cheeked nightjar forms monogamous pairs and the egg laying period is from September to November. It looks very similar to other African nightjars and they are frequently misidentified during research and studies.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "29f9d5bbcbd1b9b1",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "19554": {
       "code": "19554",
@@ -17318,7 +17404,8 @@
           "lastSeenAt": "2026-12-31T20:34:00+02:00",
           "lastSeenLocation": "Limpopo, ZA"
         }
-      }
+      },
+      "sourceDescription": "The African barred owlet is a species of small owl in the family Strigidae found in much of southern, central and eastern Africa. The taxon may be four species rather than a single species."
     },
     "19893": {
       "code": "19893",
@@ -17904,7 +17991,7 @@
       "common": "Southern Cassowary",
       "scientific": "Casuarius casuarius",
       "family": null,
-      "description": "The southern cassowary, also known as double-wattled cassowary, Australian cassowary, or two-wattled cassowary, is a large, flightless, mostly black bird, found in Indonesia, Papua New Guinea, and northeastern Australia. It is one of the three living species of cassowary, alongside the dwarf cassowary and the northern cassowary. It is a ratite and therefore related to the emu, ostrich, rhea and kiwi. Southern cassowaries are among the largest birds in the world, only weighing less than ostriches.",
+      "description": "The southern cassowary is a massive, flightless, mostly black ratite found in Indonesia, Papua New Guinea, and northeastern Australia.",
       "globalCount": 920,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Southern%20Cassowary%207071.jpg?width=900",
@@ -17928,7 +18015,11 @@
           "lastSeenAt": "2026-12-31T22:54:00+10:00",
           "lastSeenLocation": "Daintree QLD 4873, Australia"
         }
-      }
+      },
+      "sourceDescription": "The southern cassowary, also known as double-wattled cassowary, Australian cassowary, or two-wattled cassowary, is a large, flightless, mostly black bird, found in Indonesia, Papua New Guinea, and northeastern Australia. It is one of the three living species of cassowary, alongside the dwarf cassowary and the northern cassowary. It is a ratite and therefore related to the emu, ostrich, rhea and kiwi. Southern cassowaries are among the largest birds in the world, only weighing less than ostriches.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "1f403f5a1c72e3a2",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "20504": {
       "code": "20504",
@@ -23092,7 +23183,7 @@
       "common": "Sarus Crane",
       "scientific": "Antigone antigone",
       "family": null,
-      "description": "The sarus crane is a large nonmigratory crane found in parts of the Indian subcontinent, Southeast Asia, and northern Australia. The tallest of the flying birds, standing at a height of up to 1.8 m, they are a conspicuous species of open wetlands in South Asia, seasonally flooded Dipterocarpus forests in Southeast Asia, and Eucalyptus-dominated woodlands and grasslands in Australia.",
+      "description": "The sarus crane is the tallest flying bird in the world, inhabiting open wetlands, flooded forests, and woodlands across the Indian subcontinent, Southeast Asia, and northern Australia.",
       "globalCount": 3691,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarus%20crane%20(Grus%20antigone).jpg?width=900",
@@ -23116,7 +23207,11 @@
           "lastSeenAt": "2026-12-31T23:15:48+07:00",
           "lastSeenLocation": "Buri Ram, TH"
         }
-      }
+      },
+      "sourceDescription": "The sarus crane is a large nonmigratory crane found in parts of the Indian subcontinent, Southeast Asia, and northern Australia. The tallest of the flying birds, standing at a height of up to 1.8 m, they are a conspicuous species of open wetlands in South Asia, seasonally flooded Dipterocarpus forests in Southeast Asia, and Eucalyptus-dominated woodlands and grasslands in Australia.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "313d01724eb275bd",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "508926": {
       "code": "508926",
@@ -23155,7 +23250,7 @@
       "common": "Gray-cowled Wood-Rail",
       "scientific": "Aramides cajaneus",
       "family": null,
-      "description": "The grey-cowled wood rail or grey-necked wood rail is a species of bird in the family Rallidae, the rails. It lives primarily in the forests, mangroves, and swamps of Central and South America. Of the two subspecies, A. c. avicenniae is found in southeastern Brazil, while the nominate is found throughout the portion of the range not occupied by the other subspecies. The species as a whole is usually found at elevations from sea level to 2,000 metres (6,600 ft), although some have been found above that. This bird's large range, along with its significant population, is why it is considered to be least-concern by the International Union for Conservation of Nature (IUCN). In some places, it is occasionally hunted and kept for food.",
+      "description": "The grey-cowled wood-rail is a widespread bird inhabiting forests, mangroves, and swamps across Central and South America.",
       "globalCount": 0,
       "globalCountYear": 2025,
       "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Grey-necked%20Wood%20Rail%20(Aramides%20cajanea)%20(28439453400).jpg?width=900",
@@ -23179,7 +23274,11 @@
           "lastSeenAt": "2026-12-31T22:15:01-03:00",
           "lastSeenLocation": "Aidy Grill, 20100 Punta del Este, Departamento de Maldonado, Uruguay"
         }
-      }
+      },
+      "sourceDescription": "The grey-cowled wood rail or grey-necked wood rail is a species of bird in the family Rallidae, the rails. It lives primarily in the forests, mangroves, and swamps of Central and South America. Of the two subspecies, A. c. avicenniae is found in southeastern Brazil, while the nominate is found throughout the portion of the range not occupied by the other subspecies. The species as a whole is usually found at elevations from sea level to 2,000 metres (6,600 ft), although some have been found above that. This bird's large range, along with its significant population, is why it is considered to be least-concern by the International Union for Conservation of Nature (IUCN). In some places, it is occasionally hunted and kept for food.",
+      "descriptionIsSummary": true,
+      "sourceDescriptionHash": "ee440c7338430ba7",
+      "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
     },
     "517007": {
       "code": "517007",
@@ -23461,7 +23560,8 @@
           "lastSeenAt": "2026-12-31T16:16:17+05:00",
           "lastSeenLocation": "Карабаш, Челябинская обл., Россия"
         }
-      }
+      },
+      "sourceDescription": "The Siberian long-tailed rosefinch is a species of finch of the family Fringillidae. It is found in Japan, Kazakhstan, North Korea, South Korea, and Russia. Its natural habitats are temperate forests, subtropical or tropical moist shrubland, and temperate grassland."
     },
     "558601": {
       "code": "558601",
@@ -23492,7 +23592,8 @@
           "lastSeenAt": "2026-12-31T19:48:03+02:00",
           "lastSeenLocation": "67CC+F2H, Kazungula, Zambia"
         }
-      }
+      },
+      "sourceDescription": "The yellow-fronted canary is a small passerine bird in the finch family. It is sometimes known in aviculture as the green singing finch or the green singer."
     },
     "559064": {
       "code": "559064",
