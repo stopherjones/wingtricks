@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:39:55.203404Z",
+  "updatedAt": "2027-01-02T12:12:37.345Z",
   "regions": [
     {
       "code": "0,3",
@@ -42,10 +42,6 @@
       "name": "15°S, 165°W"
     },
     {
-      "code": "2,1",
-      "name": "15°S, 135°W"
-    },
-    {
       "code": "2,2",
       "name": "15°S, 105°W"
     },
@@ -58,16 +54,16 @@
       "name": "15°S, 45°W"
     },
     {
-      "code": "2,5",
-      "name": "15°S, 15°W"
-    },
-    {
       "code": "2,6",
       "name": "15°S, 15°E"
     },
     {
       "code": "2,7",
       "name": "15°S, 45°E"
+    },
+    {
+      "code": "2,8",
+      "name": "15°S, 75°E"
     },
     {
       "code": "2,9",
@@ -346,11 +342,11 @@
       "lastEnrichmentAttemptAt": "2026-12-26T11:41:20.881Z",
       "enrichedAt": "2026-12-26T11:41:20.881Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-30T21:31:39+09:00",
-      "lastSeenLocation": "Fujikawaguchiko, Yamanashi, JP",
-      "lastSeenLat": 35.50819911,
-      "lastSeenLng": 138.7636642116,
-      "lastSeenRegion": "4,10",
+      "lastSeenAt": "2027-01-01T23:16:07+01:00",
+      "lastSeenLocation": "Niepodległości 02, 05-135 Wieliszew, Polska",
+      "lastSeenLat": 52.4542525188,
+      "lastSeenLng": 20.9658548981,
+      "lastSeenRegion": "4,6",
       "countries": {
         "4,10": {
           "lastSeenAt": "2026-12-30T21:31:39+09:00",
@@ -363,6 +359,10 @@
         "4,5": {
           "lastSeenAt": "2026-12-29T23:49:00+00:00",
           "lastSeenLocation": "Berkshire, UK"
+        },
+        "4,6": {
+          "lastSeenAt": "2027-01-01T23:16:07+01:00",
+          "lastSeenLocation": "Niepodległości 02, 05-135 Wieliszew, Polska"
         }
       },
       "sourceDescription": "The Eurasian coot, also known as the common coot or Australian coot, is a member of the rail and crake bird family, the Rallidae. It is found in Europe, Asia, Australia, New Zealand and parts of North Africa. It has a slaty-black body, a glossy black head and a white bill with a white frontal shield. The sexes are similar in appearance.",
@@ -599,6 +599,37 @@
         }
       },
       "sourceDescription": "The red junglefowl, also known as the Indian red junglefowl, is a species of tropical, galliform bird in the phasianid family, found across much of Southeast Asia and parts of South Asia."
+    },
+    "890": {
+      "code": "890",
+      "common": "Ruffed Grouse",
+      "scientific": "Bonasa umbellus",
+      "family": null,
+      "description": "The ruffed grouse is a medium-sized grouse occurring in forests from the Appalachian Mountains across Canada to Alaska. It is the most widely distributed game bird in North America. It is not migratory. It is the only species in the genus Bonasa. The ruffed grouse is sometimes incorrectly referred to as a \"partridge\", an unrelated phasianid, and occasionally confused with the grey partridge, a bird of open areas rather than woodlands.",
+      "globalCount": 55564,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonasa-umbellus-001edit1.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruffed_grouse",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q19058",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:44.326Z",
+      "enrichedAt": "2027-01-02T12:11:44.326Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T16:09:44-09:00",
+      "lastSeenLocation": "Toboggan Ln, Fairbanks, AK, US",
+      "lastSeenLat": 64.938225,
+      "lastSeenLng": -147.86203055,
+      "lastSeenRegion": "5,1",
+      "countries": {
+        "5,1": {
+          "lastSeenAt": "2027-01-01T16:09:44-09:00",
+          "lastSeenLocation": "Toboggan Ln, Fairbanks, AK, US"
+        }
+      }
     },
     "974": {
       "code": "974",
@@ -866,10 +897,10 @@
       "lastEnrichmentAttemptAt": "2026-12-26T11:40:24.729Z",
       "enrichedAt": "2026-12-26T11:40:24.729Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T19:58:08+02:00",
-      "lastSeenLocation": "Lower Tokai Park, Hout Bay, Western Cape, ZA",
-      "lastSeenLat": -34.0537555,
-      "lastSeenLng": 18.4364166667,
+      "lastSeenAt": "2027-01-01T19:25:00+02:00",
+      "lastSeenLocation": "Hout Bay, Cape Town, South Africa",
+      "lastSeenLat": -34.0423903677,
+      "lastSeenLng": 18.3696627806,
       "lastSeenRegion": "1,6",
       "countries": {
         "2,6": {
@@ -877,8 +908,8 @@
           "lastSeenLocation": "Pilanesberg National Park, South Africa"
         },
         "1,6": {
-          "lastSeenAt": "2026-12-31T19:58:08+02:00",
-          "lastSeenLocation": "Lower Tokai Park, Hout Bay, Western Cape, ZA"
+          "lastSeenAt": "2027-01-01T19:25:00+02:00",
+          "lastSeenLocation": "Hout Bay, Cape Town, South Africa"
         }
       },
       "sourceDescription": "The helmeted guinea fowl is the best known of the guinea fowl bird family, Numididae, and the only member of the genus Numida. It is native to Africa, mainly south of the Sahara, and has been widely introduced, as a domesticated species, into the West Indies, North America, Colombia, Brazil, Australia and Europe.",
@@ -1726,6 +1757,37 @@
       "sourceDescriptionHash": "4ecbd0e619f43e73",
       "summaryUpdatedAt": "2026-12-31T13:04:48.395252Z"
     },
+    "2366": {
+      "code": "2366",
+      "common": "Stork-billed Kingfisher",
+      "scientific": "Pelargopsis capensis",
+      "family": null,
+      "description": "The stork-billed kingfisher, is a tree kingfisher which is widely but sparsely distributed in the tropical Indian subcontinent and Southeast Asia, from India to Indonesia. These kingfishers are large and have a heavy bill. The head is brown and the chin is paler coloured. The sexes are similar in coloration. This is found mostly in streams and ponds in lowland areas with tree cover. This kingfisher is sedentary throughout its range.",
+      "globalCount": 22753,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stork-billed%20Kingfisher%20(Pelargopsis%20capensis)%20(21449693520).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stork-billed_kingfisher",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q862819",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:09.484Z",
+      "enrichedAt": "2027-01-02T12:12:09.484Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T22:26:26+05:30",
+      "lastSeenLocation": "Kottankulangara, Alappuzha, Keralam 688006, India",
+      "lastSeenLat": 9.5212473307,
+      "lastSeenLng": 76.4343409985,
+      "lastSeenRegion": "3,8",
+      "countries": {
+        "3,8": {
+          "lastSeenAt": "2027-01-01T22:26:26+05:30",
+          "lastSeenLocation": "Kottankulangara, Alappuzha, Keralam 688006, India"
+        }
+      }
+    },
     "2413": {
       "code": "2413",
       "common": "Laughing Kookaburra",
@@ -2092,15 +2154,19 @@
       "lastEnrichmentAttemptAt": "2027-01-01T13:38:53.100Z",
       "enrichedAt": "2027-01-01T13:38:53.100Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T18:29:34+03:00",
-      "lastSeenLocation": "2G6Q+RQM, Арба-Мынч, Эфиопия",
-      "lastSeenLat": 6.0120376744,
-      "lastSeenLng": 37.5393591821,
-      "lastSeenRegion": "3,7",
+      "lastSeenAt": "2027-01-01T08:40:53+02:00",
+      "lastSeenLocation": "Kingsburgh, KwaZulu-Natal, ZA",
+      "lastSeenLat": -30.1155055,
+      "lastSeenLng": 30.8521716667,
+      "lastSeenRegion": "1,7",
       "countries": {
         "3,7": {
           "lastSeenAt": "2026-12-31T18:29:34+03:00",
           "lastSeenLocation": "2G6Q+RQM, Арба-Мынч, Эфиопия"
+        },
+        "1,7": {
+          "lastSeenAt": "2027-01-01T08:40:53+02:00",
+          "lastSeenLocation": "Kingsburgh, KwaZulu-Natal, ZA"
         }
       },
       "sourceDescription": "The speckled pigeon, also known as the African rock pigeon or Guinea pigeon, is a pigeon that is a resident breeding bird in much of Africa south of the Sahara. It is a common and widespread species in open habitats over much of its range, although there are sizable gaps in its distribution.",
@@ -2293,15 +2359,15 @@
       "lastEnrichmentAttemptAt": "2026-12-25T12:10:41.218Z",
       "enrichedAt": "2026-12-25T12:10:41.218Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-29T19:09:54+08:00",
-      "lastSeenLocation": "Western Australia, AU",
-      "lastSeenLat": -32.3845294287,
-      "lastSeenLng": 115.8215544246,
+      "lastSeenAt": "2027-01-01T19:36:58+08:00",
+      "lastSeenLocation": "Rosa Glen WA 6285, Australia",
+      "lastSeenLat": -34.005249267,
+      "lastSeenLng": 115.2022410929,
       "lastSeenRegion": "1,9",
       "countries": {
         "1,9": {
-          "lastSeenAt": "2026-12-29T19:09:54+08:00",
-          "lastSeenLocation": "Western Australia, AU"
+          "lastSeenAt": "2027-01-01T19:36:58+08:00",
+          "lastSeenLocation": "Rosa Glen WA 6285, Australia"
         }
       },
       "sourceDescription": "The common bronzewing is a species of medium-sized, heavily built pigeon. Native to Australia and one of the country's most common pigeons, the common bronzewing is able to live in almost any habitat, with the possible exception of very barren areas and dense rainforests. Its advertising call is an extraordinary mournful whooo repeated at metronomic intervals.",
@@ -2716,6 +2782,37 @@
       "sourceDescriptionHash": "71628fae6307e448",
       "summaryUpdatedAt": "2026-12-22T10:26:02.262472Z"
     },
+    "3743": {
+      "code": "3743",
+      "common": "Hadeda Ibis",
+      "scientific": "Bostrychia hagedash",
+      "family": null,
+      "description": "The hadada ibis or hadeda is an ibis native to Sub-Saharan Africa. It is named for its loud three to four note calls uttered in flight especially in the mornings and evenings when they fly out or return to their roost trees. Although not as dependent on water as some ibises, they are found near wetlands and often live in close proximity to humans, foraging in cultivated land and gardens. A medium-sized ibis with stout legs and a typical down-curved bill, the wing coverts are iridescent with a green or purple sheen. They are non-migratory but are known to make nomadic movements in response to rain particularly during droughts. Their ranges in southern Africa have increased with an increase in tree cover and irrigation in human-altered habitats.",
+      "globalCount": 42280,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibis%20hadada%20(Bostrychia%20hagedash)%2C%20parque%20nacional%20de%20Tarangire%2C%20Tanzania%2C%202024-05-24%2C%20DD%2023.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hadada_ibis",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q301777",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:50.527Z",
+      "enrichedAt": "2027-01-02T12:11:50.527Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T19:56:47+02:00",
+      "lastSeenLocation": "Ceres, Western Cape, ZA",
+      "lastSeenLat": -33.2932866667,
+      "lastSeenLng": 19.29857,
+      "lastSeenRegion": "1,6",
+      "countries": {
+        "1,6": {
+          "lastSeenAt": "2027-01-01T19:56:47+02:00",
+          "lastSeenLocation": "Ceres, Western Cape, ZA"
+        }
+      }
+    },
     "3750": {
       "code": "3750",
       "common": "Scarlet Ibis",
@@ -2805,14 +2902,14 @@
       "lastEnrichmentAttemptAt": "2026-12-24T12:25:10.892Z",
       "enrichedAt": "2026-12-24T12:25:10.892Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-30T16:20:30-03:00",
+      "lastSeenAt": "2027-01-01T19:05:09-03:00",
       "lastSeenLocation": "Antarctica (general), AQ",
-      "lastSeenLat": -66.00701945,
-      "lastSeenLng": -65.3413616667,
+      "lastSeenLat": -64.8507109782,
+      "lastSeenLng": -63.3885904526,
       "lastSeenRegion": "0,3",
       "countries": {
         "0,3": {
-          "lastSeenAt": "2026-12-30T16:20:30-03:00",
+          "lastSeenAt": "2027-01-01T19:05:09-03:00",
           "lastSeenLocation": "Antarctica (general), AQ"
         },
         "0,4": {
@@ -2844,10 +2941,10 @@
       "lastEnrichmentAttemptAt": "2026-12-23T12:18:22.152Z",
       "enrichedAt": "2026-12-23T12:18:22.152Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T16:37:29-03:00",
-      "lastSeenLocation": "Southern Ocean, AQ",
-      "lastSeenLat": -63.1935366667,
-      "lastSeenLng": -57.3185366667,
+      "lastSeenAt": "2027-01-01T15:51:26-03:00",
+      "lastSeenLocation": "Antarctica",
+      "lastSeenLat": -63.523395,
+      "lastSeenLng": -57.4023166667,
       "lastSeenRegion": "0,4",
       "countries": {
         "0,10": {
@@ -2859,8 +2956,8 @@
           "lastSeenLocation": "Antarctica"
         },
         "0,4": {
-          "lastSeenAt": "2026-12-31T16:37:29-03:00",
-          "lastSeenLocation": "Southern Ocean, AQ"
+          "lastSeenAt": "2027-01-01T15:51:26-03:00",
+          "lastSeenLocation": "Antarctica"
         }
       },
       "sourceDescription": "The Adélie penguin is a species of penguin common along the entire coast of the Antarctic continent. It is the most widespread penguin species in the Antarctic, and, along with the emperor penguin, is the most southerly distributed of all penguins. It is named after Adélie Land, in turn, named for Adèle Dumont d'Urville, who was married to French explorer Jules Dumont d'Urville, who first discovered this penguin in 1840. Adélie penguins obtain their food by both predation and foraging, with a diet of mainly krill and fish.",
@@ -2957,15 +3054,15 @@
       "lastEnrichmentAttemptAt": "2026-12-23T12:16:56.573Z",
       "enrichedAt": "2026-12-23T12:16:56.573Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-30T20:58:51+11:00",
-      "lastSeenLocation": "Lillico TAS 7310, Australia",
-      "lastSeenLat": -41.1612514394,
-      "lastSeenLng": 146.2864233926,
+      "lastSeenAt": "2027-01-01T22:12:06+11:00",
+      "lastSeenLocation": "Sandy Bay Rd after Lipscombe Av, Sandy Bay TAS 7005, Australia",
+      "lastSeenLat": -42.9081472222,
+      "lastSeenLng": 147.3456444444,
       "lastSeenRegion": "1,10",
       "countries": {
         "1,10": {
-          "lastSeenAt": "2026-12-30T20:58:51+11:00",
-          "lastSeenLocation": "Lillico TAS 7310, Australia"
+          "lastSeenAt": "2027-01-01T22:12:06+11:00",
+          "lastSeenLocation": "Sandy Bay Rd after Lipscombe Av, Sandy Bay TAS 7005, Australia"
         },
         "1,11": {
           "lastSeenAt": "2026-12-25T21:47:08+13:00",
@@ -3140,6 +3237,37 @@
       },
       "sourceDescription": "The dunlin is a small wader in the genus Calidris. The English name is a dialect form of \"dunling\", first recorded in 1531–1532. It derives from dun, \"dull brown\", with the suffix -ling, meaning a person or thing with the given quality."
     },
+    "3862": {
+      "code": "3862",
+      "common": "Semipalmated Sandpiper",
+      "scientific": "Calidris pusilla",
+      "family": null,
+      "description": "The semipalmated sandpiper is a very small shorebird. The genus name is from Ancient Greek kalidris or skalidris, a term used by Aristotle for some grey-coloured waterside birds. The specific pusilla is Latin for \"very small\".",
+      "globalCount": 95902,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Semipalmated%20sandpiper%20at%20JBWR%20(30545).jpg?width=900",
+      "status": "near threatened",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Semipalmated_sandpiper",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q735092",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:48.993Z",
+      "enrichedAt": "2027-01-02T12:11:48.993Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T19:44:27-03:00",
+      "lastSeenLocation": "B7609 Mar Chiquita, Provincia de Buenos Aires, Argentina",
+      "lastSeenLat": -37.7456051,
+      "lastSeenLng": -57.4302929,
+      "lastSeenRegion": "1,4",
+      "countries": {
+        "1,4": {
+          "lastSeenAt": "2027-01-01T19:44:27-03:00",
+          "lastSeenLocation": "B7609 Mar Chiquita, Provincia de Buenos Aires, Argentina"
+        }
+      }
+    },
     "3864": {
       "code": "3864",
       "common": "Least Sandpiper",
@@ -3210,6 +3338,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "e600109e297bc2a0",
       "summaryUpdatedAt": "2026-12-31T13:04:48.395252Z"
+    },
+    "3875": {
+      "code": "3875",
+      "common": "Solitary Sandpiper",
+      "scientific": "Tringa solitaria",
+      "family": null,
+      "description": "The solitary sandpiper is a small shorebird. The genus name Tringa is the Neo-Latin name given to the green sandpiper by Aldrovandus in 1599 based on Ancient Greek trungas, a thrush-sized, white-rumped, tail-bobbing wading bird mentioned by Aristotle. The specific solitaria is Latin for \"solitary\" from solus, \"alone\".",
+      "globalCount": 111356,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tringa%20solitaria%20337150303%20(cropped).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solitary_sandpiper",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q836304",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:32.631Z",
+      "enrichedAt": "2027-01-02T12:12:32.631Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T22:50:00-03:00",
+      "lastSeenLocation": "Vale Encantado, Vila Velha - ES, Brasil",
+      "lastSeenLat": -20.3761776,
+      "lastSeenLng": -40.3433121,
+      "lastSeenRegion": "2,4",
+      "countries": {
+        "2,4": {
+          "lastSeenAt": "2027-01-01T22:50:00-03:00",
+          "lastSeenLocation": "Vale Encantado, Vila Velha - ES, Brasil"
+        }
+      }
     },
     "3878": {
       "code": "3878",
@@ -3381,6 +3540,37 @@
       },
       "sourceDescription": "The lesser yellowlegs is a medium-sized shorebird. It breeds in the boreal forest region of North America, and winters from the south of North America, to the far south of South America."
     },
+    "3898": {
+      "code": "3898",
+      "common": "Far Eastern Curlew",
+      "scientific": "Numenius madagascariensis",
+      "family": null,
+      "description": "The Far Eastern curlew is a large wader most similar in appearance to the long-billed curlew, but slightly larger. It is mostly brown, differentiated from other curlews by its plain, unpatterned brown underwing, and brown rump. It is not only the largest curlew but probably the world's largest sandpiper, at 60–66 cm (24–26 in) in length and 110 cm (43 in) across the wings. The weight is 390–1,350 g (0.86–2.98 lb), which is equalled by the Eurasian curlew; females are on average about 100 g heavier than males. The extremely long bill, at 12.8–20.1 cm (5.0–7.9 in) in length, rivals the bill size of the closely related long-billed curlew as the longest bill for a sandpiper. It overlaps in range with the eastern subspecies of the Eurasian curlew Numenius arquata orientalis, from which it is most easily told by its brown rump and lower back, rather than white.",
+      "globalCount": 11219,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Far%20Eastern%20Curlew%20cairns%20RWD2.jpg?width=900",
+      "status": "endangered",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Far_Eastern_curlew",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q76496",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:28.527Z",
+      "enrichedAt": "2027-01-02T12:11:28.528Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T23:58:00+10:00",
+      "lastSeenLocation": "Brisbane QLD, Australia",
+      "lastSeenLat": -27.5627243378,
+      "lastSeenLng": 153.2850884189,
+      "lastSeenRegion": "2,11",
+      "countries": {
+        "2,11": {
+          "lastSeenAt": "2027-01-01T23:58:00+10:00",
+          "lastSeenLocation": "Brisbane QLD, Australia"
+        }
+      }
+    },
     "3901": {
       "code": "3901",
       "common": "Eurasian Whimbrel",
@@ -3538,11 +3728,11 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:38:45.166Z",
       "enrichedAt": "2026-12-22T08:38:45.166Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-23T16:55:02-03:00",
-      "lastSeenLocation": "Cayenne, GF",
-      "lastSeenLat": 4.9394666667,
-      "lastSeenLng": -52.3332716667,
-      "lastSeenRegion": "3,4",
+      "lastSeenAt": "2027-01-01T19:16:41+00:00",
+      "lastSeenLocation": "Puertito de Güímar (T), 38508 Puertito de Güímar, Santa Cruz de Tenerife, España",
+      "lastSeenLat": 28.2958077778,
+      "lastSeenLng": -16.3732641667,
+      "lastSeenRegion": "3,5",
       "countries": {
         "2,4": {
           "lastSeenAt": "2026-12-21T20:51:56-03:00",
@@ -3551,6 +3741,10 @@
         "3,4": {
           "lastSeenAt": "2026-12-23T16:55:02-03:00",
           "lastSeenLocation": "Cayenne, GF"
+        },
+        "3,5": {
+          "lastSeenAt": "2027-01-01T19:16:41+00:00",
+          "lastSeenLocation": "Puertito de Güímar (T), 38508 Puertito de Güímar, Santa Cruz de Tenerife, España"
         }
       },
       "sourceDescription": "The ruddy turnstone is a small cosmopolitan wading bird, one of two species of turnstone in the genus Arenaria."
@@ -3622,6 +3816,37 @@
         }
       },
       "sourceDescription": "The red-necked phalarope, also known as the northern phalarope and hyperborean phalarope, is a small wader. This phalarope breeds in the Arctic regions of North America and Eurasia. It is migratory, and, unusually for a wader, winters at sea on tropical oceans."
+    },
+    "3978": {
+      "code": "3978",
+      "common": "Common Sandpiper",
+      "scientific": "Actitis hypoleucos",
+      "family": null,
+      "description": "The common sandpiper is a small Palearctic wader. This bird and its American sister species, the spotted sandpiper, make up the genus Actitis. They are parapatric and replace each other geographically; stray birds of either species may settle down with breeders of the other and hybridize. Hybridization has also been reported between the common sandpiper and the green sandpiper, a member of the closely related genus Tringa.",
+      "globalCount": 203621,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Common%20sandpiper%20lake%20geneva-4.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_sandpiper",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q18850",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:52.025Z",
+      "enrichedAt": "2027-01-02T12:11:52.025Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T19:18:07+08:00",
+      "lastSeenLocation": "Western Australia, AU",
+      "lastSeenLat": -31.543739012,
+      "lastSeenLng": 116.5404189394,
+      "lastSeenRegion": "1,9",
+      "countries": {
+        "1,9": {
+          "lastSeenAt": "2027-01-01T19:18:07+08:00",
+          "lastSeenLocation": "Western Australia, AU"
+        }
+      }
     },
     "3999": {
       "code": "3999",
@@ -3881,15 +4106,19 @@
       "lastEnrichmentAttemptAt": "2026-12-25T12:11:22.554Z",
       "enrichedAt": "2026-12-25T12:11:22.554Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-24T14:16:17-04:00",
-      "lastSeenLocation": "Antarctica (general), AQ",
-      "lastSeenLat": -61.1031028333,
-      "lastSeenLng": -54.8717083333,
-      "lastSeenRegion": "0,4",
+      "lastSeenAt": "2027-01-01T21:59:01-03:00",
+      "lastSeenLocation": "Antarctica",
+      "lastSeenLat": -63.3403449681,
+      "lastSeenLng": -60.405703336,
+      "lastSeenRegion": "0,3",
       "countries": {
         "0,4": {
           "lastSeenAt": "2026-12-24T14:16:17-04:00",
           "lastSeenLocation": "Antarctica (general), AQ"
+        },
+        "0,3": {
+          "lastSeenAt": "2027-01-01T21:59:01-03:00",
+          "lastSeenLocation": "Antarctica"
         }
       },
       "sourceDescription": "The pintado petrel, also called the Cape petrel, or Cape fulmar, is a common seabird of the Southern Ocean from the family Procellariidae. It is the only member of the genus Daption, and is allied to the fulmarine petrels and the giant petrels. It is an abundant seabird, with an estimated population of around 2 million.",
@@ -4421,6 +4650,37 @@
       "sourceDescriptionHash": "cce54521270157c3",
       "summaryUpdatedAt": "2026-12-31T13:04:48.395252Z"
     },
+    "4292": {
+      "code": "4292",
+      "common": "Spotted Shag",
+      "scientific": "Phalacrocorax punctatus",
+      "family": null,
+      "description": "The spotted shag or pārekareka is a species of cormorant endemic to New Zealand. Though originally classified as Phalacrocorax punctatus, it is sufficiently different in appearance from typical members of that genus that for a time it was placed in a separate genus, Stictocarbo, along with a similar species, the Pitt shag. Subsequent genetic studies show that the spotted shag's lineage is nested within the typical shags.",
+      "globalCount": 3028,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spotted%20Shag.%20NZ%20(Phalacrocorax%20punctatus).%20(29350774683).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spotted_shag",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q27074616",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:29.825Z",
+      "enrichedAt": "2027-01-02T12:12:29.825Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T21:19:03+13:00",
+      "lastSeenLocation": "Waterfront Rd, Oamaru, Otago, NZ",
+      "lastSeenLat": -45.1094278333,
+      "lastSeenLng": 170.977325,
+      "lastSeenRegion": "1,11",
+      "countries": {
+        "1,11": {
+          "lastSeenAt": "2027-01-01T21:19:03+13:00",
+          "lastSeenLocation": "Waterfront Rd, Oamaru, Otago, NZ"
+        }
+      }
+    },
     "4304": {
       "code": "4304",
       "common": "Pied Cormorant",
@@ -4455,6 +4715,68 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "db13e753b19609b0",
       "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
+    },
+    "4314": {
+      "code": "4314",
+      "common": "White-tailed Tropicbird",
+      "scientific": "Phaethon lepturus",
+      "family": null,
+      "description": "The white-tailed tropicbird or yellow-billed tropicbird is a tropicbird. It is the smallest of three closely related seabirds of the tropical oceans and smallest member of the order Phaethontiformes. It is found in the tropical Atlantic, western Pacific and Indian Oceans. It also breeds on some Caribbean islands, and a few pairs have started nesting recently on Little Tobago, joining the red-billed tropicbird colony. In addition to the tropical Atlantic, it nests as far north as Bermuda, where it is locally called a \"longtail\".",
+      "globalCount": 7350,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Phaethon%20lepturus%2C%20Seychelles.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White-tailed_tropicbird",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q528117",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:36.314Z",
+      "enrichedAt": "2027-01-02T12:11:36.314Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T23:46:06+09:00",
+      "lastSeenLocation": "Palau, PW",
+      "lastSeenLat": 7.33549286,
+      "lastSeenLng": 134.4613363265,
+      "lastSeenRegion": "3,10",
+      "countries": {
+        "3,10": {
+          "lastSeenAt": "2027-01-01T23:46:06+09:00",
+          "lastSeenLocation": "Palau, PW"
+        }
+      }
+    },
+    "4317": {
+      "code": "4317",
+      "common": "Red-billed Tropicbird",
+      "scientific": "Phaethon aethereus",
+      "family": null,
+      "description": "The red-billed tropicbird is a tropicbird, one of three closely related species of seabird of tropical oceans. Superficially resembling a tern in appearance, it has mostly white plumage with some black markings on the wings and back, a black mask and, as its common name suggests, a red bill. Most adults have tail streamers that are about two times their body length, with those in males being generally longer than those in females. The red-billed tropicbird itself has three subspecies recognized, including the nominate. The subspecies mesonauta is distinguished from the nominate by the rosy tinge of its fresh plumage, and the subspecies indicus can be differentiated by its smaller size, more restricted mask, and more orange bill. This species ranges across the tropical Atlantic, eastern Pacific, and Indian Oceans. The nominate is found in the southern Atlantic Ocean, the subspecies indicus in the waters off of the Middle East and in the Indian Ocean, and the subspecies mesonauta in the eastern portions of both the Atlantic and the Pacific Oceans and in the Caribbean. It was one of the many species described by Carl Linnaeus in his 1758 10th edition of Systema Naturae.",
+      "globalCount": 2681,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20180811-Red-billed%20tropicbird%20at%20Plaza%20Sur%20(0374).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red-billed_tropicbird",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q686600",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:55.160Z",
+      "enrichedAt": "2027-01-02T12:11:55.160Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T13:32:41-06:00",
+      "lastSeenLocation": "Galapagos, EC",
+      "lastSeenLat": -0.4247083333,
+      "lastSeenLng": -90.3764033333,
+      "lastSeenRegion": "2,2",
+      "countries": {
+        "2,2": {
+          "lastSeenAt": "2027-01-01T13:32:41-06:00",
+          "lastSeenLocation": "Galapagos, EC"
+        }
+      }
     },
     "4327": {
       "code": "4327",
@@ -4617,15 +4939,15 @@
       "lastEnrichmentAttemptAt": "2027-01-01T13:38:59.501Z",
       "enrichedAt": "2027-01-01T13:38:59.501Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T18:36:53-03:30",
-      "lastSeenLocation": "Park St, Corner Brook, NL, CA",
-      "lastSeenLat": 48.952305,
-      "lastSeenLng": -57.9459783333,
+      "lastSeenAt": "2027-01-01T23:50:33-03:30",
+      "lastSeenLocation": "Blanchards Rd, Woody Point, Bonne Bay, NL, CA",
+      "lastSeenLat": 49.5052471541,
+      "lastSeenLng": -57.9138240871,
       "lastSeenRegion": "4,4",
       "countries": {
         "4,4": {
-          "lastSeenAt": "2026-12-31T18:36:53-03:30",
-          "lastSeenLocation": "Park St, Corner Brook, NL, CA"
+          "lastSeenAt": "2027-01-01T23:50:33-03:30",
+          "lastSeenLocation": "Blanchards Rd, Woody Point, Bonne Bay, NL, CA"
         }
       },
       "sourceDescription": "The Iceland gull is a medium-sized gull that breeds in the Arctic regions of Canada and Greenland, but not in Iceland, where it is only seen during winter. The genus name is from Latin larus, which appears to have referred to a gull or other large seabird. The specific name glaucoides denotes its resemblance to Larus glaucus, a synonym of Larus hyperboreus, the glaucous gull; -oides is Ancient Greek and means \"resembling\".",
@@ -4722,11 +5044,11 @@
       "lastEnrichmentAttemptAt": "2026-12-29T13:30:41.405Z",
       "enrichedAt": "2026-12-29T13:30:41.405Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T21:06:17-03:00",
-      "lastSeenLocation": "AQ",
-      "lastSeenLat": -67.5103,
-      "lastSeenLng": -67.8864366667,
-      "lastSeenRegion": "0,3",
+      "lastSeenAt": "2027-01-01T17:59:29-03:00",
+      "lastSeenLocation": "Antarctica",
+      "lastSeenLat": -62.9312130777,
+      "lastSeenLng": -59.1006976739,
+      "lastSeenRegion": "0,4",
       "countries": {
         "1,3": {
           "lastSeenAt": "2026-12-28T21:28:31-03:00",
@@ -4735,6 +5057,10 @@
         "0,3": {
           "lastSeenAt": "2026-12-31T21:06:17-03:00",
           "lastSeenLocation": "AQ"
+        },
+        "0,4": {
+          "lastSeenAt": "2027-01-01T17:59:29-03:00",
+          "lastSeenLocation": "Antarctica"
         }
       },
       "sourceDescription": "The  kelp gull, also known as the Dominican gull, is a gull that breeds on coasts and islands through much of the Southern Hemisphere. The nominate L. d. dominicanus is the subspecies found around South America, parts of Australia, and New Zealand. L. d. vetula is a subspecies occurring around Southern Africa.",
@@ -4937,15 +5263,15 @@
       "lastEnrichmentAttemptAt": "2026-12-22T10:24:04.952Z",
       "enrichedAt": "2026-12-22T10:24:04.952Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-27T16:05:19-03:00",
+      "lastSeenAt": "2027-01-01T17:10:16-03:00",
       "lastSeenLocation": "Antarctica (general), AQ",
-      "lastSeenLat": -63.80677,
-      "lastSeenLng": -57.3592383333,
-      "lastSeenRegion": "0,4",
+      "lastSeenLat": -67.8088533333,
+      "lastSeenLng": -67.297645,
+      "lastSeenRegion": "0,3",
       "countries": {
         "0,3": {
-          "lastSeenAt": "2026-12-21T15:44:00-03:00",
-          "lastSeenLocation": "Antarctica"
+          "lastSeenAt": "2027-01-01T17:10:16-03:00",
+          "lastSeenLocation": "Antarctica (general), AQ"
         },
         "0,4": {
           "lastSeenAt": "2026-12-27T16:05:19-03:00",
@@ -5271,6 +5597,37 @@
       },
       "sourceDescription": "The Pacific loon or Pacific diver is a medium-sized member of the loon, or diver, family."
     },
+    "4626": {
+      "code": "4626",
+      "common": "Common Loon",
+      "scientific": "Gavia immer",
+      "family": null,
+      "description": "The common loon or great northern diver is a large member of the loon, or diver, family of birds. Breeding adults have a plumage that includes a broad black head and neck with a greenish, purplish, or bluish sheen, blackish or blackish-grey upperparts, and pure white underparts except some black on the undertail coverts and vent. Non-breeding adults are brownish with a dark neck and head marked with dark grey-brown. Their upperparts are dark brownish-grey with an unclear pattern of squares on the shoulders, and the underparts, lower face, chin, and throat are whitish. The sexes look alike, though males are significantly heavier than females. During the breeding season, loons live on lakes and other waterways in Canada, the northern United States, and southern parts of Greenland and Iceland. Small numbers breed on Svalbard and sporadically elsewhere in Arctic Eurasia. Common loons winter on both coasts of North America as far north as Newfoundland and Alaska, and as far south as Mexico, as well as on the Atlantic coast of Europe.",
+      "globalCount": 263514,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gavia%20immer%20-Minocqua%2C%20Wisconsin%2C%20USA%20-swimming-8.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_loon",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q190342",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:12.914Z",
+      "enrichedAt": "2027-01-02T12:12:12.914Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T22:28:25-07:00",
+      "lastSeenLocation": "British Columbia, CA",
+      "lastSeenLat": 49.617612728,
+      "lastSeenLng": -124.0965449255,
+      "lastSeenRegion": "4,1",
+      "countries": {
+        "4,1": {
+          "lastSeenAt": "2027-01-01T22:28:25-07:00",
+          "lastSeenLocation": "British Columbia, CA"
+        }
+      }
+    },
     "4631": {
       "code": "4631",
       "common": "Magnificent Frigatebird",
@@ -5395,6 +5752,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "535f423dcad08ff6",
       "summaryUpdatedAt": "2026-12-22T10:26:02.262472Z"
+    },
+    "4657": {
+      "code": "4657",
+      "common": "Gyrfalcon",
+      "scientific": "Falco rusticolus",
+      "family": null,
+      "description": "The gyrfalcon, also abbreviated as gyr, is a bird of prey and the largest species in the falcon family, Falconidae. A high-latitude species, the gyrfalcon breeds on the Arctic coasts and tundra, the islands of northern North America and Siberia, where it is mainly a resident species. Some gyrfalcons disperse more widely after the breeding season or in winter, and individual vagrancy can take birds for long distances. Its plumage varies with location, with birds being coloured from all-white to dark grey-brown. These colour variations are called morphs. Like other falcons, it shows sexual dimorphism, with the female much larger than the male.",
+      "globalCount": 0,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Falco%20rusticolus%20white%20cropped.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gyrfalcon",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q177688",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:19.588Z",
+      "enrichedAt": "2027-01-02T12:12:19.588Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T15:47:43+12:00",
+      "lastSeenLocation": "Elizovskiy rayon, RU-KQ, RU",
+      "lastSeenLat": 52.9421598361,
+      "lastSeenLng": 158.6847278096,
+      "lastSeenRegion": "4,11",
+      "countries": {
+        "4,11": {
+          "lastSeenAt": "2027-01-01T15:47:43+12:00",
+          "lastSeenLocation": "Elizovskiy rayon, RU-KQ, RU"
+        }
+      }
     },
     "4663": {
       "code": "4663",
@@ -5549,15 +5937,15 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:37:47.629Z",
       "enrichedAt": "2026-12-22T08:37:47.629Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-29T22:08:47-03:00",
-      "lastSeenLocation": "Rio Acima, MG, BR",
-      "lastSeenLat": -20.0978266277,
-      "lastSeenLng": -43.7713329696,
-      "lastSeenRegion": "2,4",
+      "lastSeenAt": "2027-01-01T22:30:02-06:00",
+      "lastSeenLocation": "48461 Jal., México",
+      "lastSeenLat": 20.1067383689,
+      "lastSeenLng": -105.3068304062,
+      "lastSeenRegion": "3,2",
       "countries": {
         "3,2": {
-          "lastSeenAt": "2026-12-21T22:05:46-07:00",
-          "lastSeenLocation": "MX"
+          "lastSeenAt": "2027-01-01T22:30:02-06:00",
+          "lastSeenLocation": "48461 Jal., México"
         },
         "1,4": {
           "lastSeenAt": "2026-12-24T19:49:03-03:00",
@@ -5776,11 +6164,11 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:40:15.211Z",
       "enrichedAt": "2026-12-22T08:40:15.211Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-27T23:12:46-05:00",
-      "lastSeenLocation": "Cochran Blvd, Port Charlotte, FL, US",
-      "lastSeenLat": 27.0158954813,
-      "lastSeenLng": -82.1349000118,
-      "lastSeenRegion": "3,3",
+      "lastSeenAt": "2027-01-01T22:32:20-05:00",
+      "lastSeenLocation": "Pigeon Forge",
+      "lastSeenLat": 35.8018264771,
+      "lastSeenLng": -83.5361938477,
+      "lastSeenRegion": "4,3",
       "countries": {
         "4,1": {
           "lastSeenAt": "2026-12-21T17:05:21-08:00",
@@ -5789,6 +6177,10 @@
         "3,3": {
           "lastSeenAt": "2026-12-27T23:12:46-05:00",
           "lastSeenLocation": "Cochran Blvd, Port Charlotte, FL, US"
+        },
+        "4,3": {
+          "lastSeenAt": "2027-01-01T22:32:20-05:00",
+          "lastSeenLocation": "Pigeon Forge"
         }
       },
       "sourceDescription": "The killdeer is a large plover found in the Americas. Its shrill, two-syllable call is often heard, sounding like \"kill deer\". It was described and given its current scientific name in 1758 by Carl Linnaeus in the 10th edition of his Systema Naturae. Three subspecies are described. Its upperparts are mostly brown with rufous fringes, the head has patches of white and black, and two black bands cross the breast. The belly and the rest of the breast are white. The nominate subspecies breeds from southeastern Alaska and southern Canada to Mexico. It is seen year-round in the southern half of its breeding range; the subspecies C. v. ternominatus is resident in the West Indies, and C. v. peruvianus inhabits Peru and surrounding South American countries throughout the year. North American breeders winter from their resident range south to Central America, the West Indies, and the northernmost portions of South America.",
@@ -6134,11 +6526,11 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:40:04.795Z",
       "enrichedAt": "2026-12-22T08:40:04.795Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T20:19:07-03:00",
-      "lastSeenLocation": "Natales, Magallanes and Antartica Chilena Region, CL",
-      "lastSeenLat": -51.6935116667,
-      "lastSeenLng": -72.5342333333,
-      "lastSeenRegion": "1,3",
+      "lastSeenAt": "2027-01-01T19:27:39-03:00",
+      "lastSeenLocation": "QJHP+VP, Puerto Ruiz, Entre Ríos, Argentina",
+      "lastSeenLat": -33.2226500636,
+      "lastSeenLng": -59.3635410815,
+      "lastSeenRegion": "1,4",
       "countries": {
         "3,3": {
           "lastSeenAt": "2026-12-21T17:35:47-05:00",
@@ -6151,6 +6543,10 @@
         "2,4": {
           "lastSeenAt": "2026-12-28T20:21:17-03:00",
           "lastSeenLocation": "Avenida José Gasparelli, Dracena, SP, BR"
+        },
+        "1,4": {
+          "lastSeenAt": "2027-01-01T19:27:39-03:00",
+          "lastSeenLocation": "QJHP+VP, Puerto Ruiz, Entre Ríos, Argentina"
         }
       },
       "sourceDescription": "The southern lapwing, commonly called quero-quero in Brazil, or tero in Argentina and Uruguay, tero-tero in Paraguay, and queltehue in Chile is a wader in the order Charadriiformes. It is a common and widespread resident throughout South America, except in densely forested regions, the higher parts of the Andes, and the arid coast of a large part of western South America. This bird is particularly common in the basin of the Río de la Plata. It has also been spreading through Central America in recent years. It reached Trinidad in 1961, Tobago in 1974, and has rapidly increased on both islands, sporadically making its way North to Barbados where one pair mated, nested, and produced chicks in 2007.",
@@ -6248,15 +6644,19 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:37:25.235Z",
       "enrichedAt": "2026-12-22T08:37:25.235Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-27T17:17:07-10:00",
-      "lastSeenLocation": "Ayres Ave + Cadet Sheridan Rd, Schofield Barracks, HI 96857, USA",
-      "lastSeenLat": 21.4967583333,
-      "lastSeenLng": -158.0639444444,
-      "lastSeenRegion": "3,0",
+      "lastSeenAt": "2027-01-01T23:57:00+10:00",
+      "lastSeenLocation": "Brisbane QLD, Australia",
+      "lastSeenLat": -27.5635396987,
+      "lastSeenLng": 153.2850132415,
+      "lastSeenRegion": "2,11",
       "countries": {
         "3,0": {
           "lastSeenAt": "2026-12-27T17:17:07-10:00",
           "lastSeenLocation": "Ayres Ave + Cadet Sheridan Rd, Schofield Barracks, HI 96857, USA"
+        },
+        "2,11": {
+          "lastSeenAt": "2027-01-01T23:57:00+10:00",
+          "lastSeenLocation": "Brisbane QLD, Australia"
         }
       },
       "sourceDescription": "The Pacific golden plover is a migratory shorebird that breeds during summer in Alaska and Siberia. During nonbreeding season, this medium-sized plover migrates widely across the Pacific."
@@ -6504,11 +6904,11 @@
       "lastEnrichmentAttemptAt": "2026-12-22T10:24:23.900Z",
       "enrichedAt": "2026-12-22T10:24:23.900Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-28T23:51:22+01:00",
-      "lastSeenLocation": "Josef-Hölzer-Straße, Eltville am Rhein, Hessen, DE",
-      "lastSeenLat": 50.0227305,
-      "lastSeenLng": 8.118175,
-      "lastSeenRegion": "4,6",
+      "lastSeenAt": "2027-01-01T21:37:00+09:00",
+      "lastSeenLocation": "Japan",
+      "lastSeenLat": 34.5114339211,
+      "lastSeenLng": 135.5394592481,
+      "lastSeenRegion": "4,10",
       "countries": {
         "3,7": {
           "lastSeenAt": "2026-12-21T17:32:26+03:00",
@@ -6517,6 +6917,10 @@
         "4,6": {
           "lastSeenAt": "2026-12-28T23:51:22+01:00",
           "lastSeenLocation": "Josef-Hölzer-Straße, Eltville am Rhein, Hessen, DE"
+        },
+        "4,10": {
+          "lastSeenAt": "2027-01-01T21:37:00+09:00",
+          "lastSeenLocation": "Japan"
         }
       },
       "sourceDescription": "The grey heron is a long-legged wading bird of the heron family, Ardeidae, native throughout Europe, Asia, and most of Africa. It is resident in much of its range, but some populations from the more northern parts migrate southwards in autumn. A bird of wetland areas, it can be seen around lakes, rivers, ponds, marshes and on the sea coast. It feeds mostly on aquatic creatures which it catches after standing stationary beside or in the water, or stalking its prey through the shallows.",
@@ -6625,15 +7029,19 @@
       "lastEnrichmentAttemptAt": "2027-01-01T13:38:36.973Z",
       "enrichedAt": "2027-01-01T13:38:36.973Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T23:46:26+02:00",
-      "lastSeenLocation": "Mossel Bay, Western Cape, ZA",
-      "lastSeenLat": -34.064850156,
-      "lastSeenLng": 21.9452790214,
-      "lastSeenRegion": "1,6",
+      "lastSeenAt": "2027-01-01T21:05:00+03:00",
+      "lastSeenLocation": "Narok West, KE-NR, KE",
+      "lastSeenLat": -1.5084831492,
+      "lastSeenLng": 35.3576789853,
+      "lastSeenRegion": "2,7",
       "countries": {
         "1,6": {
           "lastSeenAt": "2026-12-31T23:46:26+02:00",
           "lastSeenLocation": "Mossel Bay, Western Cape, ZA"
+        },
+        "2,7": {
+          "lastSeenAt": "2027-01-01T21:05:00+03:00",
+          "lastSeenLocation": "Narok West, KE-NR, KE"
         }
       },
       "sourceDescription": "The black-headed heron is a wading bird of the heron family Ardeidae, common throughout much of sub-Saharan Africa and Madagascar. It is mainly resident, but some west African birds move further north in the rainy season."
@@ -6846,19 +7254,19 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:38:36.558Z",
       "enrichedAt": "2026-12-22T08:38:36.558Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T19:13:14-06:00",
-      "lastSeenLocation": "San Cristobal",
-      "lastSeenLat": -0.8987116814,
-      "lastSeenLng": -89.6095123291,
-      "lastSeenRegion": "2,3",
+      "lastSeenAt": "2027-01-01T21:58:27-04:00",
+      "lastSeenLocation": "Bayahíbe, Yuma, DO",
+      "lastSeenLat": 18.3454692744,
+      "lastSeenLng": -68.8240311584,
+      "lastSeenRegion": "3,3",
       "countries": {
         "3,2": {
           "lastSeenAt": "2026-12-28T21:02:50-06:00",
           "lastSeenLocation": "Puerto Vallarta, Jal., MX"
         },
         "3,3": {
-          "lastSeenAt": "2026-12-23T23:23:19-05:00",
-          "lastSeenLocation": "Paradise Island, Nassau, BS"
+          "lastSeenAt": "2027-01-01T21:58:27-04:00",
+          "lastSeenLocation": "Bayahíbe, Yuma, DO"
         },
         "2,3": {
           "lastSeenAt": "2026-12-31T19:13:14-06:00",
@@ -7288,15 +7696,19 @@
       "lastEnrichmentAttemptAt": "2027-01-01T13:39:30.300Z",
       "enrichedAt": "2027-01-01T13:39:30.300Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T20:55:18-06:00",
-      "lastSeenLocation": "Mountain View Rd, Whitehouse, TX, US",
-      "lastSeenLat": 32.1878388161,
-      "lastSeenLng": -95.2398107953,
-      "lastSeenRegion": "4,2",
+      "lastSeenAt": "2027-01-01T21:40:00-05:00",
+      "lastSeenLocation": "Blackwater National Wildlife Refuge Visitor Center, 2145 Key Wallace Dr, Church Creek, MD 21622, USA",
+      "lastSeenLat": 38.4447957,
+      "lastSeenLng": -76.1194689,
+      "lastSeenRegion": "4,3",
       "countries": {
         "4,2": {
           "lastSeenAt": "2026-12-31T20:55:18-06:00",
           "lastSeenLocation": "Mountain View Rd, Whitehouse, TX, US"
+        },
+        "4,3": {
+          "lastSeenAt": "2027-01-01T21:40:00-05:00",
+          "lastSeenLocation": "Blackwater National Wildlife Refuge Visitor Center, 2145 Key Wallace Dr, Church Creek, MD 21622, USA"
         }
       },
       "sourceDescription": "The red-shouldered hawk is a medium-sized buteo. Its breeding range spans eastern North America, along the coast of California and northern to northeastern-central Mexico. It is a permanent resident throughout most of its range, though northern birds do migrate, mostly to central Mexico. The main conservation threat to the widespread species is deforestation.",
@@ -7339,6 +7751,37 @@
       "sourceDescriptionHash": "ff5213562f1738b7",
       "summaryUpdatedAt": "2026-12-22T08:40:34.156972Z"
     },
+    "5225": {
+      "code": "5225",
+      "common": "Upland Buzzard",
+      "scientific": "Buteo hemilasius",
+      "family": null,
+      "description": "The upland buzzard is a species of bird of prey in the family Accipitridae. The largest species of the Buteo genus, this buzzard lives in mountainous grassy and rocky areas in areas of Central Asia, northern South Asia and East Asia from Kazakhstan to Korea. The upland buzzard is migratory but typically covers a short distance apparently to avoid snow cover that may hamper prey capture. This species primarily subsists on small mammals but does not shun alternate prey from small to large birds and insects. This little-known raptor has a large range, and though generally uncommon, it is not thought to be rare or declining as a species. As a result, it is classified as least concern by the IUCN.",
+      "globalCount": 3328,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Buteo%20hemilasius%20from%20iNaturalist%20photo%20252919535.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Upland_buzzard",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q852194",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:41.110Z",
+      "enrichedAt": "2027-01-02T12:11:41.110Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T22:17:57+08:00",
+      "lastSeenLocation": "西青区, 天津市, CN",
+      "lastSeenLat": 39.0152285499,
+      "lastSeenLng": 117.16809115,
+      "lastSeenRegion": "4,9",
+      "countries": {
+        "4,9": {
+          "lastSeenAt": "2027-01-01T22:17:57+08:00",
+          "lastSeenLocation": "西青区, 天津市, CN"
+        }
+      }
+    },
     "5227": {
       "code": "5227",
       "common": "Broad-winged Hawk",
@@ -7372,6 +7815,68 @@
         "3,3": {
           "lastSeenAt": "2026-12-31T21:52:19-06:00",
           "lastSeenLocation": "P3G8+3G, Provincia de Cartago, El Guarco, Costa Rica"
+        }
+      }
+    },
+    "5240": {
+      "code": "5240",
+      "common": "Black-chested Snake-Eagle",
+      "scientific": "Circaetus pectoralis",
+      "family": null,
+      "description": "The black-chested snake eagle or black-breasted snake eagle is a large African bird of prey of the family Accipitridae. It resembles other snake eagles and was formerly considered conspecific with the short-toed and Beaudouin's snake eagles, to which it is closely related.",
+      "globalCount": 3200,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Black-chested%20snake%20eagle%20(Circaetus%20pectoralis)%20at%20Pilanesberg%20National%20Park%2C%20South%20Africa.%20(29993452207).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Black-chested_snake_eagle",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q264142",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:01.791Z",
+      "enrichedAt": "2027-01-02T12:12:01.791Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T18:56:03+03:00",
+      "lastSeenLocation": "Bariadi, Serengeti National Park, TZ-SI, TZ",
+      "lastSeenLat": -2.55658,
+      "lastSeenLng": 35.1005638333,
+      "lastSeenRegion": "2,7",
+      "countries": {
+        "2,7": {
+          "lastSeenAt": "2027-01-01T18:56:03+03:00",
+          "lastSeenLocation": "Bariadi, Serengeti National Park, TZ-SI, TZ"
+        }
+      }
+    },
+    "5267": {
+      "code": "5267",
+      "common": "Red Kite",
+      "scientific": "Milvus milvus",
+      "family": null,
+      "description": "The red kite is a bird of prey in the family Accipitridae, which also includes many other diurnal raptors such as eagles, buzzards, and harriers. The species currently breeds only in Europe, though it formerly also bred in West Asia and Northwest Africa. Historically, it was only resident in the milder parts of its range in Western Europe and Northwestern Africa, whereas all or most red kites in Northern mainland Europe wintered to the south and west, some also reaching western Asia, but an increasing number of northern birds now remain in that region year-round. Vagrants have reached north to Finland and south to Israel, Libya and the Gambia.",
+      "globalCount": 145195,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Milvus%20milvus%20Jura.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_kite",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q156250",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:39.523Z",
+      "enrichedAt": "2027-01-02T12:11:39.523Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T23:46:00+01:00",
+      "lastSeenLocation": "Guadalajara, España",
+      "lastSeenLat": 40.7129178393,
+      "lastSeenLng": -3.42896695,
+      "lastSeenRegion": "4,5",
+      "countries": {
+        "4,5": {
+          "lastSeenAt": "2027-01-01T23:46:00+01:00",
+          "lastSeenLocation": "Guadalajara, España"
         }
       }
     },
@@ -7477,6 +7982,37 @@
         }
       },
       "sourceDescription": "The swallow-tailed kite is a pernine raptor which breeds from the southeastern United States to eastern Peru and northern Argentina. It is the only species in the genus Elanoides. Most North and Central American breeders winter in South America where the species is resident year round."
+    },
+    "5304": {
+      "code": "5304",
+      "common": "Steller's Sea-Eagle",
+      "scientific": "Haliaeetus pelagicus",
+      "family": null,
+      "description": "Steller's sea eagle, also known as the Pacific sea eagle or white-shouldered eagle, is a very large diurnal bird of prey in the family Accipitridae. It was described first by Peter Simon Pallas in 1811. No subspecies are recognized. A sturdy eagle, it has dark brown plumage with white wings and tail, a yellow beak, and yellow talons. Typically, it is the heaviest eagle in the world, at about 5 to 10 kg, but in some other standard measurements, may be smaller than the harpy eagle and the Philippine eagle. Steller's sea eagle females are bigger than males, as in other raptors.",
+      "globalCount": 1384,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Haliaeetus%20pelagicus%20(Rausu%2C%20Japan).jpg?width=900",
+      "status": "vulnerable",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Steller's_sea_eagle",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q269896",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:42.635Z",
+      "enrichedAt": "2027-01-02T12:11:42.635Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T15:54:00+12:00",
+      "lastSeenLocation": "Elizovskiy rayon, RU-KQ, RU",
+      "lastSeenLat": 52.8251650927,
+      "lastSeenLng": 158.6260304865,
+      "lastSeenRegion": "4,11",
+      "countries": {
+        "4,11": {
+          "lastSeenAt": "2027-01-01T15:54:00+12:00",
+          "lastSeenLocation": "Elizovskiy rayon, RU-KQ, RU"
+        }
+      }
     },
     "5305": {
       "code": "5305",
@@ -8381,11 +8917,11 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:40:09.522Z",
       "enrichedAt": "2026-12-22T08:40:09.522Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T15:50:17+02:00",
-      "lastSeenLocation": "Ravintola After Sail 714, Naantali, Varsinais-Suomi, FI",
-      "lastSeenLat": 60.4698546456,
-      "lastSeenLng": 22.0157373229,
-      "lastSeenRegion": "5,6",
+      "lastSeenAt": "2027-01-01T22:25:00+01:00",
+      "lastSeenLocation": "Čunovo, Slovensko",
+      "lastSeenLat": 48.0383993049,
+      "lastSeenLng": 17.2016337141,
+      "lastSeenRegion": "4,6",
       "countries": {
         "4,3": {
           "lastSeenAt": "2026-12-24T18:18:46-05:00",
@@ -8414,6 +8950,10 @@
         "4,10": {
           "lastSeenAt": "2026-12-29T21:23:00+09:00",
           "lastSeenLocation": "Minami Ward, Sagamihara, Kanagawa, Japan"
+        },
+        "4,6": {
+          "lastSeenAt": "2027-01-01T22:25:00+01:00",
+          "lastSeenLocation": "Čunovo, Slovensko"
         }
       },
       "sourceDescription": "The mallard or wild duck is a dabbling duck that breeds throughout temperate and subtropical North America, Eurasia, and North Africa."
@@ -8958,15 +9498,15 @@
       "lastEnrichmentAttemptAt": "2026-12-28T14:13:06.290Z",
       "enrichedAt": "2026-12-28T14:13:06.290Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-27T17:13:27+09:00",
-      "lastSeenLocation": "Gion-shindo Road, Hiroshima, Hiroshima, JP",
-      "lastSeenLat": 34.4035773779,
-      "lastSeenLng": 132.4582494345,
+      "lastSeenAt": "2027-01-01T21:37:00+09:00",
+      "lastSeenLocation": "Japan",
+      "lastSeenLat": 34.4761689145,
+      "lastSeenLng": 135.5222212383,
       "lastSeenRegion": "4,10",
       "countries": {
         "4,10": {
-          "lastSeenAt": "2026-12-27T17:13:27+09:00",
-          "lastSeenLocation": "Gion-shindo Road, Hiroshima, Hiroshima, JP"
+          "lastSeenAt": "2027-01-01T21:37:00+09:00",
+          "lastSeenLocation": "Japan"
         }
       },
       "sourceDescription": "The common pochard, known simply as pochard in the United Kingdom, is a medium-sized diving duck in the family Anatidae. It is widespread across the Palearctic. It breeds primarily in Scandinavia and the steppe regions of Siberia, and winters farther south and west."
@@ -9114,6 +9654,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "94f30b23f12efb72",
       "summaryUpdatedAt": "2026-12-28T14:13:39.079557Z"
+    },
+    "7068": {
+      "code": "7068",
+      "common": "Ruddy Shelduck",
+      "scientific": "Tadorna ferruginea",
+      "family": null,
+      "description": "The ruddy shelduck is a bird species in the family Anatidae. It is a distinctive waterfowl, 58 to 70 cm in length with a wingspan of 110 to 135 cm. It has orange-brown body plumage with a paler head, while the tail and the flight feathers in the wings are black, contrasting with the white wing-coverts. It is a migratory bird, wintering in the Indian subcontinent and breeding in southeastern Europe and central Asia, though there are small resident populations in North Africa. It has a loud honking call.",
+      "globalCount": 36716,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruddy%20shelduck%20David%20Raju.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruddy_shelduck",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q170723",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:18.113Z",
+      "enrichedAt": "2027-01-02T12:12:18.113Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T17:57:00+08:00",
+      "lastSeenLocation": "Lanzhou, CN-GS, CN",
+      "lastSeenLat": 36.1517481346,
+      "lastSeenLng": 103.9813896672,
+      "lastSeenRegion": "4,9",
+      "countries": {
+        "4,9": {
+          "lastSeenAt": "2027-01-01T17:57:00+08:00",
+          "lastSeenLocation": "Lanzhou, CN-GS, CN"
+        }
+      }
     },
     "7070": {
       "code": "7070",
@@ -9432,6 +10003,37 @@
       "sourceDescriptionHash": "78e24d95bdd07494",
       "summaryUpdatedAt": "2026-12-29T13:32:36.384110Z"
     },
+    "7135": {
+      "code": "7135",
+      "common": "Flightless Steamer Duck",
+      "scientific": "Tachyeres pteneres",
+      "family": null,
+      "description": "The flightless steamer-duck, Magellanic flightless steamer-duck, or Fuegian steamer duck, is a flightless duck native to South America. It belongs to the steamer duck genus Tachyeres. It inhabits the rocky coasts and coastal islands from southern Chile and Chiloé to Tierra del Fuego, switching to the adjacent sheltered bays and lakes further inland when breeding.",
+      "globalCount": 2517,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Magellanic%20Flightless%20Steamer%20Duck%20(5525326364).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fuegian_steamer_duck",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q979562",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:47.482Z",
+      "enrichedAt": "2027-01-02T12:11:47.482Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T21:12:04-03:00",
+      "lastSeenLocation": "Chiloé Island, Ancud, Los Lagos Region, CL",
+      "lastSeenLat": -41.8099745672,
+      "lastSeenLng": -73.6006932101,
+      "lastSeenRegion": "1,3",
+      "countries": {
+        "1,3": {
+          "lastSeenAt": "2027-01-01T21:12:04-03:00",
+          "lastSeenLocation": "Chiloé Island, Ancud, Los Lagos Region, CL"
+        }
+      }
+    },
     "7150": {
       "code": "7150",
       "common": "Cape Barren Goose",
@@ -9528,6 +10130,37 @@
       },
       "sourceDescription": "The Australian wood duck, maned duck, or maned goose is a dabbling duck found throughout much of Australia. It is the only living species in the genus Chenonetta."
     },
+    "7182": {
+      "code": "7182",
+      "common": "Brazilian Teal",
+      "scientific": "Amazonetta brasiliensis",
+      "family": null,
+      "description": "The Brazilian teal or Brazilian duck is the only extant species of duck in the genus Amazonetta. It is widely distributed in eastern South America.",
+      "globalCount": 18136,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazonetta%20brasiliensis.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brazilian_teal",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q456423",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:58.874Z",
+      "enrichedAt": "2027-01-02T12:11:58.874Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T22:53:00-03:00",
+      "lastSeenLocation": "Vale Encantado, Vila Velha - ES, Brasil",
+      "lastSeenLat": -20.3761776,
+      "lastSeenLng": -40.3433121,
+      "lastSeenRegion": "2,4",
+      "countries": {
+        "2,4": {
+          "lastSeenAt": "2027-01-01T22:53:00-03:00",
+          "lastSeenLocation": "Vale Encantado, Vila Velha - ES, Brasil"
+        }
+      }
+    },
     "7192": {
       "code": "7192",
       "common": "Smew",
@@ -9547,15 +10180,19 @@
       "lastEnrichmentAttemptAt": "2026-12-24T12:26:45.590Z",
       "enrichedAt": "2026-12-24T12:26:45.590Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-23T13:27:44+02:00",
-      "lastSeenLocation": "Uusimaa, FI-ES, FI",
-      "lastSeenLat": 60.1634953539,
-      "lastSeenLng": 24.9790627382,
-      "lastSeenRegion": "5,6",
+      "lastSeenAt": "2027-01-01T21:43:00+05:00",
+      "lastSeenLocation": "Илийский район, Казахстан",
+      "lastSeenLat": 43.6448290514,
+      "lastSeenLng": 76.7999012144,
+      "lastSeenRegion": "4,8",
       "countries": {
         "5,6": {
           "lastSeenAt": "2026-12-23T13:27:44+02:00",
           "lastSeenLocation": "Uusimaa, FI-ES, FI"
+        },
+        "4,8": {
+          "lastSeenAt": "2027-01-01T21:43:00+05:00",
+          "lastSeenLocation": "Илийский район, Казахстан"
         }
       },
       "sourceDescription": "The smew is a species of duck and is the only living member of the genus Mergellus. The genus is closely related to Mergus and is sometimes included in it; genetic studies have shown that it is the sister taxon to Mergus and Lophodytes. The smew has hybridised with the common goldeneye.",
@@ -9594,6 +10231,37 @@
         }
       },
       "sourceDescription": "Livingstone's turaco is a species of bird in the family Musophagidae, which was named for Charles Livingstone, the brother of David Livingstone."
+    },
+    "7248": {
+      "code": "7248",
+      "common": "Western Plantain-eater",
+      "scientific": "Crinifer piscator",
+      "family": null,
+      "description": "The western plantain-eater, also known as the grey plantain-eater or western grey plantain-eater, is a large member of the turaco family, a group of large arboreal passerine-like birds restricted to Africa.",
+      "globalCount": 3576,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Crinifer%20piscator%20-at%20a%20zoo%20in%20Japan-8a.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_plantain-eater",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q1061026",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:07.841Z",
+      "enrichedAt": "2027-01-02T12:12:07.841Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T07:21:56+01:00",
+      "lastSeenLocation": "Ikoyi II, Lagos, Nigeria",
+      "lastSeenLat": 6.4623361111,
+      "lastSeenLng": 3.4442972222,
+      "lastSeenRegion": "3,6",
+      "countries": {
+        "3,6": {
+          "lastSeenAt": "2027-01-01T07:21:56+01:00",
+          "lastSeenLocation": "Ikoyi II, Lagos, Nigeria"
+        }
+      }
     },
     "7278": {
       "code": "7278",
@@ -9720,11 +10388,11 @@
       "lastEnrichmentAttemptAt": "2026-12-23T12:18:18.933Z",
       "enrichedAt": "2026-12-23T12:18:18.933Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-28T15:36:08-07:00",
-      "lastSeenLocation": "S S Klondike National Historic Site, ホワイトホース, YT, CA",
-      "lastSeenLat": 60.7134656252,
-      "lastSeenLng": -135.048807638,
-      "lastSeenRegion": "5,1",
+      "lastSeenAt": "2027-01-01T15:41:00+03:00",
+      "lastSeenLocation": null,
+      "lastSeenLat": 25.9077452674,
+      "lastSeenLng": 40.3765630191,
+      "lastSeenRegion": "3,7",
       "countries": {
         "5,1": {
           "lastSeenAt": "2026-12-28T15:36:08-07:00",
@@ -9737,6 +10405,10 @@
         "5,6": {
           "lastSeenAt": "2026-12-27T15:01:09+01:00",
           "lastSeenLocation": "Gagnef Kyrkby, 785 30 Gagnef, Sweden"
+        },
+        "3,7": {
+          "lastSeenAt": "2027-01-01T15:41:00+03:00",
+          "lastSeenLocation": null
         }
       },
       "sourceDescription": "The Bohemian waxwing is a starling-sized passerine bird that breeds in the northern forests of the Palearctic and North America. It has mainly buff-grey plumage, black face markings and a pointed crest. Its wings are patterned with white and bright yellow, and some of the wing feathers have red tips, the resemblance of which to sealing wax gives these birds their common name. The two or three subspecies show only minor differences in appearance. Females are similar to males, although young birds are less well-marked and have few or no waxy wingtips. Although the Bohemian waxwing's range overlaps those of the cedar and Japanese waxwings, it is easily distinguished from them by size and plumage differences.",
@@ -9909,6 +10581,68 @@
         }
       },
       "sourceDescription": "The Karoo prinia or spotted prinia is a small passerine bird. It is a resident breeder in South Africa, Lesotho and far southern Namibia."
+    },
+    "7749": {
+      "code": "7749",
+      "common": "Yellow-breasted Apalis",
+      "scientific": "Apalis flavida",
+      "family": null,
+      "description": "The yellow-breasted apalis is a species of bird in the family Cisticolidae.",
+      "globalCount": 7549,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr%20-%20Rainbirder%20-%20Yellow-breasted%20Apalis%20(Apalis%20flavida).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yellow-breasted_apalis",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q2225511",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:36.444Z",
+      "enrichedAt": "2027-01-02T12:12:36.445Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T18:49:05+02:00",
+      "lastSeenLocation": "Vilankulo, Vilankulo, MZ",
+      "lastSeenLat": -21.944545,
+      "lastSeenLng": 35.3179333333,
+      "lastSeenRegion": "2,7",
+      "countries": {
+        "2,7": {
+          "lastSeenAt": "2027-01-01T18:49:05+02:00",
+          "lastSeenLocation": "Vilankulo, Vilankulo, MZ"
+        }
+      }
+    },
+    "7782": {
+      "code": "7782",
+      "common": "Cinnamon-breasted Warbler",
+      "scientific": "Euryptila subcinnamomea",
+      "family": null,
+      "description": "The cinnamon-breasted warbler or kopje warbler is a species of bird in the family Cisticolidae. It is the only species placed in the genus Euryptila. It is found in Namibia and South Africa. Its natural habitat is subtropical or tropical dry shrubland.",
+      "globalCount": 113,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Euryptila%20subcinnamomea%20-near%20Kamassies%2C%20Kamiesberg%2C%20Northern%20Cape%2C%20South%20Africa-8.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cinnamon-breasted_warbler",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q1836423",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:00.384Z",
+      "enrichedAt": "2027-01-02T12:12:00.384Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T19:03:00+02:00",
+      "lastSeenLocation": "Namakwa District Municipality, Etelä-Afrikka",
+      "lastSeenLat": -29.6179822607,
+      "lastSeenLng": 17.9190281552,
+      "lastSeenRegion": "2,6",
+      "countries": {
+        "2,6": {
+          "lastSeenAt": "2027-01-01T19:03:00+02:00",
+          "lastSeenLocation": "Namakwa District Municipality, Etelä-Afrikka"
+        }
+      }
     },
     "7794": {
       "code": "7794",
@@ -10194,6 +10928,37 @@
       "sourceDescriptionHash": "25fb608dee5ddab4",
       "summaryUpdatedAt": "2026-12-24T12:27:28.664134Z"
     },
+    "8029": {
+      "code": "8029",
+      "common": "Rook",
+      "scientific": "Corvus frugilegus",
+      "family": null,
+      "description": "The rook is a member of the family Corvidae in the passerine order of birds. It is found in the Palearctic, its range extending from Scandinavia and western Europe to eastern Siberia. It is a large, gregarious, black-feathered bird, distinguished from similar species by the whitish featherless area on the face. Rooks nest collectively in the tops of tall trees, often close to farms or villages; the groups of nests are known as rookeries.",
+      "globalCount": 155215,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corvus%20frugilegus%20-Dartmoor%2C%20Devon%2C%20England-8.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rook_(bird)",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q25386",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:23.312Z",
+      "enrichedAt": "2027-01-02T12:12:23.312Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T14:55:59+02:00",
+      "lastSeenLocation": "Pohjankartano P, 90140 Oulu, Suomi",
+      "lastSeenLat": 65.006235292,
+      "lastSeenLng": 25.4808307439,
+      "lastSeenRegion": "5,6",
+      "countries": {
+        "5,6": {
+          "lastSeenAt": "2027-01-01T14:55:59+02:00",
+          "lastSeenLocation": "Pohjankartano P, 90140 Oulu, Suomi"
+        }
+      }
+    },
     "8031": {
       "code": "8031",
       "common": "House Crow",
@@ -10283,15 +11048,19 @@
       "lastEnrichmentAttemptAt": "2026-12-31T13:03:43.560Z",
       "enrichedAt": "2026-12-31T13:03:43.560Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-30T18:06:40+03:00",
-      "lastSeenLocation": "J8RQ+9HM, Moshi 6897, Tanzania",
-      "lastSeenLat": -3.3594053997,
-      "lastSeenLng": 37.3407657997,
-      "lastSeenRegion": "2,7",
+      "lastSeenAt": "2027-01-01T10:41:00+02:00",
+      "lastSeenLocation": "Scottburgh, 4180, South Africa",
+      "lastSeenLat": -30.2822505476,
+      "lastSeenLng": 30.753859763,
+      "lastSeenRegion": "1,7",
       "countries": {
         "2,7": {
           "lastSeenAt": "2026-12-30T18:06:40+03:00",
           "lastSeenLocation": "J8RQ+9HM, Moshi 6897, Tanzania"
+        },
+        "1,7": {
+          "lastSeenAt": "2027-01-01T10:41:00+02:00",
+          "lastSeenLocation": "Scottburgh, 4180, South Africa"
         }
       },
       "sourceDescription": "The pied crow is a widely distributed African bird species in the crow genus of the family Corvidae."
@@ -10420,15 +11189,15 @@
       "lastEnrichmentAttemptAt": "2026-12-30T12:49:55.104Z",
       "enrichedAt": "2026-12-30T12:49:55.104Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-30T17:07:00+03:00",
-      "lastSeenLocation": "Обоянский р-н, Курская обл., Россия",
-      "lastSeenLat": 51.1789111129,
-      "lastSeenLng": 36.0373614914,
+      "lastSeenAt": "2027-01-01T18:29:00+03:00",
+      "lastSeenLocation": "Каменка, Курская обл., Россия",
+      "lastSeenLat": 51.1786984489,
+      "lastSeenLng": 36.036489873,
       "lastSeenRegion": "4,7",
       "countries": {
         "4,7": {
-          "lastSeenAt": "2026-12-30T17:07:00+03:00",
-          "lastSeenLocation": "Обоянский р-н, Курская обл., Россия"
+          "lastSeenAt": "2027-01-01T18:29:00+03:00",
+          "lastSeenLocation": "Каменка, Курская обл., Россия"
         }
       },
       "sourceDescription": "The Eurasian jay is a species of passerine bird in the family Corvidae. It has pinkish brown plumage with a black stripe on each side of a whitish throat, a bright blue panel on the upper wing and a black tail. The Eurasian jay is a woodland bird that occurs over a vast region from western Europe and north-west Africa to the Indian subcontinent and farther to the eastern seaboard of Asia and down into south-east Asia.",
@@ -10954,6 +11723,37 @@
       },
       "sourceDescription": "The black-throated wattle-eye is a species of bird in the family Platysteiridae.\nIt is found in Angola, Burundi, Democratic Republic of the Congo, Eswatini, Kenya, Malawi, Mozambique, Somalia, South Africa, Tanzania, Uganda, Zambia, and Zimbabwe."
     },
+    "8512": {
+      "code": "8512",
+      "common": "Little Shrikethrush",
+      "scientific": "Colluricincla megarhyncha",
+      "family": null,
+      "description": "The little shrikethrush or little shrike-thrush is a species of passerine bird in the family Pachycephalidae that is found in New Guinea as well as in north and east Australia.",
+      "globalCount": 10490,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Colluricincla%20megarhyncha%20-%20Damien%20O'Donnell%20-%20606119032.jpeg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_shrikethrush",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q3182125",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:26.760Z",
+      "enrichedAt": "2027-01-02T12:11:26.760Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T21:39:37+10:00",
+      "lastSeenLocation": "Iron Range, QLD, AU",
+      "lastSeenLat": -12.7138666667,
+      "lastSeenLng": 143.2875666667,
+      "lastSeenRegion": "2,10",
+      "countries": {
+        "2,10": {
+          "lastSeenAt": "2027-01-01T21:39:37+10:00",
+          "lastSeenLocation": "Iron Range, QLD, AU"
+        }
+      }
+    },
     "8575": {
       "code": "8575",
       "common": "Australian Magpie",
@@ -11083,15 +11883,15 @@
       "lastEnrichmentAttemptAt": "2026-12-25T12:11:24.278Z",
       "enrichedAt": "2026-12-25T12:11:24.278Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-24T21:00:52-03:00",
-      "lastSeenLocation": "Los Lagos, Los Ríos, Chile",
-      "lastSeenLat": -39.7332284755,
-      "lastSeenLng": -72.5703473389,
+      "lastSeenAt": "2027-01-01T22:29:40-03:00",
+      "lastSeenLocation": "Pichilemu, O'Higgins Region, CL",
+      "lastSeenLat": -34.4058611819,
+      "lastSeenLng": -72.0276702708,
       "lastSeenRegion": "1,3",
       "countries": {
         "1,3": {
-          "lastSeenAt": "2026-12-24T21:00:52-03:00",
-          "lastSeenLocation": "Los Lagos, Los Ríos, Chile"
+          "lastSeenAt": "2027-01-01T22:29:40-03:00",
+          "lastSeenLocation": "Pichilemu, O'Higgins Region, CL"
         }
       },
       "sourceDescription": "The rufous-tailed plantcutter, sometimes called the Chilean plantcutter, is a passerine bird of southern South America, now placed in the cotinga family. It is a medium-sized bird about 19 centimetres (7.5 in) long with a long black tail with a red base. Males have greyish-brown upper parts, a chestnut crown and breast, and dark facial markings. Females are similar but lack the chestnut crown and have streaked, buff underparts. There is a wing bar which is white in the male and buff in the female. This is a fairly common species with a wide range, and the International Union for Conservation of Nature has rated its conservation status as being of \"least concern\".",
@@ -11545,15 +12345,15 @@
       "lastEnrichmentAttemptAt": "2026-12-23T12:17:01.167Z",
       "enrichedAt": "2026-12-23T12:17:01.167Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-22T09:34:29-06:00",
-      "lastSeenLocation": "Bellavista, Ecuador",
-      "lastSeenLat": -0.6871306093,
-      "lastSeenLng": -90.3714222461,
+      "lastSeenAt": "2027-01-01T09:59:07-06:00",
+      "lastSeenLocation": "Galapagos, EC",
+      "lastSeenLat": -0.5838716667,
+      "lastSeenLng": -90.1647333333,
       "lastSeenRegion": "2,2",
       "countries": {
         "2,2": {
-          "lastSeenAt": "2026-12-22T09:34:29-06:00",
-          "lastSeenLocation": "Bellavista, Ecuador"
+          "lastSeenAt": "2027-01-01T09:59:07-06:00",
+          "lastSeenLocation": "Galapagos, EC"
         }
       },
       "sourceDescription": "The small ground finch is a species of bird in the tanager family Thraupidae. Endemic to the Galápagos Islands, it is common and widespread in shrubland, woodland, and other habitats on most islands in the archipelago. It commonly feeds on small seeds and parasites from the skins of Galápagos land and marine iguanas and Galápagos tortoises.",
@@ -11891,11 +12691,11 @@
       "lastEnrichmentAttemptAt": "2026-12-23T12:18:46.267Z",
       "enrichedAt": "2026-12-23T12:18:46.267Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-27T20:06:03-03:00",
-      "lastSeenLocation": "Monteros, Tucumán, Argentina",
-      "lastSeenLat": -27.2353819818,
-      "lastSeenLng": -65.4741724581,
-      "lastSeenRegion": "2,3",
+      "lastSeenAt": "2027-01-01T22:58:09-03:00",
+      "lastSeenLocation": "Rua Saldanha da Gama, Torres, RS, BR",
+      "lastSeenLat": -29.3287966667,
+      "lastSeenLng": -49.7185783333,
+      "lastSeenRegion": "2,4",
       "countries": {
         "3,0": {
           "lastSeenAt": "2026-12-26T17:35:08-10:00",
@@ -11904,6 +12704,10 @@
         "2,3": {
           "lastSeenAt": "2026-12-27T20:06:03-03:00",
           "lastSeenLocation": "Monteros, Tucumán, Argentina"
+        },
+        "2,4": {
+          "lastSeenAt": "2027-01-01T22:58:09-03:00",
+          "lastSeenLocation": "Rua Saldanha da Gama, Torres, RS, BR"
         }
       },
       "sourceDescription": "The saffron finch  is a tanager from South America that is common in open and semi-open areas in lowlands outside the Amazon Basin. They have a wide distribution in Colombia, northern Venezuela, western Ecuador, western Peru, eastern and southern Brazil, Bolivia, Paraguay, Uruguay, northern Argentina, and Trinidad and Tobago. It has also been introduced to Hawaii, Panama, Puerto Rico, Jamaica and elsewhere. Although commonly regarded as a canary, it is not related to the Atlantic canary. Formerly, it was placed in the Emberizidae but it is close to the seedeaters.",
@@ -13875,6 +14679,37 @@
       },
       "sourceDescription": "The brown thornbill is a passerine bird usually found in eastern and south-eastern Australia, including Tasmania. It can grow up to 10 cm (3.9 in) long, and feeds on insects. It is brown, grey and white. The species has five subspecies."
     },
+    "13517": {
+      "code": "13517",
+      "common": "Tropical Scrubwren",
+      "scientific": "Sericornis beccarii",
+      "family": null,
+      "description": "The tropical scrubwren or Beccari's scrubwren is a bird species. Placed in the family Pardalotidae in the Sibley-Ahlquist taxonomy, this has met with opposition and indeed is now known to be wrong; they rather belong to the independent family Acanthizidae.",
+      "globalCount": 214,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sericornis%20beccarii%20-%20The%20Birds%20of%20New%20Guinea%20(cropped).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tropical_scrubwren",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q3729700",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:04.206Z",
+      "enrichedAt": "2027-01-02T12:12:04.206Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T21:36:43+10:00",
+      "lastSeenLocation": "Iron Range, AU-QL-CK, AU-QL, AU",
+      "lastSeenLat": -12.713925,
+      "lastSeenLng": 143.287505,
+      "lastSeenRegion": "2,10",
+      "countries": {
+        "2,10": {
+          "lastSeenAt": "2027-01-01T21:36:43+10:00",
+          "lastSeenLocation": "Iron Range, AU-QL-CK, AU-QL, AU"
+        }
+      }
+    },
     "13687": {
       "code": "13687",
       "common": "Citrine Wagtail",
@@ -13926,15 +14761,15 @@
       "lastEnrichmentAttemptAt": "2026-12-24T12:25:29.573Z",
       "enrichedAt": "2026-12-24T12:25:29.573Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-26T19:01:48+00:00",
-      "lastSeenLocation": "Santa Cruz de Tenerife, Santa Cruz de Tenerife, ES",
-      "lastSeenLat": 28.4522083333,
-      "lastSeenLng": -16.2548533333,
+      "lastSeenAt": "2027-01-01T17:55:40+00:00",
+      "lastSeenLocation": "Olof Palme, 38508 Puertito de Güímar, Santa Cruz de Tenerife, España",
+      "lastSeenLat": 28.295067003,
+      "lastSeenLng": -16.375797987,
       "lastSeenRegion": "3,5",
       "countries": {
         "3,5": {
-          "lastSeenAt": "2026-12-26T19:01:48+00:00",
-          "lastSeenLocation": "Santa Cruz de Tenerife, Santa Cruz de Tenerife, ES"
+          "lastSeenAt": "2027-01-01T17:55:40+00:00",
+          "lastSeenLocation": "Olof Palme, 38508 Puertito de Güímar, Santa Cruz de Tenerife, España"
         }
       },
       "sourceDescription": "The grey wagtail is a member of the wagtail family, Motacillidae, measuring around 18–19 cm overall length. The species looks somewhat similar to the yellow wagtail but has the yellow on its underside restricted to the throat and vent. Breeding males have a black throat. The species is widely distributed, with several populations breeding in Eurosiberia and migrating to tropical regions in Asia and Africa. The species is always associated with running water when breeding, although they may use man-made structures near streams for the nest. Outside the breeding season, they may also be seen around lakes, coasts and other watery habitats. Like other wagtails, they frequently wag their tail and fly low with undulations and they have a sharp call that is often given in flight.",
@@ -14344,11 +15179,11 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:39:30.704Z",
       "enrichedAt": "2026-12-22T08:39:30.704Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-30T18:36:36+00:00",
-      "lastSeenLocation": null,
-      "lastSeenLat": 2.2731756142,
-      "lastSeenLng": -0.2751862019,
-      "lastSeenRegion": "3,5",
+      "lastSeenAt": "2027-01-01T18:10:16-03:30",
+      "lastSeenLocation": "McKenzie's Lil, Glenburnie-Birchy Head-Shoal Brook, NL, CA",
+      "lastSeenLat": 49.4346633333,
+      "lastSeenLng": -57.8956866667,
+      "lastSeenRegion": "4,4",
       "countries": {
         "4,2": {
           "lastSeenAt": "2026-12-21T19:13:01-07:00",
@@ -14369,6 +15204,10 @@
         "3,5": {
           "lastSeenAt": "2026-12-30T18:36:36+00:00",
           "lastSeenLocation": null
+        },
+        "4,4": {
+          "lastSeenAt": "2027-01-01T18:10:16-03:30",
+          "lastSeenLocation": "McKenzie's Lil, Glenburnie-Birchy Head-Shoal Brook, NL, CA"
         }
       },
       "sourceDescription": "The house sparrow is a bird of the sparrow family Passeridae, found in most parts of the world. It is a small bird that has a typical length of 16 cm (6.3 in) and a mass of 24–39.5 g (0.85–1.39 oz). Females and young birds are coloured pale brown and grey, and males have brighter black, white, and brown markings. One of 28 species in the genus Passer, the house sparrow is native to most of Europe, the Mediterranean Basin, and a large part of Asia. Its intentional or accidental introductions to many regions, including parts of Australasia, Africa, and the Americas, make it the most widely distributed wild bird.",
@@ -15018,11 +15857,11 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:37:37.275Z",
       "enrichedAt": "2026-12-22T08:37:37.275Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T12:57:59+01:00",
-      "lastSeenLocation": "Lekki Penninsula II, Lagos 106104, Lagos, Nigeria",
-      "lastSeenLat": 6.433569362,
-      "lastSeenLng": 3.5344953462,
-      "lastSeenRegion": "3,6",
+      "lastSeenAt": "2027-01-01T07:22:38+02:00",
+      "lastSeenLocation": "Umdoni Municipality, South Africa",
+      "lastSeenLat": -30.3897756,
+      "lastSeenLng": 30.6887003,
+      "lastSeenRegion": "1,7",
       "countries": {
         "4,5": {
           "lastSeenAt": "2026-12-21T22:40:29+00:00",
@@ -15035,6 +15874,10 @@
         "3,6": {
           "lastSeenAt": "2026-12-31T12:57:59+01:00",
           "lastSeenLocation": "Lekki Penninsula II, Lagos 106104, Lagos, Nigeria"
+        },
+        "1,7": {
+          "lastSeenAt": "2027-01-01T07:22:38+02:00",
+          "lastSeenLocation": "Umdoni Municipality, South Africa"
         }
       },
       "sourceDescription": "The common bulbul is a member of the bulbul family of passerine birds. It is widespread throughout most of Africa except for the very arid areas, and has recently begun breeding in southernmost Spain. Ten subspecies are recognised based on the geographical variation in plumage. Some of these were formerly considered as separate species: Dodson's bulbul, the Somali bulbul and the dark-capped bulbul.",
@@ -15237,15 +16080,15 @@
       "lastEnrichmentAttemptAt": "2026-12-22T10:24:17.436Z",
       "enrichedAt": "2026-12-22T10:24:17.436Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-25T20:07:00+09:00",
-      "lastSeenLocation": "Dili, Timor-Leste",
-      "lastSeenLat": -8.5595170509,
-      "lastSeenLng": 125.5841008216,
-      "lastSeenRegion": "2,10",
+      "lastSeenAt": "2027-01-01T16:20:16+08:00",
+      "lastSeenLocation": "Sulawesi Selatan, ID",
+      "lastSeenLat": -5.1958328013,
+      "lastSeenLng": 119.4871692533,
+      "lastSeenRegion": "2,9",
       "countries": {
         "2,9": {
-          "lastSeenAt": "2026-12-21T19:45:58+07:00",
-          "lastSeenLocation": "Jawa Tengah, ID"
+          "lastSeenAt": "2027-01-01T16:20:16+08:00",
+          "lastSeenLocation": "Sulawesi Selatan, ID"
         },
         "2,10": {
           "lastSeenAt": "2026-12-25T20:07:00+09:00",
@@ -15308,11 +16151,11 @@
       "lastEnrichmentAttemptAt": "2026-12-23T12:17:35.750Z",
       "enrichedAt": "2026-12-23T12:17:35.750Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T13:51:07+05:00",
-      "lastSeenLocation": "Сургут, Ханты-Мансийский автономный округ, Россия, 628415",
-      "lastSeenLat": 61.2653888889,
-      "lastSeenLng": 73.3568361111,
-      "lastSeenRegion": "5,8",
+      "lastSeenAt": "2027-01-01T20:46:00+03:00",
+      "lastSeenLocation": "Восточный административный округ, Москва, Россия",
+      "lastSeenLat": 55.7875743413,
+      "lastSeenLng": 37.7823847721,
+      "lastSeenRegion": "4,7",
       "countries": {
         "5,8": {
           "lastSeenAt": "2026-12-31T13:51:07+05:00",
@@ -15321,6 +16164,10 @@
         "5,6": {
           "lastSeenAt": "2026-12-26T14:49:25+02:00",
           "lastSeenLocation": "48400 Kotka, Suomi"
+        },
+        "4,7": {
+          "lastSeenAt": "2027-01-01T20:46:00+03:00",
+          "lastSeenLocation": "Восточный административный округ, Москва, Россия"
         }
       },
       "sourceDescription": "The Eurasian nuthatch, wood nuthatch, or simply nuthatch, is a small passerine bird found throughout the Palearctic and in Eurasia. Like other nuthatches, it is a short-tailed bird with a long bill, blue-gray upperparts and a black eye-stripe. It is a vocal bird with a repeated loud dwip call. There are more than 20 subspecies in three main groups; birds in the west of the range have orange-buff underparts and a white throat, those in Russia have whitish underparts, and those in the east have a similar appearance to European birds, but lack the white throat.",
@@ -15406,6 +16253,37 @@
         }
       },
       "sourceDescription": "The chalk-browed mockingbird is a bird in the family Mimidae. It is found in Brazil, Bolivia, Argentina, Paraguay, Suriname, and Uruguay."
+    },
+    "14898": {
+      "code": "14898",
+      "common": "Brown Thrasher",
+      "scientific": "Toxostoma rufum",
+      "family": null,
+      "description": "The brown thrasher, sometimes erroneously called the brown thrush or fox-coloured thrush, is a bird in the family Mimidae, which also includes the New World catbirds and mockingbirds. The brown thrasher is abundant throughout the eastern and central United States and southern and central Canada, and it is the only thrasher to live primarily east of the Rockies and central Texas. It is the state bird of Georgia.",
+      "globalCount": 369014,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brown%20thrasher%20in%20CP%20(02147).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brown_thrasher",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q928134",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:37.987Z",
+      "enrichedAt": "2027-01-02T12:11:37.987Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T23:54:00-06:00",
+      "lastSeenLocation": "Lakewood, Dallas, TX 75214, USA",
+      "lastSeenLat": 32.8149381816,
+      "lastSeenLng": -96.7314952872,
+      "lastSeenRegion": "4,2",
+      "countries": {
+        "4,2": {
+          "lastSeenAt": "2027-01-01T23:54:00-06:00",
+          "lastSeenLocation": "Lakewood, Dallas, TX 75214, USA"
+        }
+      }
     },
     "14967": {
       "code": "14967",
@@ -15540,6 +16418,68 @@
         }
       },
       "sourceDescription": "The white-flanked antwren is a species of bird in subfamily Thamnophilinae of family Thamnophilidae, the \"typical antbirds\". It is found from Honduras to Panama in Central America, in every mainland South American country except Argentina, Chile, Paraguay, and Uruguay, and on Trinidad."
+    },
+    "15963": {
+      "code": "15963",
+      "common": "Wing-banded Antbird",
+      "scientific": "Myrmornis torquata",
+      "family": null,
+      "description": "The wing-banded antbird is a species of passerine bird in subfamily Myrmornithinae of family Thamnophilidae, the \"typical antbirds\". It is found in Brazil, Colombia, Ecuador, French Guiana, Guyana, Nicaragua, Panama, Peru, Suriname, and Venezuela.",
+      "globalCount": 65,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Myrmornis%20torquata%20-%20Wing-banded%20Antbird%20(male))%2C%20Carajas%20National%20Forest%2C%20Par%C3%A1%2C%20Brazil.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wing-banded_antbird",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q874907",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:31.839Z",
+      "enrichedAt": "2027-01-02T12:11:31.839Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T20:54:59-03:00",
+      "lastSeenLocation": "Roura 97352, Guyane française",
+      "lastSeenLat": 4.6071679997,
+      "lastSeenLng": -52.2806156997,
+      "lastSeenRegion": "3,4",
+      "countries": {
+        "3,4": {
+          "lastSeenAt": "2027-01-01T20:54:59-03:00",
+          "lastSeenLocation": "Roura 97352, Guyane française"
+        }
+      }
+    },
+    "16433": {
+      "code": "16433",
+      "common": "Tufted Tit-Tyrant",
+      "scientific": "Anairetes parulus",
+      "family": null,
+      "description": "The tufted tit-tyrant is a species of bird in the tyrant flycatcher family Tyrannidae. This species is found in western South America; its range stretches from southern Colombia south along the Andes mountains to Tierra del Fuego. It prefers to live in upper montane forests and shrublands; however, it is a habitat generalist and can be found across a wide range of ecosystems. The tufted tit-tyrant has three subspecies, including the nominate subspecies Anairetes parulus parulus, A. p. aequatorialis, and A. p. patagonicus, and is very closely related to the Juan Fernández tit-tyrant. It is very small with a distinctive and conspicuous crest. The bird's head is black overall with white supraloral and postocular stripes. Its dull grayish-brown back contrasts with its white throat and breast that are covered with black streaks and a pale, unmarked yellow underbelly. There are few noticeable differences in plumage between the subspecies. It is a vocal flycatcher with a broad repertoire of songs.",
+      "globalCount": 20110,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tufted%20Tit-Tyrant.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tufted_tit-tyrant",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q698551",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:57.309Z",
+      "enrichedAt": "2027-01-02T12:11:57.309Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T20:38:25-03:00",
+      "lastSeenLocation": "De La Escuela, Coquimbo, Coquimbo Region, CL",
+      "lastSeenLat": -29.98572,
+      "lastSeenLng": -71.3650283333,
+      "lastSeenRegion": "2,3",
+      "countries": {
+        "2,3": {
+          "lastSeenAt": "2027-01-01T20:38:25-03:00",
+          "lastSeenLocation": "De La Escuela, Coquimbo, Coquimbo Region, CL"
+        }
+      }
     },
     "16447": {
       "code": "16447",
@@ -16243,6 +17183,37 @@
       },
       "sourceDescription": "The white-backed woodpecker is a Eurasian woodpecker belonging to the genus Dendrocopos."
     },
+    "18209": {
+      "code": "18209",
+      "common": "Acorn Woodpecker",
+      "scientific": "Melanerpes formicivorus",
+      "family": null,
+      "description": "The acorn woodpecker is a medium-sized woodpecker with a length of around 20 cm (8 in), and an average weight of 85 g (3.0 oz). It is found across Central America, as well as North into the western United States and South into parts of Colombia.",
+      "globalCount": 195758,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carpintero%20bellotero%20-%20panoramio.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acorn_woodpecker",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q368657",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:14.691Z",
+      "enrichedAt": "2027-01-02T12:12:14.691Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T22:31:16-07:00",
+      "lastSeenLocation": "Santa Cruz County, AZ, USA",
+      "lastSeenLat": 31.72438653,
+      "lastSeenLng": -110.88060138,
+      "lastSeenRegion": "4,2",
+      "countries": {
+        "4,2": {
+          "lastSeenAt": "2027-01-01T22:31:16-07:00",
+          "lastSeenLocation": "Santa Cruz County, AZ, USA"
+        }
+      }
+    },
     "18236": {
       "code": "18236",
       "common": "Northern Flicker",
@@ -16460,11 +17431,11 @@
       "lastEnrichmentAttemptAt": "2026-12-28T14:12:34.646Z",
       "enrichedAt": "2026-12-28T14:12:34.646Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-28T23:46:33+05:30",
-      "lastSeenLocation": "VVR8+QGW, Colombo 00500, Sri Lanka",
-      "lastSeenLat": 6.89215264,
-      "lastSeenLng": 79.86652281,
-      "lastSeenRegion": "3,8",
+      "lastSeenAt": "2027-01-01T18:06:06-10:00",
+      "lastSeenLocation": "Kauaʻi, Poʻipū, HI, US",
+      "lastSeenLat": 21.8816083333,
+      "lastSeenLng": -159.4745083333,
+      "lastSeenRegion": "3,0",
       "countries": {
         "4,6": {
           "lastSeenAt": "2026-12-27T23:16:43+01:00",
@@ -16473,6 +17444,10 @@
         "3,8": {
           "lastSeenAt": "2026-12-28T23:46:33+05:30",
           "lastSeenLocation": "VVR8+QGW, Colombo 00500, Sri Lanka"
+        },
+        "3,0": {
+          "lastSeenAt": "2027-01-01T18:06:06-10:00",
+          "lastSeenLocation": "Kauaʻi, Poʻipū, HI, US"
         }
       },
       "sourceDescription": "The rose-ringed parakeet, also known as the ring-necked parakeet, or colloquially as the Indian ringneck, is a medium-sized parrot in the genus Psittacula, of the family Psittaculidae. It has a disjunct native range in tropical northern Africa and the Indian subcontinent, and is now introduced into many other parts of the world where populations have established themselves having been bred for the exotic pet trade and subsequently escaping.",
@@ -17002,15 +17977,15 @@
       "lastEnrichmentAttemptAt": "2027-01-01T13:39:14.056Z",
       "enrichedAt": "2027-01-01T13:39:14.056Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T19:39:49+02:00",
-      "lastSeenLocation": "Mogwase, North West, ZA",
-      "lastSeenLat": -25.290579214,
-      "lastSeenLng": 27.0498234169,
+      "lastSeenAt": "2027-01-01T19:36:15+02:00",
+      "lastSeenLocation": "Ntshwe, Mogwase, North West, ZA",
+      "lastSeenLat": -25.3042333333,
+      "lastSeenLng": 27.0564166667,
       "lastSeenRegion": "2,6",
       "countries": {
         "2,6": {
-          "lastSeenAt": "2026-12-31T19:39:49+02:00",
-          "lastSeenLocation": "Mogwase, North West, ZA"
+          "lastSeenAt": "2027-01-01T19:36:15+02:00",
+          "lastSeenLocation": "Ntshwe, Mogwase, North West, ZA"
         }
       },
       "sourceDescription": "The rufous-cheeked nightjar is a species of nightjar in the family Caprimulgidae. It is an intra-African migrant that breeds in the south of its range. It spends the non-breeding season in eastern Nigeria, Cameroon, southern Chad and Sudan, the Republic of the Congo, the D.R.C. and western Central African Republic. Throughout the year it can be found in Southern Africa. It is a nocturnal species that feeds on flying insects, mainly hunting at dusk and the early night. They can hunt at night thanks to their large eyes that are adept at seeing in the dark. They cannot see in complete darkness and most likely cannot see colours either. The rufous-cheeked nightjar forms monogamous pairs and the egg laying period is from September to November. It looks very similar to other African nightjars and they are frequently misidentified during research and studies.",
@@ -17179,15 +18154,15 @@
       "lastEnrichmentAttemptAt": "2026-12-22T10:24:12.914Z",
       "enrichedAt": "2026-12-22T10:24:12.914Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-30T21:45:26+11:00",
-      "lastSeenLocation": "Weymouth Rd, Weymouth, TAS, AU",
-      "lastSeenLat": -41.01218055,
-      "lastSeenLng": 147.1248166667,
-      "lastSeenRegion": "1,10",
+      "lastSeenAt": "2027-01-01T21:59:56+11:00",
+      "lastSeenLocation": "Horse Point Road, Bungwahl, New South Wales, AU",
+      "lastSeenLat": -32.3996278997,
+      "lastSeenLng": 152.4748661,
+      "lastSeenRegion": "1,11",
       "countries": {
         "1,11": {
-          "lastSeenAt": "2026-12-23T22:23:58+11:00",
-          "lastSeenLocation": "Francis Greenway Dr before Penrose Ave, Cherrybrook NSW 2126, Australia"
+          "lastSeenAt": "2027-01-01T21:59:56+11:00",
+          "lastSeenLocation": "Horse Point Road, Bungwahl, New South Wales, AU"
         },
         "1,10": {
           "lastSeenAt": "2026-12-30T21:45:26+11:00",
@@ -17426,10 +18401,10 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:39:51.063Z",
       "enrichedAt": "2026-12-22T08:39:51.063Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-22T22:55:12-06:00",
-      "lastSeenLocation": "Halliday Ave, San Antonio, TX, US",
-      "lastSeenLat": 29.3846616667,
-      "lastSeenLng": -98.4649366667,
+      "lastSeenAt": "2027-01-01T21:29:37-06:00",
+      "lastSeenLocation": "Constantinople St, New Orleans, LA, US",
+      "lastSeenLat": 29.9241319488,
+      "lastSeenLng": -90.0973868773,
       "lastSeenRegion": "3,2",
       "countries": {
         "4,3": {
@@ -17441,8 +18416,8 @@
           "lastSeenLocation": "Lane County, US-OR, US"
         },
         "3,2": {
-          "lastSeenAt": "2026-12-22T22:55:12-06:00",
-          "lastSeenLocation": "Halliday Ave, San Antonio, TX, US"
+          "lastSeenAt": "2027-01-01T21:29:37-06:00",
+          "lastSeenLocation": "Constantinople St, New Orleans, LA, US"
         }
       },
       "sourceDescription": "The barred owl, also known as the northern barred owl, striped owl, or more informally, hoot owl or eight hooter, is a North American large species of owl. A member of the true owl family, Strigidae, they belong to the genus Strix, which is also the origin of the family's name under Linnaean taxonomy. Barred owls are largely native to eastern North America, but have expanded their range to the West Coast of North America, where they are considered invasive. Mature forests are their preferred habitat, but they can also acclimate to various gradients of open woodlands. Their diet consists mainly of small mammals, but this species is an opportunistic predator and is known to prey upon other small vertebrates such as birds, reptiles, and amphibians, as well as a variety of invertebrates.",
@@ -17488,6 +18463,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "ce2e2ac026239f77",
       "summaryUpdatedAt": "2026-12-22T10:26:02.262472Z"
+    },
+    "19910": {
+      "code": "19910",
+      "common": "Ural Owl",
+      "scientific": "Strix uralensis",
+      "family": null,
+      "description": "The Ural owl is a large nocturnal owl. It is a member of the true owl family, Strigidae. The Ural owl is a member of the genus Strix, that is also the origin of the family's name under Linnaean taxonomy. Both its common name and scientific name refer to the Ural Mountains of Russia where the type specimen was collected. However, this species has an extremely broad distribution that extends as far west as much of Scandinavia, montane eastern Europe, and, sporadically, central Europe, thence sweeping across the Palearctic broadly through Russia to as far east as Sakhalin and throughout Japan. The Ural owl may include up to 15 subspecies, but most likely the number may be slightly fewer if accounting for clinal variations.",
+      "globalCount": 0,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2012-11-01%20Ural%20Owl%2C%20Novosibirsk%20Oblast%2C%20Russia.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ural_owl",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q190083",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:45.784Z",
+      "enrichedAt": "2027-01-02T12:11:45.784Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T15:40:00+03:00",
+      "lastSeenLocation": "Ленинградская обл., Россия, 188744",
+      "lastSeenLat": 60.7297150737,
+      "lastSeenLng": 30.2823446319,
+      "lastSeenRegion": "5,7",
+      "countries": {
+        "5,7": {
+          "lastSeenAt": "2027-01-01T15:40:00+03:00",
+          "lastSeenLocation": "Ленинградская обл., Россия, 188744"
+        }
+      }
     },
     "19943": {
       "code": "19943",
@@ -17689,15 +18695,19 @@
       "lastEnrichmentAttemptAt": "2026-12-23T12:17:12.231Z",
       "enrichedAt": "2026-12-23T12:17:12.231Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-22T23:21:30+10:00",
-      "lastSeenLocation": "Queensland, AU",
-      "lastSeenLat": -27.8517341535,
-      "lastSeenLng": 153.0292117895,
-      "lastSeenRegion": "2,11",
+      "lastSeenAt": "2027-01-01T21:27:27+11:00",
+      "lastSeenLocation": "New South Wales, AU",
+      "lastSeenLat": -34.1941341828,
+      "lastSeenLng": 151.0773994674,
+      "lastSeenRegion": "1,11",
       "countries": {
         "2,11": {
           "lastSeenAt": "2026-12-22T23:21:30+10:00",
           "lastSeenLocation": "Queensland, AU"
+        },
+        "1,11": {
+          "lastSeenAt": "2027-01-01T21:27:27+11:00",
+          "lastSeenLocation": "New South Wales, AU"
         }
       },
       "sourceDescription": "The powerful owl, a species of owl native to south-eastern and eastern Australia, is the largest owl on the continent. It is found in coastal areas and in the Great Dividing Range, rarely more than 200 km (120 mi) inland. The IUCN Red List of Threatened Species also refers to this species as the powerful boobook.",
@@ -17915,6 +18925,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "6086070ef6eeb724",
       "summaryUpdatedAt": "2026-12-30T12:50:32.625064Z"
+    },
+    "20445": {
+      "code": "20445",
+      "common": "Western Barn Owl",
+      "scientific": "Tyto alba",
+      "family": null,
+      "description": "The western barn owl is a species of barn owl native to Europe, southwestern Asia, and Africa. It was formerly considered a subspecies group together with barn owls native to other parts of the world, but this classification was found to be paraphyletic with respect to some other members of the genus.",
+      "globalCount": 15833,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tyto%20alba%20tylluan%20wen%20detail.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_barn_owl",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q25317",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:34.269Z",
+      "enrichedAt": "2027-01-02T12:12:34.269Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T19:01:53+02:00",
+      "lastSeenLocation": "G65Q+HM3, Lusaka 10101, Zambia",
+      "lastSeenLat": -15.4896564876,
+      "lastSeenLng": 28.2409532368,
+      "lastSeenRegion": "2,6",
+      "countries": {
+        "2,6": {
+          "lastSeenAt": "2027-01-01T19:01:53+02:00",
+          "lastSeenLocation": "G65Q+HM3, Lusaka 10101, Zambia"
+        }
+      }
     },
     "20491": {
       "code": "20491",
@@ -18480,6 +19521,37 @@
         }
       }
     },
+    "72458": {
+      "code": "72458",
+      "common": "Spotted Sandpiper",
+      "scientific": "Actitis macularius",
+      "family": null,
+      "description": "The spotted sandpiper is a small shorebird. Together with its sister species the common sandpiper, it makes up the genus Actitis. They replace each other geographically; stray birds may settle down with breeders of the other species and hybridize.",
+      "globalCount": 336313,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Actitis-macularia-005.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spotted_sandpiper",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q389691",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:06.411Z",
+      "enrichedAt": "2027-01-02T12:12:06.411Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T17:18:00-03:00",
+      "lastSeenLocation": "Rémire-Montjoly, Cayenne, French Guiana",
+      "lastSeenLat": 4.9510866667,
+      "lastSeenLng": -52.30074,
+      "lastSeenRegion": "3,4",
+      "countries": {
+        "3,4": {
+          "lastSeenAt": "2027-01-01T17:18:00-03:00",
+          "lastSeenLocation": "Rémire-Montjoly, Cayenne, French Guiana"
+        }
+      }
+    },
     "72486": {
       "code": "72486",
       "common": "Egyptian Goose",
@@ -18601,6 +19673,37 @@
         }
       },
       "sourceDescription": "The snowy sheathbill, also known as the greater sheathbill, pale-faced sheathbill, and paddy, is one of two species of sheathbill. It is usually found on the ground, unlike most other Antarctic birds."
+    },
+    "72789": {
+      "code": "72789",
+      "common": "Black-necked Swan",
+      "scientific": "Cygnus melancoryphus",
+      "family": null,
+      "description": "The black-necked swan is a species of South American waterfowl in the tribe Cygnini of the subfamily Anserinae. It is found in Argentina, Brazil, Chile, Uruguay, and the Falkland Islands. The black-necked swan is the smallest true swan on average, weighing between 3.5–8.7 kg (7.7–19.2 lb) as adults, but it is still the largest species of waterfowl native to South America.",
+      "globalCount": 8697,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cygnus%20melancoryphus%20-Puerto%20Natales%2C%20Patagonia%2C%20Chile-8.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Black-necked_swan",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q244432",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:26.424Z",
+      "enrichedAt": "2027-01-02T12:12:26.424Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T20:56:45-03:00",
+      "lastSeenLocation": "Caulín - Quebrada Honda, Ancud, Los Lagos Region, CL",
+      "lastSeenLat": -41.80925136,
+      "lastSeenLng": -73.600018312,
+      "lastSeenRegion": "1,3",
+      "countries": {
+        "1,3": {
+          "lastSeenAt": "2027-01-01T20:56:45-03:00",
+          "lastSeenLocation": "Caulín - Quebrada Honda, Ancud, Los Lagos Region, CL"
+        }
+      }
     },
     "72848": {
       "code": "72848",
@@ -18892,15 +19995,19 @@
       "lastEnrichmentAttemptAt": "2026-12-24T12:25:50.659Z",
       "enrichedAt": "2026-12-24T12:25:50.659Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-23T11:11:11+12:00",
-      "lastSeenLocation": null,
-      "lastSeenLat": 31.7869024822,
-      "lastSeenLng": 173.5184140444,
-      "lastSeenRegion": "4,11",
+      "lastSeenAt": "2027-01-01T21:40:00+11:00",
+      "lastSeenLocation": "Williams Landing, VIC, AU",
+      "lastSeenLat": -37.8689818522,
+      "lastSeenLng": 144.7403291233,
+      "lastSeenRegion": "1,10",
       "countries": {
         "4,11": {
           "lastSeenAt": "2026-12-23T11:11:11+12:00",
           "lastSeenLocation": null
+        },
+        "1,10": {
+          "lastSeenAt": "2027-01-01T21:40:00+11:00",
+          "lastSeenLocation": "Williams Landing, VIC, AU"
         }
       },
       "sourceDescription": "The Australian painted-snipe is a medium-sized, long-billed, distinctively patterned wader."
@@ -19701,11 +20808,11 @@
       "lastEnrichmentAttemptAt": "2026-12-31T13:03:36.281Z",
       "enrichedAt": "2026-12-31T13:03:36.281Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T16:47:00-10:00",
-      "lastSeenLocation": "Kihei, HI, US",
-      "lastSeenLat": 20.6994411522,
-      "lastSeenLng": -156.4452697954,
-      "lastSeenRegion": "3,0",
+      "lastSeenAt": "2027-01-01T14:11:57-10:00",
+      "lastSeenLocation": "Rarotongan kansainvälinen lentoasema, Rarotonga International Airport, Avarua, Cooksaaret",
+      "lastSeenLat": -21.2001924997,
+      "lastSeenLng": -159.7988731,
+      "lastSeenRegion": "2,0",
       "countries": {
         "2,2": {
           "lastSeenAt": "2026-12-30T16:54:49-06:00",
@@ -19714,6 +20821,10 @@
         "3,0": {
           "lastSeenAt": "2026-12-31T16:47:00-10:00",
           "lastSeenLocation": "Kihei, HI, US"
+        },
+        "2,0": {
+          "lastSeenAt": "2027-01-01T14:11:57-10:00",
+          "lastSeenLocation": "Rarotongan kansainvälinen lentoasema, Rarotonga International Airport, Avarua, Cooksaaret"
         }
       },
       "sourceDescription": "The wandering tattler is a medium-sized shorebird, similar in appearance to the closely related gray-tailed tattler. The tattlers are unique among the species of Tringa for having unpatterned, greyish wings and backs, and a scaly breast pattern extending more or less onto the belly in breeding plumage, in which both also have a rather prominent supercilium.",
@@ -20110,6 +21221,68 @@
       "sourceDescriptionHash": "ef75f005a2b6c869",
       "summaryUpdatedAt": "2026-12-23T12:19:06.195155Z"
     },
+    "144541": {
+      "code": "144541",
+      "common": "Sandwich Tern",
+      "scientific": "Thalasseus sandvicensis",
+      "family": null,
+      "description": "The Sandwich tern is a tern in the family Laridae. It is very closely related to the lesser crested tern, Chinese crested tern, Cabot's tern, and elegant tern and has been known to interbreed with both elegant and lesser crested terns. It breeds in the Palearctic from Europe to the Caspian Sea, and winters in the Mediterranean and on the coasts of Africa, India, and Sri Lanka.",
+      "globalCount": 87724,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2020-07-18%20Thalasseus%20sandvicensis%2C%20St%20Marys%20Island%2C%20Northumberland%2005.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sandwich_tern",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q27547",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:23.823Z",
+      "enrichedAt": "2027-01-02T12:11:23.823Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T14:53:54+05:00",
+      "lastSeenLocation": "Seenu, MV",
+      "lastSeenLat": -0.6393,
+      "lastSeenLng": 73.1057,
+      "lastSeenRegion": "2,8",
+      "countries": {
+        "2,8": {
+          "lastSeenAt": "2027-01-01T14:53:54+05:00",
+          "lastSeenLocation": "Seenu, MV"
+        }
+      }
+    },
+    "144542": {
+      "code": "144542",
+      "common": "Elegant Tern",
+      "scientific": "Thalasseus elegans",
+      "family": null,
+      "description": "The elegant tern is a tern in the family Laridae. It breeds on the Pacific coast of southern California in the United States and western Mexico, and migrates south to Peru, Ecuador and Chile for the northern winter; in the late summer and fall, some also disperse north to Oregon and more rarely Washington.",
+      "globalCount": 19742,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-04-16%20Thalasseus%20elegans%2C%20Upper%20Newport%20Bay%2C%20California%204.jpg?width=900",
+      "status": "near threatened",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elegant_tern",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q524893",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:22.268Z",
+      "enrichedAt": "2027-01-02T12:11:22.268Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T23:29:16-03:00",
+      "lastSeenLocation": "Coquimbo Region, CL",
+      "lastSeenLat": -29.9811955552,
+      "lastSeenLng": -71.3631740288,
+      "lastSeenRegion": "2,3",
+      "countries": {
+        "2,3": {
+          "lastSeenAt": "2027-01-01T23:29:16-03:00",
+          "lastSeenLocation": "Coquimbo Region, CL"
+        }
+      }
+    },
     "144551": {
       "code": "144551",
       "common": "Brown Cuckoo-Dove",
@@ -20330,19 +21503,19 @@
       "lastEnrichmentAttemptAt": "2026-12-22T10:25:18.964Z",
       "enrichedAt": "2026-12-22T10:25:18.964Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-30T13:42:00+03:00",
-      "lastSeenLocation": "Перевалка, Петрозаводск, Респ. Карелия, Россия",
-      "lastSeenLat": 61.7791278377,
-      "lastSeenLng": 34.3264944124,
-      "lastSeenRegion": "5,7",
+      "lastSeenAt": "2027-01-01T15:12:21+02:00",
+      "lastSeenLocation": "Konepaja, Helsinki, Suomi",
+      "lastSeenLat": 60.1948390931,
+      "lastSeenLng": 24.9452985451,
+      "lastSeenRegion": "5,6",
       "countries": {
         "5,8": {
           "lastSeenAt": "2026-12-21T09:16:57+05:00",
           "lastSeenLocation": "микрорайон 11А, Сургут, Ханты-Мансийский автономный округ, Россия"
         },
         "5,6": {
-          "lastSeenAt": "2026-12-29T15:24:26+01:00",
-          "lastSeenLocation": "Øvre Korskirkeallmenningen, Bergen, Vestland, NO"
+          "lastSeenAt": "2027-01-01T15:12:21+02:00",
+          "lastSeenLocation": "Konepaja, Helsinki, Suomi"
         },
         "5,7": {
           "lastSeenAt": "2026-12-30T13:42:00+03:00",
@@ -20598,6 +21771,37 @@
       "sourceDescriptionHash": "aa2605e77f23b553",
       "summaryUpdatedAt": "2026-12-23T12:19:06.195155Z"
     },
+    "144821": {
+      "code": "144821",
+      "common": "Boreal Chickadee",
+      "scientific": "Poecile hudsonicus",
+      "family": null,
+      "description": "The boreal chickadee is a small passerine songbird in the tit family Paridae. It is found in the boreal forests of Alaska, Canada and the northern United States and remains within this range all year. This bird is known for its high pitched trill patterns used in communication with other birds and food storage habits in preparation for winter months.",
+      "globalCount": 23367,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Poecile%20hudsonicus%207.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boreal_chickadee",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q385343",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:21.797Z",
+      "enrichedAt": "2027-01-02T12:12:21.797Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T12:35:59-09:00",
+      "lastSeenLocation": "Science Center Dr, Anchorage, AK, US",
+      "lastSeenLat": 61.1637945,
+      "lastSeenLng": -149.77687,
+      "lastSeenRegion": "5,1",
+      "countries": {
+        "5,1": {
+          "lastSeenAt": "2027-01-01T12:35:59-09:00",
+          "lastSeenLocation": "Science Center Dr, Anchorage, AK, US"
+        }
+      }
+    },
     "144823": {
       "code": "144823",
       "common": "Coal Tit",
@@ -20740,6 +21944,37 @@
         }
       },
       "sourceDescription": "The Eurasian blue tit is a small passerine bird in the tit family, Paridae. It is easily recognised by its blue and yellow plumage and small size."
+    },
+    "144894": {
+      "code": "144894",
+      "common": "Yellow-whiskered Greenbul",
+      "scientific": "Eurillas latirostris",
+      "family": null,
+      "description": "The yellow-whiskered greenbul or yellow-whiskered bulbul is a species of the bulbul family of passerine birds. It is found in western and central Africa.",
+      "globalCount": 2546,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yellow-whiskered%20Greenbul%20-%20Kenya%20S4E7530%20(17026005516).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yellow-whiskered_greenbul",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q1923208",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:33.304Z",
+      "enrichedAt": "2027-01-02T12:11:33.304Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T13:46:00+01:00",
+      "lastSeenLocation": "Nola, CF-SE, CF",
+      "lastSeenLat": 2.9858116667,
+      "lastSeenLng": 16.23245,
+      "lastSeenRegion": "3,6",
+      "countries": {
+        "3,6": {
+          "lastSeenAt": "2027-01-01T13:46:00+01:00",
+          "lastSeenLocation": "Nola, CF-SE, CF"
+        }
+      }
     },
     "145030": {
       "code": "145030",
@@ -21564,19 +22799,19 @@
       "lastEnrichmentAttemptAt": "2026-12-22T08:37:28.300Z",
       "enrichedAt": "2026-12-22T08:37:28.300Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-28T21:39:42-06:00",
-      "lastSeenLocation": "Mardel Ave, St. Louis, MO, US",
-      "lastSeenLat": 38.5940472904,
-      "lastSeenLng": -90.28490839,
-      "lastSeenRegion": "4,2",
+      "lastSeenAt": "2027-01-01T22:54:00-08:00",
+      "lastSeenLocation": "Interlaken, CA 95076, USA",
+      "lastSeenLat": 36.9513409,
+      "lastSeenLng": -121.7338382,
+      "lastSeenRegion": "4,1",
       "countries": {
         "3,3": {
           "lastSeenAt": "2026-12-21T23:34:48-05:00",
           "lastSeenLocation": "Florida, US"
         },
         "4,1": {
-          "lastSeenAt": "2026-12-22T20:21:00-07:00",
-          "lastSeenLocation": "Greater Vancouver, CA-BC, CA"
+          "lastSeenAt": "2027-01-01T22:54:00-08:00",
+          "lastSeenLocation": "Interlaken, CA 95076, USA"
         },
         "4,3": {
           "lastSeenAt": "2026-12-25T22:22:00-05:00",
@@ -21695,6 +22930,37 @@
       },
       "sourceDescription": "The white-tailed hawk is a large bird of prey species found in tropical and subtropical environments of the Americas."
     },
+    "201076": {
+      "code": "201076",
+      "common": "Brown-breasted Kingfisher",
+      "scientific": "Halcyon gularis",
+      "family": null,
+      "description": "The brown-breasted kingfisher is a tree kingfisher endemic to the Philippines, where it is widely distributed. This kingfisher is a resident over much of its range.",
+      "globalCount": 1390,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brown-breasted%20Kingfisher%20(Halcyon%20gularis)%2C%20Luzon%2C%20Philippines%20(16337399009).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brown-breasted_kingfisher",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q10764826",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:11.457Z",
+      "enrichedAt": "2027-01-02T12:12:11.457Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T23:18:41+08:00",
+      "lastSeenLocation": "Aringay, PH-LU, PH",
+      "lastSeenLat": 16.3766313291,
+      "lastSeenLng": 120.3888808498,
+      "lastSeenRegion": "3,10",
+      "countries": {
+        "3,10": {
+          "lastSeenAt": "2027-01-01T23:18:41+08:00",
+          "lastSeenLocation": "Aringay, PH-LU, PH"
+        }
+      }
+    },
     "201192": {
       "code": "201192",
       "common": "European Stonechat",
@@ -21792,11 +23058,11 @@
       "lastEnrichmentAttemptAt": "2026-12-22T10:24:34.641Z",
       "enrichedAt": "2026-12-22T10:24:34.641Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T21:16:00+03:00",
-      "lastSeenLocation": "Саполга, Пензенская обл., Россия, 442806",
-      "lastSeenLat": 52.45744851,
-      "lastSeenLng": 45.0972850621,
-      "lastSeenRegion": "4,7",
+      "lastSeenAt": "2027-01-01T13:58:36+05:00",
+      "lastSeenLocation": "Ханты-Мансийский автономный округ, Россия, 628404",
+      "lastSeenLat": 61.2646972222,
+      "lastSeenLng": 73.3571611111,
+      "lastSeenRegion": "5,8",
       "countries": {
         "4,8": {
           "lastSeenAt": "2026-12-21T16:28:00+05:00",
@@ -21807,8 +23073,8 @@
           "lastSeenLocation": "Саполга, Пензенская обл., Россия, 442806"
         },
         "5,8": {
-          "lastSeenAt": "2026-12-29T11:56:54+05:00",
-          "lastSeenLocation": "микрорайон 11А, Сургут, Ханты-Мансийский автономный округ, Россия"
+          "lastSeenAt": "2027-01-01T13:58:36+05:00",
+          "lastSeenLocation": "Ханты-Мансийский автономный округ, Россия, 628404"
         }
       },
       "sourceDescription": "The great tit is a small passerine bird in the tit family Paridae. It is widespread and common throughout Europe, the Middle East, Central Asia and as far east as the Amur River. It also occurs in parts of North Africa where it is generally resident in any sort of woodland. Most great tits do not migrate, except in extremely harsh winters. Until 2005 this species was lumped with numerous other subspecies. However, DNA studies have revealed that these subspecies are distinct from the great tit, and they have now been classified as two distinct species, the cinereous tit of southern Asia, and the Japanese tit of East Asia. The great tit remains the most widespread species in the genus Parus.",
@@ -21945,11 +23211,11 @@
       "lastEnrichmentAttemptAt": "2026-12-23T12:18:14.457Z",
       "enrichedAt": "2026-12-23T12:18:14.457Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-24T17:34:45+02:00",
-      "lastSeenLocation": "Mhlume, SZ-LU, SZ",
-      "lastSeenLat": -26.1540042031,
-      "lastSeenLng": 31.9881784386,
-      "lastSeenRegion": "2,7",
+      "lastSeenAt": "2027-01-01T23:46:00+01:00",
+      "lastSeenLocation": "Guadalajara, España",
+      "lastSeenLat": 40.711310838,
+      "lastSeenLng": -3.4327867509,
+      "lastSeenRegion": "4,5",
       "countries": {
         "4,6": {
           "lastSeenAt": "2026-12-22T21:34:11+01:00",
@@ -21958,6 +23224,10 @@
         "2,7": {
           "lastSeenAt": "2026-12-24T17:34:45+02:00",
           "lastSeenLocation": "Mhlume, SZ-LU, SZ"
+        },
+        "4,5": {
+          "lastSeenAt": "2027-01-01T23:46:00+01:00",
+          "lastSeenLocation": "Guadalajara, España"
         }
       },
       "sourceDescription": "The common buzzard is a medium-sized bird of prey with a large range. It is a member of the genus Buteo in the family Accipitridae. The species lives in most of Europe and extends its breeding range across much of the Palearctic as far as northwestern China, far western Siberia and northwestern Mongolia. Over much of its range, it is a year-round resident. However, buzzards from the colder parts of the Northern Hemisphere as well as those that breed in the eastern part of their range typically migrate south for the northern winter, many journeying as far as South Africa.",
@@ -22086,11 +23356,11 @@
       "lastEnrichmentAttemptAt": "2026-12-24T12:25:47.905Z",
       "enrichedAt": "2026-12-24T12:25:47.905Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-25T17:04:19+08:00",
-      "lastSeenLocation": "國立臺灣大學, 大安區, 臺北市, TW",
-      "lastSeenLat": 25.0176195,
-      "lastSeenLng": 121.5397866667,
-      "lastSeenRegion": "3,10",
+      "lastSeenAt": "2027-01-01T22:32:42+05:30",
+      "lastSeenLocation": "78W6+348, NIAMT Colony, Kanchnatoli, Ranchi, Jharkhand 834003, India",
+      "lastSeenLat": 23.294385603,
+      "lastSeenLng": 85.3102222458,
+      "lastSeenRegion": "3,8",
       "countries": {
         "4,9": {
           "lastSeenAt": "2026-12-23T23:12:55+08:00",
@@ -22099,6 +23369,10 @@
         "3,10": {
           "lastSeenAt": "2026-12-25T17:04:19+08:00",
           "lastSeenLocation": "國立臺灣大學, 大安區, 臺北市, TW"
+        },
+        "3,8": {
+          "lastSeenAt": "2027-01-01T22:32:42+05:30",
+          "lastSeenLocation": "78W6+348, NIAMT Colony, Kanchnatoli, Ranchi, Jharkhand 834003, India"
         }
       },
       "sourceDescription": "The Oriental magpie-robin is a small passerine bird that was formerly classed as a member of the thrush family Turdidae, but now considered an Old World flycatcher. The males are distinctive black and white birds with a long tail that is held upright as they forage on the ground or perch conspicuously. Occurring across most of the Indian subcontinent and parts of Southeast Asia, they are common birds in urban gardens as well as forests. They are particularly well known for their songs and are popular as cagebirds.",
@@ -22199,15 +23473,19 @@
       "lastEnrichmentAttemptAt": "2026-12-31T13:04:07.218Z",
       "enrichedAt": "2026-12-31T13:04:07.218Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-30T20:20:00+05:30",
-      "lastSeenLocation": "JMCF+575, Shirasgaon, Maharashtra 413709, India",
-      "lastSeenLat": 19.6204410435,
-      "lastSeenLng": 74.6729889885,
-      "lastSeenRegion": "3,8",
+      "lastSeenAt": "2027-01-01T22:50:44+06:00",
+      "lastSeenLocation": "W923+VQ Dhol Khola Bridge, Bhurgaon, Bhutan",
+      "lastSeenLat": 26.9022009165,
+      "lastSeenLng": 90.3544954956,
+      "lastSeenRegion": "3,9",
       "countries": {
         "3,8": {
           "lastSeenAt": "2026-12-30T20:20:00+05:30",
           "lastSeenLocation": "JMCF+575, Shirasgaon, Maharashtra 413709, India"
+        },
+        "3,9": {
+          "lastSeenAt": "2027-01-01T22:50:44+06:00",
+          "lastSeenLocation": "W923+VQ Dhol Khola Bridge, Bhurgaon, Bhutan"
         }
       },
       "sourceDescription": "The white-throated kingfisher also known as the white-breasted kingfisher is a tree kingfisher, widely distributed in Asia from the Sinai east through the Indian subcontinent to China and Indonesia. This kingfisher is a resident over much of its range, although some populations may make short distance movements. It can often be found well away from water where it feeds on a wide range of prey that includes small reptiles, amphibians, crabs, small rodents and even birds. During the breeding season they call loudly in the mornings from prominent perches including the tops of buildings in urban areas or on wires.",
@@ -22249,6 +23527,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "e670a5032ad5e286",
       "summaryUpdatedAt": "2026-12-25T12:12:46.244842Z"
+    },
+    "204533": {
+      "code": "204533",
+      "common": "European Herring Gull",
+      "scientific": "Larus argentatus",
+      "family": null,
+      "description": "The European herring gull or simply herring gull is a large gull, up to 66 cm (26 in) long. It breeds throughout the northern and western coasts of Europe. Some European herring gulls, especially those resident in colder areas, migrate farther south in winter, but many are permanent residents, such as in Ireland, Britain, Iceland, or on the North Sea shores. They have a varied diet, including fish, crustaceans, as well as some plants, and are also scavengers, consuming carrion and food left by or stolen from humans.",
+      "globalCount": 282306,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/European%20herring%20gull%20vocalizing%20(00170).jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/European_herring_gull",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q28236",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:24.984Z",
+      "enrichedAt": "2027-01-02T12:12:24.984Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T13:11:00+03:00",
+      "lastSeenLocation": "Котласский р-н, Архангельская обл., Россия",
+      "lastSeenLat": 61.2795150878,
+      "lastSeenLng": 46.7474851307,
+      "lastSeenRegion": "5,7",
+      "countries": {
+        "5,7": {
+          "lastSeenAt": "2027-01-01T13:11:00+03:00",
+          "lastSeenLocation": "Котласский р-н, Архангельская обл., Россия"
+        }
+      }
     },
     "204545": {
       "code": "204545",
@@ -22445,10 +23754,10 @@
       "lastEnrichmentAttemptAt": "2026-12-25T12:12:14.385Z",
       "enrichedAt": "2026-12-25T12:12:14.385Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T16:59:14-03:00",
-      "lastSeenLocation": null,
-      "lastSeenLat": -60.7069276889,
-      "lastSeenLng": -45.5921550601,
+      "lastSeenAt": "2027-01-01T16:36:00-03:00",
+      "lastSeenLocation": "Antarctica",
+      "lastSeenLat": -62.7393734341,
+      "lastSeenLng": -58.6922622845,
       "lastSeenRegion": "0,4",
       "countries": {
         "0,3": {
@@ -22460,8 +23769,8 @@
           "lastSeenLocation": "TDCU 1ZZ, St Helena, Ascension and Tristan da Cunha"
         },
         "0,4": {
-          "lastSeenAt": "2026-12-31T16:59:14-03:00",
-          "lastSeenLocation": null
+          "lastSeenAt": "2027-01-01T16:36:00-03:00",
+          "lastSeenLocation": "Antarctica"
         }
       },
       "sourceDescription": "The brown skua, also known as the Antarctic skua, Subantarctic skua, southern great skua, southern skua, or hākoakoa (Māori), is a large seabird that breeds in the subantarctic and Antarctic zones and moves farther north when not breeding. Its taxonomy is highly complex and a matter of dispute, with some splitting it into two or three species: Falkland skua, Tristan skua, and subantarctic skua. To further confuse, it hybridizes with both the south polar and Chilean skuas, and the entire group has been considered to be a subspecies of the great skua, a species otherwise restricted to the Northern Hemisphere.",
@@ -22523,15 +23832,15 @@
       "lastEnrichmentAttemptAt": "2026-12-28T14:13:15.316Z",
       "enrichedAt": "2026-12-28T14:13:15.316Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-31T23:03:16-06:00",
-      "lastSeenLocation": "Camino a las habitaciones del Finch Bay Hotel, Santa Cruz, Galapagos, EC",
-      "lastSeenLat": -0.7528883333,
-      "lastSeenLng": -90.3119716667,
+      "lastSeenAt": "2027-01-01T20:28:01-06:00",
+      "lastSeenLocation": "Avenida Charles Darwin, Santa Cruz, Galapagos, EC",
+      "lastSeenLat": -0.748338115,
+      "lastSeenLng": -90.3133552912,
       "lastSeenRegion": "2,2",
       "countries": {
         "2,2": {
-          "lastSeenAt": "2026-12-31T23:03:16-06:00",
-          "lastSeenLocation": "Camino a las habitaciones del Finch Bay Hotel, Santa Cruz, Galapagos, EC"
+          "lastSeenAt": "2027-01-01T20:28:01-06:00",
+          "lastSeenLocation": "Avenida Charles Darwin, Santa Cruz, Galapagos, EC"
         }
       },
       "sourceDescription": "The lava heron, also known as the Galápagos heron, is a species of heron endemic to the Galápagos Islands of Ecuador. It was considered by some authorities, including the American Ornithological Society and BirdLife International, to be a subspecies of the striated heron, and was formerly lumped with this species and the green heron as the green-backed heron. Recent research has shown (unexpectedly) that it is more closely related to the North American green heron, than it is to the geographically much closer South American striated heron, and its status as a Galápagos endemic species is now universally accepted.",
@@ -22670,6 +23979,37 @@
       "sourceDescriptionHash": "21c9b8e0c591f992",
       "summaryUpdatedAt": "2026-12-22T08:40:34.156972Z"
     },
+    "367656": {
+      "code": "367656",
+      "common": "Kamchatka Leaf Warbler",
+      "scientific": "Phylloscopus examinandus",
+      "family": null,
+      "description": "The Kamchatka leaf warbler is a species of leaf warbler. It was formerly included in the \"Old World warbler\" assemblage. It is closely related to the Arctic warbler and the Japanese leaf warbler, to which it was formerly considered conspecific.",
+      "globalCount": 506,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamchatka%20Leaf%20Warbler%20imported%20from%20iNaturalist%20photo%20313019515%20on%2020%20June%202024.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamchatka_leaf_warbler",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q12265905",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:25.199Z",
+      "enrichedAt": "2027-01-02T12:11:25.199Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T21:40:21+08:00",
+      "lastSeenLocation": "Nusa Tenggara Timur, ID",
+      "lastSeenLat": -8.4707308885,
+      "lastSeenLng": 119.8877639079,
+      "lastSeenRegion": "2,9",
+      "countries": {
+        "2,9": {
+          "lastSeenAt": "2027-01-01T21:40:21+08:00",
+          "lastSeenLocation": "Nusa Tenggara Timur, ID"
+        }
+      }
+    },
     "370351": {
       "code": "370351",
       "common": "Little Pied Cormorant",
@@ -22790,6 +24130,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "c1e8eb1747996461",
       "summaryUpdatedAt": "2026-12-24T12:27:28.664134Z"
+    },
+    "418530": {
+      "code": "418530",
+      "common": "Australasian Swamphen",
+      "scientific": "Porphyrio melanotus",
+      "family": null,
+      "description": "The Australasian swamphen, commonly known as the pūkeko in New Zealand, is a swamphen found in Oceania, including eastern Indonesia, Papua New Guinea, New Zealand and Australia. A member of the rail family, it is part of the diverse order Gruiformes, which includes species with similar characteristics such as cranes and other rail species. Within the Australasian swamphen species, five recognised subspecies exist, with P. m. melanotus being the most common and widely distributed in New Zealand. They display phenotypic characteristics typical of rails: relatively short wings and strong, elongated bills, adapted to its semi-aquatic lifestyle in wetlands.",
+      "globalCount": 89141,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Australasian%20Swamphen%20(21245923670).jpg?width=900",
+      "status": null,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Australasian_swamphen",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q27074640",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:28.027Z",
+      "enrichedAt": "2027-01-02T12:12:28.027Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T18:55:55+08:00",
+      "lastSeenLocation": "Norton Prom Before Maidment Tce, Dalyellup WA 6230, Australia",
+      "lastSeenLat": -33.3974011,
+      "lastSeenLng": 115.6139646,
+      "lastSeenRegion": "1,9",
+      "countries": {
+        "1,9": {
+          "lastSeenAt": "2027-01-01T18:55:55+08:00",
+          "lastSeenLocation": "Norton Prom Before Maidment Tce, Dalyellup WA 6230, Australia"
+        }
+      }
     },
     "472078": {
       "code": "472078",
@@ -23020,15 +24391,15 @@
       "lastEnrichmentAttemptAt": "2026-12-29T13:32:04.396Z",
       "enrichedAt": "2026-12-29T13:32:04.396Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-28T16:30:11-10:00",
-      "lastSeenLocation": "Mauna Kea Access Road, Honokaa, HI, US",
-      "lastSeenLat": 19.7590916667,
-      "lastSeenLng": -155.4558866667,
+      "lastSeenAt": "2027-01-01T18:07:00-10:00",
+      "lastSeenLocation": "Hawaii County, HI, USA",
+      "lastSeenLat": 19.7627298332,
+      "lastSeenLng": -155.4551096633,
       "lastSeenRegion": "3,0",
       "countries": {
         "3,0": {
-          "lastSeenAt": "2026-12-28T16:30:11-10:00",
-          "lastSeenLocation": "Mauna Kea Access Road, Honokaa, HI, US"
+          "lastSeenAt": "2027-01-01T18:07:00-10:00",
+          "lastSeenLocation": "Hawaii County, HI, USA"
         }
       },
       "sourceDescription": "Erckel's spurfowl, also known as Erckel's francolin, is a species of game bird in the family Phasianidae."
@@ -23212,6 +24583,40 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "313d01724eb275bd",
       "summaryUpdatedAt": "2027-01-01T13:39:55.203404Z"
+    },
+    "508909": {
+      "code": "508909",
+      "common": "Paint-billed Crake",
+      "scientific": "Mustelirallus erythrops",
+      "family": null,
+      "description": "species of birds",
+      "globalCount": 250,
+      "globalCountYear": 2025,
+      "imageUrl": null,
+      "status": null,
+      "wikipediaUrl": null,
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q58294661",
+      "wikidataOk": true,
+      "missingFields": [
+        "imageUrl",
+        "wikipediaUrl"
+      ],
+      "enrichmentStatus": "partial",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:31.220Z",
+      "enrichedAt": "2027-01-02T12:12:31.220Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T19:45:00-03:00",
+      "lastSeenLocation": "Gral Güemes, Chaco, Argentina",
+      "lastSeenLat": -25.919216113,
+      "lastSeenLng": -60.6163968891,
+      "lastSeenRegion": "2,3",
+      "countries": {
+        "2,3": {
+          "lastSeenAt": "2027-01-01T19:45:00-03:00",
+          "lastSeenLocation": "Gral Güemes, Chaco, Argentina"
+        }
+      }
     },
     "508926": {
       "code": "508926",
@@ -23531,6 +24936,37 @@
       "sourceDescriptionHash": "dd24ac461f74e878",
       "summaryUpdatedAt": "2026-12-26T11:41:51.625475Z"
     },
+    "558564": {
+      "code": "558564",
+      "common": "Black-capped Warbling-Finch",
+      "scientific": "Microspingus melanoleucus",
+      "family": null,
+      "description": "The black-capped warbling finch is a species of bird in the family Thraupidae.\nIt is found in Argentina, Bolivia, Brazil, Paraguay and western Uruguay.\nIts natural habitats are subtropical or tropical dry forests, subtropical or tropical dry shrubland, and subtropical or tropical high-altitude shrubland.",
+      "globalCount": 7166,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Microspingus%20melanoleucus%20(Black-capped%20Warbling%20Finch)%2C%20Capivara%2C%20Santa%20Fe%2C%20Argentina.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Black-capped_warbling_finch",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q28871883",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:19.158Z",
+      "enrichedAt": "2027-01-02T12:11:19.158Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T20:59:38-03:00",
+      "lastSeenLocation": "94000 Florida, Departamento de Florida, Uruguay",
+      "lastSeenLat": -34.1234247904,
+      "lastSeenLng": -56.2523908541,
+      "lastSeenRegion": "1,4",
+      "countries": {
+        "1,4": {
+          "lastSeenAt": "2027-01-01T20:59:38-03:00",
+          "lastSeenLocation": "94000 Florida, Departamento de Florida, Uruguay"
+        }
+      }
+    },
     "558596": {
       "code": "558596",
       "common": "Long-tailed Rosefinch",
@@ -23629,6 +25065,37 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "46bf75189b00a619",
       "summaryUpdatedAt": "2026-12-24T12:27:28.664134Z"
+    },
+    "559070": {
+      "code": "559070",
+      "common": "Great Gray Shrike",
+      "scientific": "Lanius excubitor",
+      "family": null,
+      "description": "The great grey shrike is a large and predatory songbird species in the shrike family (Laniidae). It forms a superspecies with a number of large, similar-looking parapatric relatives. Males and females are similar in plumage, pearly grey above with a black eye-mask and white underparts.",
+      "globalCount": 23898,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Grey%20Shrike%20in%20Tal%20Chhapar%20Sanctuary%20November%202025%20by%20Tisha%20Mukherjee%2003.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_grey_shrike",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q184508",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:12:16.679Z",
+      "enrichedAt": "2027-01-02T12:12:16.679Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T21:43:00+05:00",
+      "lastSeenLocation": "Илийский район, Казахстан",
+      "lastSeenLat": 43.6495736715,
+      "lastSeenLng": 76.8176988534,
+      "lastSeenRegion": "4,8",
+      "countries": {
+        "4,8": {
+          "lastSeenAt": "2027-01-01T21:43:00+05:00",
+          "lastSeenLocation": "Илийский район, Казахстан"
+        }
+      }
     },
     "578254": {
       "code": "578254",
@@ -24345,6 +25812,37 @@
       },
       "sourceDescription": "The rainbow lorikeet is a species of parrot found in Australia. It is common along the eastern seaboard, from northern Queensland to South Australia. Its habitat is rainforest, coastal bush, and woodland areas. Six taxa traditionally listed as subspecies of the rainbow lorikeet are now treated as separate species."
     },
+    "980257": {
+      "code": "980257",
+      "common": "Swinhoe's White-eye",
+      "scientific": "Zosterops simplex",
+      "family": null,
+      "description": "Swinhoe's white-eye is a bird species in the white-eye family, Zosteropidae. It is found in eastern China, Taiwan, Southeast Asia, the Malay Peninsula, Sumatra and Borneo. Additionally, this species has been introduced to Western North America.",
+      "globalCount": 99299,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Resting%20Zosterops%20japonicus.jpg?width=900",
+      "status": "least concern",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Swinhoe's_white-eye",
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q40660989",
+      "wikidataOk": true,
+      "missingFields": [],
+      "enrichmentStatus": "complete",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:34.719Z",
+      "enrichedAt": "2027-01-02T12:11:34.719Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T23:27:52+08:00",
+      "lastSeenLocation": "Cina, Guang Zhou Shi, Yue Xiu Qu, 流花公园 邮政编码: 510180",
+      "lastSeenLat": 23.1362514998,
+      "lastSeenLng": 113.2569847628,
+      "lastSeenRegion": "3,9",
+      "countries": {
+        "3,9": {
+          "lastSeenAt": "2027-01-01T23:27:52+08:00",
+          "lastSeenLocation": "Cina, Guang Zhou Shi, Yue Xiu Qu, 流花公园 邮政编码: 510180"
+        }
+      }
+    },
     "980262": {
       "code": "980262",
       "common": "Warbling White-eye",
@@ -24902,6 +26400,39 @@
       "sourceDescriptionHash": "c6159036bd6fecab",
       "summaryUpdatedAt": "2026-12-23T12:19:06.195155Z"
     },
+    "1432779": {
+      "code": "1432779",
+      "common": "Yellow-headed Caracara",
+      "scientific": "Daptrius chimachima",
+      "family": null,
+      "description": "species of bird",
+      "globalCount": 0,
+      "globalCountYear": 2025,
+      "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daptrius%20chimachima%20584170708.jpg?width=900",
+      "status": null,
+      "wikipediaUrl": null,
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q136805153",
+      "wikidataOk": true,
+      "missingFields": [
+        "wikipediaUrl"
+      ],
+      "enrichmentStatus": "partial",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:29.758Z",
+      "enrichedAt": "2027-01-02T12:11:29.758Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T22:09:37-05:00",
+      "lastSeenLocation": "Vía la Ceja, La Ceja, Antioquia, Kolumbien",
+      "lastSeenLat": 6.0298996708,
+      "lastSeenLng": -75.4305712134,
+      "lastSeenRegion": "3,3",
+      "countries": {
+        "3,3": {
+          "lastSeenAt": "2027-01-01T22:09:37-05:00",
+          "lastSeenLocation": "Vía la Ceja, La Ceja, Antioquia, Kolumbien"
+        }
+      }
+    },
     "1432781": {
       "code": "1432781",
       "common": "Chimango Caracara",
@@ -25033,15 +26564,15 @@
       "lastEnrichmentAttemptAt": "2026-12-24T12:26:26.316Z",
       "enrichedAt": "2026-12-24T12:26:26.316Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-23T17:17:45+04:00",
-      "lastSeenLocation": "Sheikh Zayed Rd, Dubai, Dubai, AE",
-      "lastSeenLat": 25.1001583333,
-      "lastSeenLng": 55.1718466667,
+      "lastSeenAt": "2027-01-01T15:31:57+03:00",
+      "lastSeenLocation": "Al Khobar Al Shamalia, Al Khobar 34426, Saudi Arabia",
+      "lastSeenLat": 26.2995440997,
+      "lastSeenLng": 50.2149288997,
       "lastSeenRegion": "3,7",
       "countries": {
         "3,7": {
-          "lastSeenAt": "2026-12-23T17:17:45+04:00",
-          "lastSeenLocation": "Sheikh Zayed Rd, Dubai, Dubai, AE"
+          "lastSeenAt": "2027-01-01T15:31:57+03:00",
+          "lastSeenLocation": "Al Khobar Al Shamalia, Al Khobar 34426, Saudi Arabia"
         }
       },
       "sourceDescription": "The laughing dove is a small pigeon that is a resident breeder in Africa, the Middle East, South Asia, and Western Australia where it has established itself in the wild after being released from Perth Zoo in 1898. This small long-tailed dove is found in dry scrub and semi-desert habitats where pairs can often be seen feeding on the ground. It is closely related to the spotted dove which is distinguished by a white and black chequered necklace. Other names include laughing turtle dove, palm dove and Senegal dove while in Asia the name little brown dove is often used.",
@@ -25186,6 +26717,40 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "bc1905a634ea6391",
       "summaryUpdatedAt": "2026-12-24T12:27:28.664134Z"
+    },
+    "1505779": {
+      "code": "1505779",
+      "common": "Plumed Egret",
+      "scientific": "Ardea plumifera",
+      "family": null,
+      "description": "species of bird",
+      "globalCount": 15291,
+      "globalCountYear": 2025,
+      "imageUrl": null,
+      "status": "least concern",
+      "wikipediaUrl": null,
+      "wikidataUrl": "https://www.wikidata.org/wiki/Q31873854",
+      "wikidataOk": true,
+      "missingFields": [
+        "imageUrl",
+        "wikipediaUrl"
+      ],
+      "enrichmentStatus": "partial",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:53.599Z",
+      "enrichedAt": "2027-01-02T12:11:53.599Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T21:52:00+11:00",
+      "lastSeenLocation": "Williams Landing, VIC, AU",
+      "lastSeenLat": -37.8704271866,
+      "lastSeenLng": 144.7376029489,
+      "lastSeenRegion": "1,10",
+      "countries": {
+        "1,10": {
+          "lastSeenAt": "2027-01-01T21:52:00+11:00",
+          "lastSeenLocation": "Williams Landing, VIC, AU"
+        }
+      }
     },
     "1506260": {
       "code": "1506260",
@@ -25403,6 +26968,42 @@
       "descriptionIsSummary": true,
       "sourceDescriptionHash": "396cdedfc8827073",
       "summaryUpdatedAt": "2026-12-26T11:41:51.625475Z"
+    },
+    "1578973": {
+      "code": "1578973",
+      "common": "African Goshawk",
+      "scientific": "Aerospiza tachiro",
+      "family": null,
+      "description": "",
+      "globalCount": 0,
+      "globalCountYear": 2025,
+      "imageUrl": null,
+      "status": null,
+      "wikipediaUrl": null,
+      "wikidataUrl": null,
+      "wikidataOk": true,
+      "missingFields": [
+        "description",
+        "imageUrl",
+        "wikipediaUrl",
+        "wikidataUrl"
+      ],
+      "enrichmentStatus": "partial",
+      "enrichmentAttempts": 1,
+      "lastEnrichmentAttemptAt": "2027-01-02T12:11:20.709Z",
+      "enrichedAt": "2027-01-02T12:11:20.709Z",
+      "skipMissingRetry": false,
+      "lastSeenAt": "2027-01-01T20:39:25+02:00",
+      "lastSeenLocation": "George Municipality, South Africa",
+      "lastSeenLat": -33.9337387594,
+      "lastSeenLng": 22.6378400624,
+      "lastSeenRegion": "1,6",
+      "countries": {
+        "1,6": {
+          "lastSeenAt": "2027-01-01T20:39:25+02:00",
+          "lastSeenLocation": "George Municipality, South Africa"
+        }
+      }
     },
     "1579015": {
       "code": "1579015",
@@ -25714,15 +27315,19 @@
       "lastEnrichmentAttemptAt": "2026-12-24T12:26:09.874Z",
       "enrichedAt": "2026-12-24T12:26:09.874Z",
       "skipMissingRetry": false,
-      "lastSeenAt": "2026-12-24T18:43:29-10:00",
-      "lastSeenLocation": "Moorea, Tiahura, French Polynesia, PF",
-      "lastSeenLat": -17.5024416667,
-      "lastSeenLng": -149.9158166667,
-      "lastSeenRegion": "2,1",
+      "lastSeenAt": "2027-01-01T13:28:57-10:00",
+      "lastSeenLocation": "Q5XX+Q65, Avarua, Cooksaaret",
+      "lastSeenLat": -21.20062819,
+      "lastSeenLng": -159.80246645,
+      "lastSeenRegion": "2,0",
       "countries": {
         "2,1": {
           "lastSeenAt": "2026-12-24T18:43:29-10:00",
           "lastSeenLocation": "Moorea, Tiahura, French Polynesia, PF"
+        },
+        "2,0": {
+          "lastSeenAt": "2027-01-01T13:28:57-10:00",
+          "lastSeenLocation": "Q5XX+Q65, Avarua, Cooksaaret"
         }
       },
       "sourceDescription": "The blue-billed white tern is a small tern found in Pacific and Indian oceans. This species was previously considered as conspecific with the Atlantic white tern and the little white tern, but is now recognised as a separate species. It is known as manu-o-kū in Hawaiian. In the Cook Islands, it is known as the kakaia.",
